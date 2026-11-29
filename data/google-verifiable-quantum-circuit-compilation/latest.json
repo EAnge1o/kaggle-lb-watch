@@ -1,63 +1,73 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 3843,
+  "total": 3894,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 2635,
+      "rank": 2679,
       "score": 23.9468,
-      "prev_rank": 2597,
+      "prev_rank": 2635,
       "prev_score": 23.9468,
-      "rank_change": -38,
+      "rank_change": -44,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "QuantiSpect",
-          3742,
-          16
+          "William KANG",
+          3254,
+          192
         ],
         [
-          "AxiomWWW",
-          3495,
-          342
-        ],
-        [
-          "Gregory Hong",
-          2622,
-          379
-        ],
-        [
-          "hongli153426",
-          2874,
-          383
-        ],
-        [
-          "Pascal",
+          "RAKOTONIRINA samuelson",
           2685,
-          446
+          261
         ],
         [
-          "ha mi liyi",
-          3261,
-          455
+          "Vikas Kumar",
+          3530,
+          280
         ],
         [
-          "nicdeluc",
-          3219,
-          488
+          "papa",
+          3737,
+          397
         ],
         [
-          "Md.Mahfujul Karim Sheikh",
-          3686,
-          512
+          "atkot",
+          2741,
+          502
         ],
         [
-          "Santhana",
-          2724,
-          2459
+          "NNMax",
+          2924,
+          505
+        ],
+        [
+          "ANTITHEUM",
+          3596,
+          693
+        ],
+        [
+          "Qiyue Wu99",
+          3098,
+          1418
+        ],
+        [
+          "vvki123",
+          3829,
+          1427
+        ],
+        [
+          "Ajeet Kumar",
+          3743,
+          1514
+        ],
+        [
+          "AtabakML",
+          3088,
+          2107
         ]
       ],
       "passed_by": []

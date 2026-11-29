@@ -5,17 +5,17 @@
 
 | 比赛 | 我的名次 | 较上次 | 分数 | 更新 |
 |---|---|---|---|---|
-| [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started/leaderboard) | #114 / 681 | — | 0.84155 | 11-28 |
-| [Digit Recognizer](https://www.kaggle.com/competitions/digit-recognizer/leaderboard) | #139 / 1363 | ↓3 | 0.99628 | 11-28 |
-| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm/leaderboard) | #316 / 7294 | ↑1126 | 0.72900 | 11-28 |
-| [Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard) | #500 / 7002 | ↓3 | 0.20000 | 11-28 |
-| [House Prices - Advanced Regression Techniques](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/leaderboard) | #881 / 4708 | ↓1 | 0.12120 | 11-28 |
-| [Enveda CASMI26](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard) | #945 / 6163 | ↓121 | 0.50900 | 11-28 |
-| [Predicting Credit Card Fraud](https://www.kaggle.com/competitions/playground-series-s6e11/leaderboard) | #1298 / 3400 | ↓48 | 0.95114 | 11-28 |
-| [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026/leaderboard) | #1657 / 3398 | ↓134 | 130903.00000 | 11-28 |
-| [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) | #2635 / 3843 | ↓38 | 23.94680 | 11-28 |
-| [Smart Buildings Competition](https://www.kaggle.com/competitions/neurips-2026-smart-buildings/leaderboard) | — | — | — | 11-28 |
-| [Spaceship Titanic](https://www.kaggle.com/competitions/spaceship-titanic/leaderboard) | — | — | — | 11-28 |
+| [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started/leaderboard) | #116 / 684 | ↓2 | 0.84155 | 11-29 |
+| [Predicting Credit Card Fraud](https://www.kaggle.com/competitions/playground-series-s6e11/leaderboard) | #116 / 3516 | ↑1182 | 0.95779 | 11-29 |
+| [Digit Recognizer](https://www.kaggle.com/competitions/digit-recognizer/leaderboard) | #139 / 1380 | — | 0.99628 | 11-29 |
+| [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026/leaderboard) | #348 / 3552 | ↑1309 | 126717.00000 | 11-29 |
+| [Enveda CASMI26](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard) | #391 / 6236 | ↑554 | 0.51100 | 11-29 |
+| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm/leaderboard) | #414 / 7371 | ↓98 | 0.72900 | 11-29 |
+| [Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard) | #501 / 7035 | ↓1 | 0.20000 | 11-29 |
+| [House Prices - Advanced Regression Techniques](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/leaderboard) | #901 / 4733 | ↓20 | 0.12120 | 11-29 |
+| [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) | #2679 / 3894 | ↓44 | 23.94680 | 11-29 |
+| [Smart Buildings Competition](https://www.kaggle.com/competitions/neurips-2026-smart-buildings/leaderboard) | — | — | — | 11-29 |
+| [Spaceship Titanic](https://www.kaggle.com/competitions/spaceship-titanic/leaderboard) | — | — | — | 11-29 |
 
 <details>
 <summary>🖼 全部排名卡片（9 张）</summary>

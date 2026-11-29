@@ -1,33 +1,23 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "slug": "gemma-4-developer-agent",
   "name": "Google - The Gemma 4 Developer Agent Competition",
-  "total": 7002,
+  "total": 7035,
   "tracked": [
     {
       "team_id": "17148254",
       "name": "flagg111",
-      "rank": 500,
+      "rank": 501,
       "score": 0.2,
-      "prev_rank": 497,
+      "prev_rank": 500,
       "prev_score": 0.2,
-      "rank_change": -3,
+      "rank_change": -1,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "Maksim Khandus",
-          2120,
-          169
-        ],
-        [
-          "Shuai Wu",
-          4308,
-          170
-        ],
-        [
-          "hjyact",
-          1888,
-          171
+          "aki",
+          806,
+          172
         ]
       ],
       "passed_by": []
