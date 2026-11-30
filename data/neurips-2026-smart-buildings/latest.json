@@ -1,8 +1,11 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "slug": "neurips-2026-smart-buildings",
   "name": "Smart Buildings Competition",
-  "total": 569,
+  "total": 604,
   "tracked": [],
-  "top1_changed": null
+  "top1_changed": {
+    "from": "Marano",
+    "to": "susuky"
+  }
 }

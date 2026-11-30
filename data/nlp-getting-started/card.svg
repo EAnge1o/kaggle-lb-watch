@@ -3,18 +3,18 @@
   <text x="28" y="38" font-family="Segoe UI,sans-serif" font-size="14" fill="#58a6ff">Natural Language Processing with Disaster Tweets
     <tspan fill="#8b949e" font-size="12"> · lbwatch</tspan>
   </text>
-  <text x="692" y="38" text-anchor="end" font-family="Segoe UI,sans-serif" font-size="12" fill="#8b949e">更新 2026-11-29</text>
+  <text x="692" y="38" text-anchor="end" font-family="Segoe UI,sans-serif" font-size="12" fill="#8b949e">更新 2026-11-30</text>
 
-  <text x="28" y="100" font-family="Segoe UI,sans-serif" font-size="46" font-weight="700" fill="#e6edf3">#116</text>
-  <text x="128" y="100" font-family="Segoe UI,sans-serif" font-size="16" fill="#8b949e">/ 684 队</text>
+  <text x="28" y="100" font-family="Segoe UI,sans-serif" font-size="46" font-weight="700" fill="#e6edf3">#115</text>
+  <text x="128" y="100" font-family="Segoe UI,sans-serif" font-size="16" fill="#8b949e">/ 685 队</text>
   <text x="28" y="136" font-family="Segoe UI,sans-serif" font-size="15" fill="#008ABC">score 0.84155</text>
-  <text x="250" y="120" font-size="20" fill="#f85149">↓2</text>
+  <text x="250" y="120" font-size="20" fill="#3fb950">↑1</text>
 
   <line x1="350" y1="40" x2="692" y2="40" stroke="#30363d" stroke-dasharray="3 3"/>
   <line x1="350" y1="160" x2="692" y2="160" stroke="#30363d" stroke-dasharray="3 3"/>
-  <path d="M350.0,46.0 L381.4,46.0 L397.1,58.0 L412.9,55.0 L428.6,67.0 L444.3,79.0 L460.0,73.0 L475.7,76.0 L491.4,76.0 L507.1,85.0 L522.9,118.0 L538.6,139.0 L554.3,142.0 L570.0,145.0 L585.7,154.0 L601.4,154.0 L617.1,154.0 L632.9,145.0 L648.6,148.0 L664.3,148.0 L680.0,154.0 L680.0,154.0 L350.0,154 Z" fill="#008ABC" opacity="0.15"/>
-  <polyline points="350.0,46.0 381.4,46.0 397.1,58.0 412.9,55.0 428.6,67.0 444.3,79.0 460.0,73.0 475.7,76.0 491.4,76.0 507.1,85.0 522.9,118.0 538.6,139.0 554.3,142.0 570.0,145.0 585.7,154.0 601.4,154.0 617.1,154.0 632.9,145.0 648.6,148.0 664.3,148.0 680.0,154.0" fill="none" stroke="#008ABC" stroke-width="2"/>
-  <circle cx="680.0" cy="154.0" r="3.5" fill="#008ABC"/>
+  <path d="M350.0,46.0 L380.0,46.0 L395.0,58.0 L410.0,55.0 L425.0,67.0 L440.0,79.0 L455.0,73.0 L470.0,76.0 L485.0,76.0 L500.0,85.0 L515.0,118.0 L530.0,139.0 L545.0,142.0 L560.0,145.0 L575.0,154.0 L590.0,154.0 L605.0,154.0 L620.0,145.0 L635.0,148.0 L650.0,148.0 L665.0,154.0 L680.0,151.0 L680.0,151.0 L350.0,154 Z" fill="#008ABC" opacity="0.15"/>
+  <polyline points="350.0,46.0 380.0,46.0 395.0,58.0 410.0,55.0 425.0,67.0 440.0,79.0 455.0,73.0 470.0,76.0 485.0,76.0 500.0,85.0 515.0,118.0 530.0,139.0 545.0,142.0 560.0,145.0 575.0,154.0 590.0,154.0 605.0,154.0 620.0,145.0 635.0,148.0 650.0,148.0 665.0,154.0 680.0,151.0" fill="none" stroke="#008ABC" stroke-width="2"/>
+  <circle cx="680.0" cy="151.0" r="3.5" fill="#008ABC"/>
 
   <text x="350" y="184" font-family="Segoe UI,sans-serif" font-size="11" fill="#8b949e">名次曲线（越高越好，最佳 #80，出现在 2026-11-08）</text>
   <text x="692" y="184" text-anchor="end" font-family="Segoe UI,sans-serif" font-size="11" fill="#8b949e">lbwatch · 数据来自 Public LB 快照</text>
