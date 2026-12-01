@@ -1,33 +1,33 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "slug": "gemma-4-developer-agent",
   "name": "Google - The Gemma 4 Developer Agent Competition",
-  "total": 7091,
+  "total": 7158,
   "tracked": [
     {
       "team_id": "17148254",
       "name": "flagg111",
-      "rank": 504,
+      "rank": 507,
       "score": 0.2,
-      "prev_rank": 501,
+      "prev_rank": 504,
       "prev_score": 0.2,
       "rank_change": -3,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "Tom",
-          3138,
-          174
+          "关注塔菲谢谢喵",
+          671,
+          21
         ],
         [
-          "Eruphoriaa",
-          1760,
-          175
+          "Junhua Yang",
+          1636,
+          179
         ],
         [
-          "Mohammad Shadab Alam",
-          2856,
-          176
+          "DiesesKontofuerVerbindung",
+          1769,
+          181
         ]
       ],
       "passed_by": []

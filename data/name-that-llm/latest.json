@@ -1,373 +1,423 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "slug": "name-that-llm",
   "name": "Name That LLM",
-  "total": 7460,
+  "total": 7601,
   "tracked": [
     {
       "team_id": "17209087",
       "name": "flagg111",
-      "rank": 488,
+      "rank": 572,
       "score": 0.729,
-      "prev_rank": 414,
+      "prev_rank": 488,
       "prev_score": 0.729,
-      "rank_change": -74,
+      "rank_change": -84,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "..",
-          774,
+          "OnlyKTFans",
+          794,
+          56
+        ],
+        [
+          "Taras Semenchenko",
+          867,
+          61
+        ],
+        [
+          "RB & Tony",
+          740,
+          68
+        ],
+        [
+          "wsc-MISX",
+          2174,
           73
         ],
         [
-          "Bishal Lamichhane",
-          775,
-          85
+          "MagicBullet",
+          503,
+          89
         ],
         [
-          "Kichico",
+          "ccccccyyyyyy",
+          594,
+          111
+        ],
+        [
+          "Daniel Lee",
+          523,
+          115
+        ],
+        [
+          "VASU JUNIOR",
+          681,
+          117
+        ],
+        [
+          "ABHIRUP DAS",
           546,
-          98
+          379
         ],
         [
-          "髙須晴仁",
-          875,
-          100
-        ],
-        [
-          "Aishwarya Jagadish",
-          2237,
-          299
-        ],
-        [
-          "Hardik Gautam25",
-          511,
-          300
-        ],
-        [
-          "Tasniem N. Alyahya",
-          509,
-          301
-        ],
-        [
-          "gurume",
-          558,
-          302
-        ],
-        [
-          "Kanishk 誰も気にしない",
-          799,
-          303
-        ],
-        [
-          "Paul Harrald",
-          908,
-          304
-        ],
-        [
-          "Arush Kumar Vishwakarma",
-          700,
-          306
-        ],
-        [
-          "OneClickSimplify",
-          641,
-          307
-        ],
-        [
-          "moimoi",
-          440,
-          308
-        ],
-        [
-          "furqan1k",
-          1865,
-          309
-        ],
-        [
-          "Zhenxuan Xu",
-          919,
-          310
-        ],
-        [
-          "Korokke3",
-          825,
-          312
-        ],
-        [
-          "Daniel Capote",
-          4149,
-          313
-        ],
-        [
-          "kura54",
-          851,
-          314
-        ],
-        [
-          "totori0908",
-          1353,
-          315
-        ],
-        [
-          "Howard",
-          1344,
-          316
-        ],
-        [
-          "wqlun06",
-          898,
-          317
-        ],
-        [
-          "Norwin Yu",
-          2063,
-          318
-        ],
-        [
-          "Shi Luo",
-          1434,
-          319
-        ],
-        [
-          "Mirza Ishrannnnn",
-          494,
-          320
-        ],
-        [
-          "Peco00",
-          686,
-          322
-        ],
-        [
-          "oumei hao",
-          1278,
-          324
-        ],
-        [
-          "datadata",
-          496,
-          325
-        ],
-        [
-          "cimidi",
-          1796,
-          326
-        ],
-        [
-          "RicardoLópez",
-          1193,
-          327
-        ],
-        [
-          "IDistaken",
-          1128,
-          331
-        ],
-        [
-          "Diksha Barnwal",
-          524,
-          332
-        ],
-        [
-          "Aman Atar",
-          1044,
-          333
-        ],
-        [
-          "河西　正寛",
-          1532,
-          334
-        ],
-        [
-          "DS Research ",
-          476,
-          335
-        ],
-        [
-          "Wik_forever",
-          703,
-          336
-        ],
-        [
-          "Eric",
-          823,
-          337
-        ],
-        [
-          "e3k",
-          565,
-          338
-        ],
-        [
-          "LZZZzzzj",
-          540,
-          339
-        ],
-        [
-          "Jules",
-          1213,
-          340
-        ],
-        [
-          "seowoung yoon",
-          2805,
-          342
-        ],
-        [
-          "Lukan",
-          1180,
-          343
-        ],
-        [
-          "sena",
-          623,
-          346
-        ],
-        [
-          "Hu Xingyu",
-          471,
-          349
-        ],
-        [
-          "rabotsu",
-          551,
-          350
-        ],
-        [
-          "ML_Orlov_Dmitry",
-          656,
-          351
-        ],
-        [
-          "Milk Dragon",
-          798,
-          352
-        ],
-        [
-          "yuuuki1111",
-          2275,
-          353
-        ],
-        [
-          "Demongs",
-          3838,
-          354
-        ],
-        [
-          "wei chang",
-          1498,
-          355
-        ],
-        [
-          "ne Artem Savchenko",
-          571,
-          356
-        ],
-        [
-          "Harshita Kumari",
-          961,
-          357
-        ],
-        [
-          "kelley arthur",
-          1062,
-          358
-        ],
-        [
-          "Qian",
-          2238,
-          359
-        ],
-        [
-          "Ritwik@8307",
-          685,
-          360
-        ],
-        [
-          "HeavenOps",
-          683,
-          361
-        ],
-        [
-          "MCsole",
-          2544,
-          362
-        ],
-        [
-          "Himanshu Singh Yadav",
-          2749,
-          363
-        ],
-        [
-          "ANUJ DEV SINGH",
-          615,
-          364
-        ],
-        [
-          "uninhibited-scholar",
-          1432,
-          366
-        ],
-        [
-          "Yueyi LI",
-          1860,
-          369
-        ],
-        [
-          "Haseeb Khan",
-          736,
-          370
-        ],
-        [
-          "junlintianxiak",
-          574,
-          372
-        ],
-        [
-          "Masum Huq",
-          512,
-          376
-        ],
-        [
-          "Pradeep Pujari",
-          5256,
+          "rerun",
+          568,
           382
         ],
         [
-          "Gingsong",
-          737,
+          "Simone De Gasperis",
+          1209,
+          383
+        ],
+        [
+          "Moran Zavdi",
+          891,
+          384
+        ],
+        [
+          "Vladislav Lavrentev",
+          697,
+          385
+        ],
+        [
+          "NonCaffeine",
+          3991,
+          386
+        ],
+        [
+          "goodpjw2008",
+          545,
+          387
+        ],
+        [
+          "parthenos",
+          748,
+          388
+        ],
+        [
+          "hc luo",
+          530,
           389
         ],
         [
-          "BobtheBot369",
-          829,
+          "Dimitar Terziev",
+          507,
           390
         ],
         [
-          "farhan agil al munzid",
-          954,
+          "Tooku",
+          585,
+          392
+        ],
+        [
+          "Morten Middelfart",
+          586,
           393
         ],
         [
-          "Omar Kamal",
-          421,
+          "nerd",
+          4755,
           394
         ],
         [
-          "Valerii Tsaranov",
-          2767,
-          395
-        ],
-        [
-          "YK #3",
-          5170,
+          "???",
+          621,
           397
         ],
         [
-          "Prince AJ CUYOS",
-          1116,
+          "xthixsl_ml",
+          809,
           398
+        ],
+        [
+          "Kevin E R MILLE",
+          634,
+          399
+        ],
+        [
+          "FengLei Dou",
+          1055,
+          401
+        ],
+        [
+          "于湉ztyz11",
+          1222,
+          402
+        ],
+        [
+          "diggua",
+          852,
+          403
+        ],
+        [
+          "hisatarosu",
+          965,
+          404
+        ],
+        [
+          "江东",
+          567,
+          405
+        ],
+        [
+          "Matthew G King",
+          928,
+          407
+        ],
+        [
+          "Kaiji Kuratake",
+          490,
+          408
+        ],
+        [
+          "Amin El-Sebaei",
+          531,
+          409
+        ],
+        [
+          "mlm",
+          908,
+          411
+        ],
+        [
+          "seonpill",
+          4233,
+          412
+        ],
+        [
+          "Octonauts",
+          591,
+          413
+        ],
+        [
+          "Weslie_xyy",
+          1083,
+          414
+        ],
+        [
+          "Aishik Rakshit",
+          2497,
+          415
+        ],
+        [
+          "RaviSharma",
+          1827,
+          416
+        ],
+        [
+          "Simon Pichler",
+          3033,
+          417
+        ],
+        [
+          "frogness",
+          6000,
+          418
+        ],
+        [
+          "AKihiko Katsumata",
+          3759,
+          419
+        ],
+        [
+          "Sampson",
+          1418,
+          420
+        ],
+        [
+          "PituDos",
+          853,
+          421
+        ],
+        [
+          "DD Karpov",
+          985,
+          422
+        ],
+        [
+          "DeeSaa",
+          650,
+          423
+        ],
+        [
+          "Keishu ARUGA",
+          1207,
+          425
+        ],
+        [
+          "xia yunlong",
+          613,
+          426
+        ],
+        [
+          "oduokaji",
+          1851,
+          427
+        ],
+        [
+          "Phú Nguyễn Thị Minh",
+          680,
+          428
+        ],
+        [
+          "datnt114",
+          716,
+          429
+        ],
+        [
+          "kuongan",
+          1436,
+          430
+        ],
+        [
+          "Piyush Agarwal",
+          504,
+          431
+        ],
+        [
+          "Aadit Hire",
+          563,
+          433
+        ],
+        [
+          "Sofrony",
+          639,
+          435
+        ],
+        [
+          "tantan风顺",
+          564,
+          437
+        ],
+        [
+          "Erdi Kant",
+          2485,
+          438
+        ],
+        [
+          "Leonid Khodosevich",
+          878,
+          439
+        ],
+        [
+          "Marcos Garcia Estevez",
+          2801,
+          440
+        ],
+        [
+          "Tyama",
+          583,
+          441
+        ],
+        [
+          "aimafan12",
+          785,
+          446
+        ],
+        [
+          "Nischay Dhankhar",
+          1796,
+          448
+        ],
+        [
+          "mikebeth",
+          1050,
+          449
+        ],
+        [
+          "KaijunLin",
+          715,
+          450
+        ],
+        [
+          "Quantira",
+          956,
+          451
+        ],
+        [
+          "Revanth Tambisetty",
+          1471,
+          452
+        ],
+        [
+          "Toroi",
+          543,
+          453
+        ],
+        [
+          "Edglamee",
+          517,
+          454
+        ],
+        [
+          "lznlznlznlznlzn",
+          830,
+          455
+        ],
+        [
+          "That LLM",
+          645,
+          456
+        ],
+        [
+          "YuyaSuzuki",
+          644,
+          457
+        ],
+        [
+          "Trần Hinh",
+          516,
+          461
+        ],
+        [
+          "tra777",
+          510,
+          466
+        ],
+        [
+          "jinyoung",
+          759,
+          467
+        ],
+        [
+          "cy zhang",
+          843,
+          472
+        ],
+        [
+          "Jingheng Wu",
+          806,
+          481
+        ],
+        [
+          "N_Oukir",
+          1931,
+          482
+        ],
+        [
+          "cdwswb",
+          651,
+          483
+        ],
+        [
+          "dewang2025",
+          952,
+          484
+        ],
+        [
+          "flyinggo",
+          5471,
+          485
+        ],
+        [
+          "Hack2Publish",
+          1126,
+          486
+        ],
+        [
+          "Narodny",
+          1252,
+          487
         ]
       ],
       "passed_by": []
