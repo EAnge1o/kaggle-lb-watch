@@ -1,100 +1,47 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 4007,
+  "total": 4049,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 2777,
+      "rank": 2814,
       "score": 23.9468,
-      "prev_rank": 2718,
+      "prev_rank": 2777,
       "prev_score": 23.9468,
-      "rank_change": -59,
+      "rank_change": -37,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "gatetrimmer",
-          3480,
-          93
+          "Yukai Liu",
+          3192,
+          151
         ],
         [
-          "Dr Subrahmanya Rao",
-          3938,
-          189
+          "Nine1Eight",
+          2920,
+          184
         ],
         [
-          "Aurentium Technologies",
-          3624,
-          192
+          "Nick Zhuhongjia",
+          3986,
+          254
         ],
         [
-          "gogogo",
-          3005,
-          248
-        ],
-        [
-          "shyjin",
-          2745,
-          279
-        ],
-        [
-          "Adamas",
-          3442,
-          298
-        ],
-        [
-          "Hayato Nakamura",
-          3864,
-          388
-        ],
-        [
-          "midasoracle",
+          "Nicolò Toscano",
           3519,
-          492
+          373
         ],
         [
-          "Yuanchen Huang",
-          2975,
-          511
-        ],
-        [
-          "Pierre Baume",
-          3338,
-          523
-        ],
-        [
-          "TsingyuL",
-          3783,
-          542
-        ],
-        [
-          "muhammad-ayyan-aieng",
-          3537,
-          574
-        ],
-        [
-          "Alex Smith",
-          3565,
-          863
-        ],
-        [
-          "Schrödinger's Hungry",
-          3229,
-          1203
-        ],
-        [
-          "Yassine Elkhattam",
-          3915,
-          1651
+          "Alexander R Luz",
+          3480,
+          1711
         ]
       ],
       "passed_by": []
     }
   ],
-  "top1_changed": {
-    "from": "Cat with 2 Qubits",
-    "to": "Entangled Team"
-  }
+  "top1_changed": null
 }

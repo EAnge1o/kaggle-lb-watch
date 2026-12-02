@@ -1,423 +1,198 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "slug": "name-that-llm",
   "name": "Name That LLM",
-  "total": 7601,
+  "total": 7718,
   "tracked": [
     {
       "team_id": "17209087",
       "name": "flagg111",
-      "rank": 572,
+      "rank": 611,
       "score": 0.729,
-      "prev_rank": 488,
+      "prev_rank": 572,
       "prev_score": 0.729,
-      "rank_change": -84,
+      "rank_change": -39,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "OnlyKTFans",
-          794,
-          56
+          "MaiNguyenQuynh",
+          753,
+          95
         ],
         [
-          "Taras Semenchenko",
-          867,
-          61
+          "ctree4113",
+          1470,
+          101
         ],
         [
-          "RB & Tony",
-          740,
-          68
+          "momoon",
+          1754,
+          114
         ],
         [
-          "wsc-MISX",
-          2174,
-          73
-        ],
-        [
-          "MagicBullet",
-          503,
-          89
-        ],
-        [
-          "ccccccyyyyyy",
-          594,
-          111
-        ],
-        [
-          "Daniel Lee",
-          523,
+          "kAIto47802",
+          1343,
           115
         ],
         [
-          "VASU JUNIOR",
+          "Saner Turhaner",
           681,
-          117
+          126
         ],
         [
-          "ABHIRUP DAS",
-          546,
-          379
+          "Kevin Smith",
+          1394,
+          244
         ],
         [
-          "rerun",
-          568,
-          382
+          "bgunshui",
+          1152,
+          465
         ],
         [
-          "Simone De Gasperis",
-          1209,
-          383
+          "Jinuk_Heo",
+          2254,
+          469
         ],
         [
-          "Moran Zavdi",
-          891,
-          384
+          "Muhammad Umer Bhutta",
+          1015,
+          470
         ],
         [
-          "Vladislav Lavrentev",
-          697,
-          385
+          "jane96ss",
+          2218,
+          471
         ],
         [
-          "NonCaffeine",
-          3991,
-          386
-        ],
-        [
-          "goodpjw2008",
-          545,
-          387
-        ],
-        [
-          "parthenos",
-          748,
-          388
-        ],
-        [
-          "hc luo",
-          530,
-          389
-        ],
-        [
-          "Dimitar Terziev",
-          507,
-          390
-        ],
-        [
-          "Tooku",
-          585,
-          392
-        ],
-        [
-          "Morten Middelfart",
-          586,
-          393
-        ],
-        [
-          "nerd",
-          4755,
-          394
-        ],
-        [
-          "???",
-          621,
-          397
-        ],
-        [
-          "xthixsl_ml",
-          809,
-          398
-        ],
-        [
-          "Kevin E R MILLE",
-          634,
-          399
-        ],
-        [
-          "FengLei Dou",
-          1055,
-          401
-        ],
-        [
-          "于湉ztyz11",
-          1222,
-          402
-        ],
-        [
-          "diggua",
-          852,
-          403
-        ],
-        [
-          "hisatarosu",
-          965,
-          404
-        ],
-        [
-          "江东",
-          567,
-          405
-        ],
-        [
-          "Matthew G King",
-          928,
-          407
-        ],
-        [
-          "Kaiji Kuratake",
-          490,
-          408
-        ],
-        [
-          "Amin El-Sebaei",
-          531,
-          409
-        ],
-        [
-          "mlm",
-          908,
-          411
-        ],
-        [
-          "seonpill",
-          4233,
-          412
-        ],
-        [
-          "Octonauts",
-          591,
-          413
-        ],
-        [
-          "Weslie_xyy",
-          1083,
-          414
-        ],
-        [
-          "Aishik Rakshit",
-          2497,
-          415
-        ],
-        [
-          "RaviSharma",
-          1827,
-          416
-        ],
-        [
-          "Simon Pichler",
-          3033,
-          417
-        ],
-        [
-          "frogness",
-          6000,
-          418
-        ],
-        [
-          "AKihiko Katsumata",
-          3759,
-          419
-        ],
-        [
-          "Sampson",
-          1418,
-          420
-        ],
-        [
-          "PituDos",
-          853,
-          421
-        ],
-        [
-          "DD Karpov",
-          985,
-          422
-        ],
-        [
-          "DeeSaa",
-          650,
-          423
-        ],
-        [
-          "Keishu ARUGA",
-          1207,
-          425
-        ],
-        [
-          "xia yunlong",
-          613,
-          426
-        ],
-        [
-          "oduokaji",
-          1851,
-          427
-        ],
-        [
-          "Phú Nguyễn Thị Minh",
-          680,
-          428
-        ],
-        [
-          "datnt114",
-          716,
-          429
-        ],
-        [
-          "kuongan",
-          1436,
-          430
-        ],
-        [
-          "Piyush Agarwal",
-          504,
-          431
-        ],
-        [
-          "Aadit Hire",
-          563,
-          433
-        ],
-        [
-          "Sofrony",
-          639,
-          435
-        ],
-        [
-          "tantan风顺",
-          564,
-          437
-        ],
-        [
-          "Erdi Kant",
-          2485,
-          438
-        ],
-        [
-          "Leonid Khodosevich",
-          878,
-          439
-        ],
-        [
-          "Marcos Garcia Estevez",
-          2801,
-          440
-        ],
-        [
-          "Tyama",
-          583,
-          441
-        ],
-        [
-          "aimafan12",
-          785,
-          446
-        ],
-        [
-          "Nischay Dhankhar",
-          1796,
-          448
-        ],
-        [
-          "mikebeth",
-          1050,
-          449
-        ],
-        [
-          "KaijunLin",
-          715,
-          450
-        ],
-        [
-          "Quantira",
-          956,
-          451
-        ],
-        [
-          "Revanth Tambisetty",
-          1471,
-          452
-        ],
-        [
-          "Toroi",
-          543,
-          453
-        ],
-        [
-          "Edglamee",
-          517,
-          454
-        ],
-        [
-          "lznlznlznlznlzn",
-          830,
-          455
-        ],
-        [
-          "That LLM",
-          645,
-          456
-        ],
-        [
-          "YuyaSuzuki",
-          644,
-          457
-        ],
-        [
-          "Trần Hinh",
-          516,
-          461
-        ],
-        [
-          "tra777",
-          510,
-          466
-        ],
-        [
-          "jinyoung",
-          759,
-          467
-        ],
-        [
-          "cy zhang",
-          843,
+          "shanxianzheng",
+          5864,
           472
         ],
         [
-          "Jingheng Wu",
-          806,
+          "Jinbao",
+          2035,
+          474
+        ],
+        [
+          "En",
+          651,
+          475
+        ],
+        [
+          "Nguyễn Trần Thanh Bình",
+          1167,
+          476
+        ],
+        [
+          "Name That What",
+          4763,
+          477
+        ],
+        [
+          "Hironobukawaguchi",
+          836,
+          478
+        ],
+        [
+          "kyuringo0312",
+          713,
+          479
+        ],
+        [
+          "Abhignyan Sonowal",
+          1448,
           481
         ],
         [
-          "N_Oukir",
-          1931,
+          "AADIGUPTA",
+          4566,
           482
         ],
         [
-          "cdwswb",
-          651,
+          "Rapha",
+          709,
           483
         ],
         [
-          "dewang2025",
-          952,
+          "Rémi Faucon",
+          678,
           484
         ],
         [
-          "flyinggo",
-          5471,
+          "天沐凉风",
+          1507,
           485
         ],
         [
-          "Hack2Publish",
-          1126,
+          "つるげーねふ",
+          617,
           486
         ],
         [
-          "Narodny",
-          1252,
-          487
+          "Spirhua",
+          887,
+          489
+        ],
+        [
+          "SeshuRaju 🧘‍♂️",
+          2758,
+          490
+        ],
+        [
+          "jiejiejie123",
+          909,
+          491
+        ],
+        [
+          "Mehedi",
+          4265,
+          493
+        ],
+        [
+          "goad",
+          850,
+          494
+        ],
+        [
+          "nammovuivui",
+          3976,
+          495
+        ],
+        [
+          "Juhong Park",
+          668,
+          497
+        ],
+        [
+          "Xiaguang784",
+          614,
+          510
+        ],
+        [
+          "zuang",
+          846,
+          528
+        ],
+        [
+          "Lingzhenxu",
+          2051,
+          529
+        ],
+        [
+          "AhmedAL-Qurri",
+          3534,
+          530
+        ],
+        [
+          "TonightIsOver",
+          764,
+          531
+        ],
+        [
+          "Osama",
+          903,
+          539
         ]
       ],
       "passed_by": []
