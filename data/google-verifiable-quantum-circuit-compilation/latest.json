@@ -1,43 +1,88 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 4049,
+  "total": 4123,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 2814,
+      "rank": 2876,
       "score": 23.9468,
-      "prev_rank": 2777,
+      "prev_rank": 2814,
       "prev_score": 23.9468,
-      "rank_change": -37,
+      "rank_change": -62,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "Yukai Liu",
-          3192,
-          151
+          "Taki Wang",
+          3759,
+          344
         ],
         [
-          "Nine1Eight",
-          2920,
-          184
+          "THIRUPATHI KANNAN K",
+          3955,
+          435
         ],
         [
-          "Nick Zhuhongjia",
-          3986,
-          254
+          "hiro125f",
+          3269,
+          462
         ],
         [
-          "Nicolò Toscano",
-          3519,
-          373
+          "and more",
+          3826,
+          481
         ],
         [
-          "Alexander R Luz",
-          3480,
-          1711
+          "ymg_aq",
+          3314,
+          554
+        ],
+        [
+          "Jin Huannian",
+          4034,
+          565
+        ],
+        [
+          "Shubhaang Kataruka",
+          3794,
+          586
+        ],
+        [
+          "Eos",
+          3687,
+          605
+        ],
+        [
+          "lllleeeo",
+          2983,
+          608
+        ],
+        [
+          "Liu YiHang",
+          2902,
+          673
+        ],
+        [
+          "- Rovetta B. Gastón A. ",
+          3334,
+          1800
+        ],
+        [
+          "Ricardo Lu",
+          4013,
+          1927
+        ],
+        [
+          "Andrew Chen",
+          2922,
+          2699
+        ],
+        [
+          "Manuel Lopez Palma",
+          2926,
+          2717
         ]
       ],
       "passed_by": []

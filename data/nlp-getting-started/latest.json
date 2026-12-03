@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "slug": "nlp-getting-started",
   "name": "Natural Language Processing with Disaster Tweets",
-  "total": 705,
+  "total": 714,
   "tracked": [
     {
       "team_id": "17227733",
       "name": "flagg111",
-      "rank": 117,
+      "rank": 119,
       "score": 0.84155,
       "prev_rank": 117,
       "prev_score": 0.84155,
-      "rank_change": 0,
+      "rank_change": -2,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "Giselle Vianna",
-          221,
-          114
+          "Noah Winkelman",
+          285,
+          57
         ]
       ],
       "passed_by": []
