@@ -3,18 +3,18 @@
   <text x="28" y="38" font-family="Segoe UI,sans-serif" font-size="14" fill="#58a6ff">Name That LLM
     <tspan fill="#8b949e" font-size="12"> · lbwatch</tspan>
   </text>
-  <text x="692" y="38" text-anchor="end" font-family="Segoe UI,sans-serif" font-size="12" fill="#8b949e">更新 2026-12-03</text>
+  <text x="692" y="38" text-anchor="end" font-family="Segoe UI,sans-serif" font-size="12" fill="#8b949e">更新 2026-12-04</text>
 
-  <text x="28" y="100" font-family="Segoe UI,sans-serif" font-size="46" font-weight="700" fill="#e6edf3">#689</text>
-  <text x="128" y="100" font-family="Segoe UI,sans-serif" font-size="16" fill="#8b949e">/ 7893 队</text>
+  <text x="28" y="100" font-family="Segoe UI,sans-serif" font-size="46" font-weight="700" fill="#e6edf3">#750</text>
+  <text x="128" y="100" font-family="Segoe UI,sans-serif" font-size="16" fill="#8b949e">/ 8045 队</text>
   <text x="28" y="136" font-family="Segoe UI,sans-serif" font-size="15" fill="#008ABC">score 0.72900</text>
-  <text x="250" y="120" font-size="20" fill="#f85149">↓78</text>
+  <text x="250" y="120" font-size="20" fill="#f85149">↓61</text>
 
   <line x1="350" y1="40" x2="692" y2="40" stroke="#30363d" stroke-dasharray="3 3"/>
   <line x1="350" y1="160" x2="692" y2="160" stroke="#30363d" stroke-dasharray="3 3"/>
-  <path d="M350.0,148.7 L376.4,154.0 L389.6,136.1 L402.8,140.1 L416.0,143.6 L429.2,146.3 L442.4,148.4 L455.6,151.3 L468.8,50.6 L482.0,49.8 L495.2,52.8 L508.4,58.4 L521.6,64.7 L534.8,50.5 L548.0,60.6 L561.2,69.5 L574.4,74.2 L587.6,79.1 L600.8,82.9 L614.0,46.0 L627.2,49.2 L640.4,51.6 L653.6,54.4 L666.8,55.7 L680.0,58.2 L680.0,58.2 L350.0,154 Z" fill="#008ABC" opacity="0.15"/>
-  <polyline points="350.0,148.7 376.4,154.0 389.6,136.1 402.8,140.1 416.0,143.6 429.2,146.3 442.4,148.4 455.6,151.3 468.8,50.6 482.0,49.8 495.2,52.8 508.4,58.4 521.6,64.7 534.8,50.5 548.0,60.6 561.2,69.5 574.4,74.2 587.6,79.1 600.8,82.9 614.0,46.0 627.2,49.2 640.4,51.6 653.6,54.4 666.8,55.7 680.0,58.2" fill="none" stroke="#008ABC" stroke-width="2"/>
-  <circle cx="680.0" cy="58.2" r="3.5" fill="#008ABC"/>
+  <path d="M350.0,148.7 L375.4,154.0 L388.1,136.1 L400.8,140.1 L413.5,143.6 L426.2,146.3 L438.8,148.4 L451.5,151.3 L464.2,50.6 L476.9,49.8 L489.6,52.8 L502.3,58.4 L515.0,64.7 L527.7,50.5 L540.4,60.6 L553.1,69.5 L565.8,74.2 L578.5,79.1 L591.2,82.9 L603.8,46.0 L616.5,49.2 L629.2,51.6 L641.9,54.4 L654.6,55.7 L667.3,58.2 L680.0,60.2 L680.0,60.2 L350.0,154 Z" fill="#008ABC" opacity="0.15"/>
+  <polyline points="350.0,148.7 375.4,154.0 388.1,136.1 400.8,140.1 413.5,143.6 426.2,146.3 438.8,148.4 451.5,151.3 464.2,50.6 476.9,49.8 489.6,52.8 502.3,58.4 515.0,64.7 527.7,50.5 540.4,60.6 553.1,69.5 565.8,74.2 578.5,79.1 591.2,82.9 603.8,46.0 616.5,49.2 629.2,51.6 641.9,54.4 654.6,55.7 667.3,58.2 680.0,60.2" fill="none" stroke="#008ABC" stroke-width="2"/>
+  <circle cx="680.0" cy="60.2" r="3.5" fill="#008ABC"/>
 
   <text x="350" y="184" font-family="Segoe UI,sans-serif" font-size="11" fill="#8b949e">名次曲线（越高越好，最佳 #316，出现在 2026-11-28）</text>
   <text x="692" y="184" text-anchor="end" font-family="Segoe UI,sans-serif" font-size="11" fill="#8b949e">lbwatch · 数据来自 Public LB 快照</text>
