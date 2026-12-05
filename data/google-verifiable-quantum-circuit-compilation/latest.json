@@ -1,53 +1,58 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 4193,
+  "total": 4233,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 2934,
+      "rank": 2968,
       "score": 23.9468,
-      "prev_rank": 2876,
+      "prev_rank": 2934,
       "prev_score": 23.9468,
-      "rank_change": -58,
+      "rank_change": -34,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "Zihao Zeng",
-          3013,
-          137
+          "Quang Anh Đặng",
+          3187,
+          422
         ],
         [
-          "RangerSnow",
-          3401,
-          164
+          "Nicholas Hui",
+          3266,
+          428
         ],
         [
-          "Shivam Johri",
-          3544,
-          259
+          "JackGong",
+          3031,
+          761
         ],
         [
-          "TrainHeliumPool",
-          3468,
-          578
+          "kaho law",
+          3639,
+          805
         ],
         [
-          "Rafael JJ Morel",
-          4108,
-          845
+          "Peizhen Zheng",
+          3440,
+          1806
         ],
         [
-          "leomaxuz",
-          3192,
-          2382
+          "Will Mitchell",
+          3396,
+          1837
         ],
         [
-          "Marcus Vinicius",
-          3226,
-          2728
+          "avazaku",
+          3073,
+          1895
+        ],
+        [
+          "Joel Wohlhauser",
+          3271,
+          2292
         ]
       ],
       "passed_by": []

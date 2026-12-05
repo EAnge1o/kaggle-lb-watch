@@ -5,17 +5,17 @@
 
 | 比赛 | 我的名次 | 较上次 | 分数 | 更新 |
 |---|---|---|---|---|
-| [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started/leaderboard) | #120 / 724 | ↓1 | 0.84155 | 12-04 |
-| [Digit Recognizer](https://www.kaggle.com/competitions/digit-recognizer/leaderboard) | #150 / 1506 | ↓1 | 0.99628 | 12-04 |
+| [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started/leaderboard) | #123 / 731 | ↓3 | 0.84155 | 12-05 |
+| [Digit Recognizer](https://www.kaggle.com/competitions/digit-recognizer/leaderboard) | #149 / 1503 | ↑1 | 0.99628 | 12-05 |
 | [Predicting Credit Card Fraud](https://www.kaggle.com/competitions/playground-series-s6e11/leaderboard) | #211 / 3634 | ↓95 | 0.95779 | 11-30 |
 | [Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard) | #508 / 7201 | ↓1 | 0.20000 | 12-02 |
-| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm/leaderboard) | #750 / 8045 | ↓61 | 0.72900 | 12-04 |
-| [House Prices - Advanced Regression Techniques](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/leaderboard) | #880 / 4632 | ↑10 | 0.12120 | 12-04 |
-| [Enveda CASMI26](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard) | #911 / 6492 | ↑73 | 0.51200 | 12-02 |
-| [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026/leaderboard) | #1268 / 4027 | ↓183 | 126570.00000 | 12-02 |
-| [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) | #2934 / 4193 | ↓58 | 23.94680 | 12-04 |
-| [Smart Buildings Competition](https://www.kaggle.com/competitions/neurips-2026-smart-buildings/leaderboard) | — | — | — | 12-04 |
-| [Spaceship Titanic](https://www.kaggle.com/competitions/spaceship-titanic/leaderboard) | — | — | — | 12-04 |
+| [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026/leaderboard) | #557 / 4481 | ↑25 | 125211.00000 | 12-05 |
+| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm/leaderboard) | #779 / 8130 | ↓29 | 0.72900 | 12-05 |
+| [House Prices - Advanced Regression Techniques](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/leaderboard) | #890 / 4641 | ↓10 | 0.12120 | 12-05 |
+| [Enveda CASMI26](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard) | #1233 / 6829 | ↓203 | 0.51700 | 12-05 |
+| [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) | #2968 / 4233 | ↓34 | 23.94680 | 12-05 |
+| [Smart Buildings Competition](https://www.kaggle.com/competitions/neurips-2026-smart-buildings/leaderboard) | — | — | — | 12-05 |
+| [Spaceship Titanic](https://www.kaggle.com/competitions/spaceship-titanic/leaderboard) | — | — | — | 12-05 |
 
 <details>
 <summary>🖼 全部排名卡片（9 张）</summary>
