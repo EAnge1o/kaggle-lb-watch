@@ -1,153 +1,213 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "slug": "name-that-llm",
   "name": "Name That LLM",
-  "total": 8130,
+  "total": 8273,
   "tracked": [
     {
       "team_id": "17209087",
       "name": "flagg111",
-      "rank": 779,
+      "rank": 824,
       "score": 0.729,
-      "prev_rank": 750,
+      "prev_rank": 779,
       "prev_score": 0.729,
-      "rank_change": -29,
+      "rank_change": -45,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "Zhenlan",
-          2254,
-          75
+          "Myo Min Htet(wnp)🇲🇲",
+          1387,
+          70
         ],
         [
-          "rurumi",
-          995,
-          145
+          "John Doe",
+          1755,
+          83
         ],
         [
-          "Bruce Young",
-          1573,
-          623
+          "Guntumadugu Mukesh",
+          1704,
+          113
         ],
         [
-          "Jianrong Wen",
-          2878,
-          624
+          "itsuki-data",
+          1692,
+          650
         ],
         [
-          "I Zaznov",
-          1230,
-          625
+          "d46ak88",
+          1954,
+          652
         ],
         [
-          "Anubisyy",
-          3317,
-          626
+          "susuky",
+          3719,
+          654
         ],
         [
-          "UzbekFermers",
-          1571,
-          627
+          "Pirhosseinlou",
+          2184,
+          656
         ],
         [
-          "Samarth",
-          868,
-          628
+          "swagotam malakar",
+          2942,
+          657
         ],
         [
-          "weiqilin-x12w",
-          1912,
-          629
+          "Xiaoning Yu3",
+          4232,
+          658
         ],
         [
-          "Fighting Gold",
-          3224,
-          630
+          "cosmorin",
+          851,
+          660
         ],
         [
-          "Kryptonite",
-          1365,
-          631
+          "tourist",
+          1427,
+          661
         ],
         [
-          "chrich ku",
-          909,
-          632
+          "k-void",
+          7473,
+          662
         ],
         [
-          "Rinat Kurbanov",
-          2159,
-          633
+          "Aditya Rabb",
+          1899,
+          663
         ],
         [
-          "aifycer",
-          1960,
-          634
+          "syhyh666",
+          1592,
+          665
         ],
         [
-          "TeriMummyMeriFanRokleIfUCan",
-          1201,
-          635
+          "Lidocane",
+          4716,
+          666
         ],
         [
-          "AAADomian12138",
-          1170,
-          638
+          "Eishkaran Singh",
+          1565,
+          667
         ],
         [
-          "sai error",
-          1744,
-          639
+          "cold_star",
+          2462,
+          668
         ],
         [
-          "t-ngtn",
-          2383,
-          640
+          "doctor",
+          823,
+          669
         ],
         [
-          "Tansky",
-          1000,
-          641
+          "hyposelenia",
+          866,
+          670
         ],
         [
-          "Subham Sharma",
-          4172,
-          642
+          "ArdiaNova",
+          6000,
+          671
         ],
         [
-          "huanansu",
-          791,
-          643
+          "Avineesh Arora",
+          1644,
+          672
         ],
         [
-          "Md Mobashir Rahman",
-          2828,
-          645
+          "otter_0714",
+          964,
+          673
         ],
         [
-          "SunYupeng",
-          4338,
-          646
+          "Vidhi Waghela",
+          2164,
+          674
         ],
         [
-          "liuxinchang",
-          962,
-          664
+          "Vedanshu Nishad",
+          6388,
+          675
         ],
         [
-          "K Wayne",
-          984,
+          "C50",
+          1384,
+          678
+        ],
+        [
+          "SAMOILOV MIKHAIL",
+          1123,
+          679
+        ],
+        [
+          "wangyujie827",
+          2056,
+          680
+        ],
+        [
+          "Yushen Nie",
+          1038,
+          681
+        ],
+        [
+          "Taimo",
+          1820,
           682
         ],
         [
-          "chenshiyo",
-          997,
+          "FanZhang",
+          1306,
           683
         ],
         [
-          "Elie",
-          1098,
+          "AkiraIshikawa",
+          1453,
+          684
+        ],
+        [
+          "Kenny Lin",
+          1355,
+          685
+        ],
+        [
+          "Hasan Kalın",
+          2668,
+          688
+        ],
+        [
+          "aamir34224",
+          1024,
           702
+        ],
+        [
+          "Bone Sue",
+          1365,
+          725
+        ],
+        [
+          "starfallhour",
+          2968,
+          756
+        ],
+        [
+          "Rian",
+          1095,
+          757
+        ],
+        [
+          "Dulnith Liyanage",
+          1101,
+          758
+        ],
+        [
+          "marvelousu",
+          845,
+          759
         ]
       ],
       "passed_by": []

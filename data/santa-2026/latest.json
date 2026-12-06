@@ -1,1025 +1,1285 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "slug": "santa-2026",
   "name": "Santa 2026 - The Elf Calculator",
-  "total": 4481,
+  "total": 4617,
   "tracked": [
     {
       "team_id": "17417270",
       "name": "flagg111",
-      "rank": 557,
-      "score": 125211.0,
-      "prev_rank": 582,
-      "prev_score": 125222.0,
-      "rank_change": 25,
-      "score_delta": -11.0,
+      "rank": 358,
+      "score": 125150.0,
+      "prev_rank": 557,
+      "prev_score": 125211.0,
+      "rank_change": 199,
+      "score_delta": -61.0,
       "passed_me": [
         [
-          "Jesse Bullard",
-          818,
-          174
+          "Sumi",
+          963,
+          62
         ],
         [
-          "samuel tan",
-          1530,
+          "Xinzex",
+          683,
+          94
+        ],
+        [
+          "leo_turing",
+          1973,
+          116
+        ],
+        [
+          "Elf Ti84",
+          865,
+          143
+        ],
+        [
+          "tk",
+          824,
+          169
+        ],
+        [
+          "Salut Monde",
+          903,
+          180
+        ],
+        [
+          "moimoi",
+          581,
           187
         ],
         [
-          "Nightfarer",
-          1232,
-          248
+          "Derrick Kwan",
+          687,
+          192
         ],
         [
-          "Chang Pengyu",
-          1507,
-          250
+          "断罪の孤高の神・大宇宙草莓覇皇",
+          1101,
+          193
         ],
         [
-          "Masashi Nishimoto",
-          633,
-          251
+          "insuperabilehart",
+          1947,
+          201
         ],
         [
-          "David Diaz",
-          1144,
-          256
+          "Emre Bayram",
+          2464,
+          210
         ],
         [
-          "freetoplay",
-          817,
-          260
+          "InnoAce",
+          691,
+          213
         ],
         [
-          "RockSnow",
-          822,
+          "ykhnkf",
+          837,
+          223
+        ],
+        [
+          "BIT-DreamTeam",
+          819,
+          230
+        ],
+        [
+          "liu xuu",
+          843,
           268
         ],
         [
-          "ianchute",
-          774,
-          274
+          "Sungsu Hyun",
+          866,
+          272
         ],
         [
-          "seddik turki",
-          759,
-          275
+          "John_achitek",
+          1596,
+          282
         ],
         [
-          "Ivan Gevorkov",
-          1212,
-          289
+          "Carolin Heidt",
+          852,
+          290
         ],
         [
-          "selam ya",
-          664,
-          295
-        ],
-        [
-          "Xynitra Devs",
-          634,
-          298
-        ],
-        [
-          "Meet",
+          "uncle Lee23",
           867,
-          299
+          293
         ],
         [
-          "gtuli",
-          1024,
-          303
+          "Owais Khan",
+          1204,
+          310
         ],
         [
-          "nathanael rk",
-          1597,
-          305
+          "Pratham Jain",
+          561,
+          314
         ],
         [
-          "Tenent",
-          1040,
-          307
+          "Shuhan Yang",
+          676,
+          322
         ],
         [
-          "NonCaffeine",
-          1166,
-          308
-        ],
-        [
-          "poor old man",
-          763,
-          315
-        ],
-        [
-          "dingcl",
-          737,
+          "徐孜恒",
+          908,
           325
         ],
         [
-          "@zalea",
-          644,
-          332
+          "Sathvik Konda",
+          568,
+          326
         ],
         [
-          "Gramath",
-          1871,
-          335
+          "webmaking",
+          610,
+          333
         ],
         [
-          "Colton Downing",
-          584,
-          336
-        ],
-        [
-          "Asterios Panoras",
-          1045,
-          341
-        ],
-        [
-          "Ayush Khandwe",
-          620,
-          342
-        ],
-        [
-          "Masum Huq",
-          672,
+          "Santa&Elf",
+          567,
           343
-        ],
-        [
-          "Kafuu Chino",
-          789,
-          347
-        ],
-        [
-          "CYPHERION",
-          592,
-          348
-        ],
-        [
-          "Duy Anh Đào",
-          1709,
-          353
-        ],
-        [
-          "Dmitry Kozlov",
-          1286,
-          354
-        ],
-        [
-          "Manoj Manikandan",
-          606,
-          357
-        ],
-        [
-          "pandacat-ai",
-          614,
-          363
-        ],
-        [
-          "HongchenDai",
-          794,
-          367
-        ],
-        [
-          "Daniel Silalahi",
-          761,
-          368
-        ],
-        [
-          "Mohammad Yaser Hussain",
-          1902,
-          369
-        ],
-        [
-          "yunshangwu",
-          806,
-          375
-        ],
-        [
-          "arshad shaik kaggle",
-          1082,
-          378
-        ],
-        [
-          "Issac “Izreal” Davis",
-          602,
-          382
-        ],
-        [
-          "RangerSnow",
-          894,
-          383
-        ],
-        [
-          "Santiago Maniches",
-          612,
-          384
-        ],
-        [
-          "Hữu Thành Lương",
-          802,
-          388
-        ],
-        [
-          "邓紫棋牛逼",
-          1900,
-          391
-        ],
-        [
-          "Sal",
-          1574,
-          393
-        ],
-        [
-          "Haywood Ublome",
-          1087,
-          395
-        ],
-        [
-          "tyz123456",
-          646,
-          396
-        ],
-        [
-          "Sharad9369",
-          661,
-          397
-        ],
-        [
-          "kglctf",
-          1129,
-          398
-        ],
-        [
-          "Anvith Pothula",
-          604,
-          407
-        ],
-        [
-          "xiang W",
-          1058,
-          409
-        ],
-        [
-          "tonton ziru (豚汁)",
-          600,
-          411
-        ],
-        [
-          "adm1nx",
-          668,
-          412
-        ],
-        [
-          "Vladyslav Sorochynskyi",
-          1542,
-          415
-        ],
-        [
-          "Tân Lưu Xuân",
-          1072,
-          417
-        ],
-        [
-          "chatgpt plus",
-          1456,
-          419
-        ],
-        [
-          "Ali",
-          845,
-          462
-        ],
-        [
-          "Thierry Nyembo",
-          1404,
-          476
-        ],
-        [
-          "jackchen1207",
-          619,
-          479
-        ],
-        [
-          "yucheng xu1",
-          751,
-          484
-        ],
-        [
-          "Robert Baburin",
-          965,
-          495
-        ],
-        [
-          "htsbrer",
-          1193,
-          503
-        ],
-        [
-          "Shhaurya_Jaiswal004",
-          1213,
-          506
-        ],
-        [
-          "ShunkiKyoya",
-          1750,
-          513
-        ],
-        [
-          "DarcShelly",
-          725,
-          517
-        ],
-        [
-          "Maham Haroon",
-          931,
-          518
-        ],
-        [
-          "KURD | SEMO",
-          754,
-          519
-        ],
-        [
-          "Santa之计算达人",
-          2259,
-          522
-        ],
-        [
-          "khj1222",
-          825,
-          527
-        ],
-        [
-          "山田チー",
-          933,
-          533
-        ],
-        [
-          "Harshini Reddy",
-          853,
-          534
-        ],
-        [
-          "WQing_Z",
-          970,
-          535
-        ],
-        [
-          "Born Lazy, Forced to Work",
-          636,
-          538
-        ],
-        [
-          "Mateusz Jastrzębski",
-          757,
-          543
-        ],
-        [
-          "akoynk",
-          2503,
-          544
-        ],
-        [
-          "LinearBasis",
-          2350,
-          545
-        ],
-        [
-          "Mohamed Ali Akif",
-          743,
-          546
-        ],
-        [
-          "the grinch",
-          1845,
-          547
-        ],
-        [
-          "brownrv",
-          655,
-          548
-        ],
-        [
-          "Ftps",
-          658,
-          549
-        ],
-        [
-          "ryan panda",
-          767,
-          550
-        ],
-        [
-          "lachlan mayes",
-          650,
-          552
-        ],
-        [
-          "Harijs Ceriņš",
-          640,
-          553
-        ],
-        [
-          "九条璃雨",
-          671,
-          554
-        ],
-        [
-          "Abdoul Aw",
-          660,
-          556
         ]
       ],
       "passed_by": [
         [
-          "JeongHyun Won",
-          277,
-          559
+          "Qiusui66",
+          261,
+          360
         ],
         [
-          "Pratham Jain",
-          388,
-          561
+          "Roberto Mansur",
+          331,
+          362
         ],
         [
-          "yuna5577",
+          "tizawa3",
+          413,
+          363
+        ],
+        [
+          "Eduardo Wizentier",
+          333,
+          364
+        ],
+        [
+          "alimpolat",
+          327,
+          365
+        ],
+        [
+          "goodpjw2008",
+          345,
+          366
+        ],
+        [
+          "julymarc",
+          323,
+          368
+        ],
+        [
+          "Micheal Kinney",
+          324,
+          369
+        ],
+        [
+          "Othniel Obasi",
+          317,
+          370
+        ],
+        [
+          "Marco Būeler",
+          329,
+          371
+        ],
+        [
+          "Krisztián Végh",
+          403,
+          372
+        ],
+        [
+          "Arpit Jain",
+          330,
+          373
+        ],
+        [
+          "okkoj bjj",
+          319,
+          374
+        ],
+        [
+          "AutoSubmitter",
+          291,
+          375
+        ],
+        [
+          "Ryo",
+          551,
+          376
+        ],
+        [
+          "Dyego Sousa",
+          318,
+          377
+        ],
+        [
+          "Alex Ahern",
+          296,
+          378
+        ],
+        [
+          "llmcini",
+          320,
+          381
+        ],
+        [
+          "Dangut001",
+          339,
+          383
+        ],
+        [
+          "Mark Diamond",
+          338,
+          386
+        ],
+        [
+          "Jh.Wang",
+          328,
+          387
+        ],
+        [
+          "Munansa",
+          350,
+          389
+        ],
+        [
+          "Nai Loong",
+          340,
+          391
+        ],
+        [
+          "Gramath",
+          335,
+          393
+        ],
+        [
+          "Thiago Mantuani",
+          358,
+          394
+        ],
+        [
+          "Ishan Karnick",
+          371,
+          395
+        ],
+        [
+          "NonCaffeine",
+          308,
+          396
+        ],
+        [
+          "taruki.",
+          322,
+          397
+        ],
+        [
+          "yusuke",
+          334,
+          398
+        ],
+        [
+          "Marlubie",
+          404,
+          399
+        ],
+        [
+          "Koi",
+          344,
+          400
+        ],
+        [
+          "yun2013",
+          365,
+          402
+        ],
+        [
+          "Colton Downing",
+          336,
+          403
+        ],
+        [
+          "Rohan Jhunjhunwala",
+          386,
+          404
+        ],
+        [
+          "Joan-Marc Fisa Gol",
+          359,
+          405
+        ],
+        [
+          "RangerSnow",
+          383,
+          406
+        ],
+        [
+          "Angga HarioWibowo",
+          362,
+          407
+        ],
+        [
+          "Forrest",
+          337,
+          409
+        ],
+        [
+          "Sharad9369",
+          397,
+          410
+        ],
+        [
+          "Lai Quang Tuyen",
+          355,
+          412
+        ],
+        [
+          "恍恍惚惚",
+          392,
+          416
+        ],
+        [
+          "CYPHERION",
+          348,
+          417
+        ],
+        [
+          "alex chilton",
+          349,
+          418
+        ],
+        [
+          "godzilla1234",
+          387,
+          419
+        ],
+        [
+          "looking for a job and a wife",
+          294,
+          420
+        ],
+        [
+          "Олег Витальевич Вдовин",
+          351,
+          421
+        ],
+        [
+          "Mullen",
           399,
+          424
+        ],
+        [
+          "sleep1347",
+          401,
+          428
+        ],
+        [
+          "henryyiyi",
+          376,
+          429
+        ],
+        [
+          "Santiago Maniches",
+          384,
+          430
+        ],
+        [
+          "tonton ziru (豚汁)",
+          411,
+          432
+        ],
+        [
+          "MartinBarus",
+          212,
+          433
+        ],
+        [
+          "khj1222",
+          527,
+          435
+        ],
+        [
+          "Chafuuu",
+          523,
+          436
+        ],
+        [
+          "Neha Das",
+          313,
+          439
+        ],
+        [
+          "Mohammadjafar Zamani",
+          283,
+          441
+        ],
+        [
+          "Tenent",
+          307,
+          443
+        ],
+        [
+          "Nguyễn Châu Tấn Cường",
+          302,
+          444
+        ],
+        [
+          "Abdoul Aw",
+          556,
+          449
+        ],
+        [
+          "CauVang_c3a",
+          400,
+          451
+        ],
+        [
+          "Elariz Taghiyev",
+          405,
+          452
+        ],
+        [
+          "jindata",
+          402,
+          453
+        ],
+        [
+          "Anvith Pothula",
+          407,
+          456
+        ],
+        [
+          "gurume",
+          416,
+          458
+        ],
+        [
+          "Hữu Thành Lương",
+          388,
+          461
+        ],
+        [
+          "Asyhar asyhar",
+          321,
+          462
+        ],
+        [
+          "vjb",
+          361,
+          467
+        ],
+        [
+          "Jemmaica Lapuz",
+          370,
+          469
+        ],
+        [
+          "Junior_ak",
+          356,
+          471
+        ],
+        [
+          "Nguyễn Hữu Công",
+          389,
+          474
+        ],
+        [
+          "NICOLAS B. QUIROZ, MD",
+          374,
+          475
+        ],
+        [
+          "John Taylor (AI)",
+          414,
+          476
+        ],
+        [
+          "Takayuki Michishita",
+          385,
+          477
+        ],
+        [
+          "Malyshev Danil",
+          381,
+          478
+        ],
+        [
+          "yunshangwu",
+          375,
+          479
+        ],
+        [
+          "chungkuangwen",
+          366,
+          480
+        ],
+        [
+          "Edge",
+          380,
+          482
+        ],
+        [
+          "Sal",
+          393,
+          483
+        ],
+        [
+          "JVVK",
+          512,
+          485
+        ],
+        [
+          "ゴロ・イ",
+          310,
+          486
+        ],
+        [
+          "Victor",
+          421,
+          490
+        ],
+        [
+          "yyl0624",
+          352,
+          492
+        ],
+        [
+          "Asterios Panoras",
+          341,
+          499
+        ],
+        [
+          "Duy Anh Đào",
+          353,
+          500
+        ],
+        [
+          "Kafuu Chino",
+          347,
+          516
+        ],
+        [
+          "A & Y",
+          427,
+          521
+        ],
+        [
+          "Peng Wang",
+          458,
+          522
+        ],
+        [
+          "Pınar Aksoy",
+          487,
+          523
+        ],
+        [
+          "pandacat-ai",
+          363,
+          535
+        ],
+        [
+          "Younjihoon",
+          526,
+          537
+        ],
+        [
+          "Mohamed Ali Akif",
+          546,
+          554
+        ],
+        [
+          "YJR",
+          461,
           564
         ],
         [
-          "Gibran Fayzati",
-          577,
-          565
+          "Hetchy",
+          418,
+          572
         ],
         [
-          "Santa&Elf",
-          405,
-          567
-        ],
-        [
-          "_hans",
-          546,
-          569
-        ],
-        [
-          "Harsh Ranjan",
-          556,
-          575
-        ],
-        [
-          "marinaio 4",
-          522,
-          580
-        ],
-        [
-          "moimoi",
-          452,
-          581
-        ],
-        [
-          "LeeVvin",
-          464,
+          "Kotaro Terada",
+          151,
           582
         ],
         [
-          "George Kioko",
-          449,
+          "Lesem",
+          516,
+          583
+        ],
+        [
+          "PhantomPharaoh",
+          460,
+          584
+        ],
+        [
+          "bx33661",
+          501,
           585
         ],
         [
-          "kdylky",
-          514,
-          587
+          "Robert Baburin",
+          495,
+          586
         ],
         [
-          "Mukkai Krishnamoorthy",
-          520,
-          591
+          "ianchute",
+          274,
+          589
         ],
         [
-          "dan mx",
-          531,
+          "Surya Bhattiprol",
+          326,
+          592
+        ],
+        [
+          "GOSS",
+          410,
           595
         ],
         [
-          "Xuesong Hou",
-          535,
-          597
-        ],
-        [
-          "Alejoair7",
-          557,
-          608
-        ],
-        [
-          "Nurman sutriyanto",
-          549,
-          612
-        ],
-        [
-          "Knight Fork",
-          482,
-          613
-        ],
-        [
-          "Rao Shehan",
-          554,
-          614
-        ],
-        [
-          "Sung Heo",
-          451,
+          "xxxxxxxxxxxxxxxxxx",
+          254,
           616
         ],
         [
-          "wangjianling",
-          550,
-          620
+          "Shubham Vankalas",
+          468,
+          617
         ],
         [
-          "たかゆき",
-          473,
-          642
+          "Akmalkhodja Zaynidinov",
+          539,
+          618
         ],
         [
-          "test_program",
-          499,
-          645
+          "Satej Raste",
+          390,
+          625
         ],
         [
-          "Vibenautixs",
-          544,
+          "Harijs Ceriņš",
+          553,
+          631
+        ],
+        [
+          "aarav maheshwari1",
+          486,
+          632
+        ],
+        [
+          "silliest of them all",
+          508,
+          633
+        ],
+        [
+          "brownrv",
+          548,
+          635
+        ],
+        [
+          "haru_426",
+          457,
+          649
+        ],
+        [
+          "BXZ2003",
+          469,
+          650
+        ],
+        [
+          "Masashi Nishimoto",
+          251,
+          651
+        ],
+        [
+          "@zalea",
+          332,
+          654
+        ],
+        [
+          "xutao26",
+          493,
+          660
+        ],
+        [
+          "Munshi-PremChand",
+          304,
+          661
+        ],
+        [
+          "Cintyccat",
+          211,
+          662
+        ],
+        [
+          "Ayodeji Adesegun",
+          507,
           663
         ],
         [
-          "Haoming Yang",
-          542,
-          664
+          "horon loop",
+          364,
+          665
         ],
         [
-          "rikirinjani",
-          541,
-          675
+          "TonF",
+          234,
+          669
         ],
         [
-          "prvsiyan",
-          527,
-          689
+          "Santa之计算达人",
+          522,
+          670
         ],
         [
-          "MukulSonker",
-          421,
-          691
+          "SIDHAARTH SHREE",
+          297,
+          679
         ],
         [
-          "Bharath Varma",
-          269,
-          693
+          "Georgy Mamarin",
+          420,
+          683
         ],
         [
-          "Kevin121380",
-          461,
-          694
+          "avtorus",
+          346,
+          685
         ],
         [
-          "Mandavi Singh",
-          440,
-          695
+          "Faris Jari",
+          372,
+          687
         ],
         [
-          "Ulrich G.",
-          444,
-          696
+          "Tâm hồn vô tri",
+          159,
+          707
         ],
         [
-          "wanderister",
-          453,
-          699
-        ],
-        [
-          "Raunak Dey",
-          442,
-          704
-        ],
-        [
-          "奶龙 #2",
-          581,
-          705
-        ],
-        [
-          "0xZackary",
-          443,
-          706
-        ],
-        [
-          "Fardin Jahangir",
-          472,
+          "Wa jhson",
+          160,
           708
         ],
         [
-          "BlankoCP",
-          477,
-          710
+          "Xynitra Devs",
+          298,
+          711
         ],
         [
-          "Ángel Jacinto Sánchez Ruiz",
-          559,
-          712
+          "邓紫棋牛逼",
+          391,
+          713
         ],
         [
-          "Дворкин Евгений Владимирович",
-          494,
-          714
+          "FarmTable AI Lab",
+          161,
+          727
         ],
         [
-          "Tusher Bhomik",
-          478,
-          716
+          "Bulşah Keçici",
+          492,
+          728
         ],
         [
-          "ZhuRunda",
-          532,
-          722
+          "L0thlorien",
+          202,
+          729
         ],
         [
-          "Tianx",
-          540,
-          734
+          "imissher",
+          521,
+          730
         ],
         [
-          "Yihan Bi",
-          460,
-          744
+          "Masum Huq",
+          343,
+          735
         ],
         [
-          "Ruijie Zhao666",
-          475,
+          "T101010101",
+          406,
+          736
+        ],
+        [
+          "arshad shaik kaggle",
+          378,
+          738
+        ],
+        [
+          "Haywood Ublome",
+          395,
+          741
+        ],
+        [
+          "htsbrer",
+          503,
+          750
+        ],
+        [
+          "Ole-Jakob",
+          169,
+          751
+        ],
+        [
+          "Raja Kalavala",
+          537,
+          752
+        ],
+        [
+          "nico",
+          178,
+          755
+        ],
+        [
+          "jackchen1207",
+          479,
+          756
+        ],
+        [
+          "Chinna",
+          286,
+          757
+        ],
+        [
+          "samuel tan",
+          187,
+          758
+        ],
+        [
+          "point_goat",
+          482,
           760
         ],
         [
-          "idk",
-          504,
-          769
+          "Pavan Teja Kota",
+          379,
+          764
         ],
         [
-          "Markus",
-          508,
-          775
+          "Changhyun John Choi",
+          194,
+          768
         ],
         [
-          "Jun-Jun",
-          553,
-          791
+          "rq1na21",
+          505,
+          770
         ],
         [
-          "Samuel Palmeira",
-          537,
+          "Na-Takumi",
+          377,
+          778
+        ],
+        [
+          "Ujjval Patel",
+          203,
+          781
+        ],
+        [
+          "Mohammad Albaddawi",
+          207,
+          787
+        ],
+        [
+          "Ch Chinglemba",
+          452,
+          788
+        ],
+        [
+          "Meet",
+          299,
+          796
+        ],
+        [
+          "九条璃雨",
+          554,
+          799
+        ],
+        [
+          "Born Lazy, Forced to Work",
+          538,
+          811
+        ],
+        [
+          "hamsters",
+          215,
           812
         ],
         [
-          "tomo11111",
-          545,
+          "Daniel Silalahi",
+          368,
           813
         ],
         [
-          "BIT-DreamTeam",
-          279,
-          819
+          "It works",
+          222,
+          815
         ],
         [
-          "tk",
-          296,
+          "Артём Свинобоев",
+          271,
+          816
+        ],
+        [
+          "Manoj Manikandan",
+          357,
+          820
+        ],
+        [
+          "Anh-Vu Mai-Nguyen",
+          472,
           824
         ],
         [
-          "Hunnar Khurana",
-          288,
+          "HaogeBob",
+          542,
           825
         ],
         [
-          "Jongeun Kim",
-          289,
-          826
+          "Marquis03",
+          477,
+          842
         ],
         [
-          "I'm not milk dragon",
-          300,
-          828
-        ],
-        [
-          "Vex",
-          311,
-          829
-        ],
-        [
-          "Reasoning about Things",
-          312,
-          830
-        ],
-        [
-          "Andrei Shalimov",
-          321,
-          831
-        ],
-        [
-          "Shichao Yang",
-          322,
-          832
-        ],
-        [
-          "DR.Roy Law ",
-          326,
-          833
-        ],
-        [
-          "siman",
-          328,
-          835
-        ],
-        [
-          "RunNeonRun",
-          329,
-          836
-        ],
-        [
-          "ykhnkf",
-          330,
-          837
-        ],
-        [
-          "AaloPaalak",
-          345,
-          838
-        ],
-        [
-          "Youssef Nader",
-          346,
-          839
-        ],
-        [
-          "HyperARC",
-          381,
-          841
-        ],
-        [
-          "liu xuu",
-          355,
+          "lantary w",
+          252,
           843
         ],
         [
-          "Alexandre Moritz",
-          356,
-          844
+          "BioXtreme",
+          240,
+          849
         ],
         [
-          "QianShichao",
-          357,
-          845
-        ],
-        [
-          "hajji mohamedamine",
-          370,
-          846
-        ],
-        [
-          "stend",
-          382,
-          847
-        ],
-        [
-          "miki",
-          383,
+          "Omarhrndz",
+          241,
           850
         ],
         [
-          "Dheirav Prakash",
-          384,
+          "Fayverse",
+          504,
           851
         ],
         [
-          "Carolin Heidt",
-          387,
-          852
-        ],
-        [
-          "H.Bin",
-          389,
-          853
-        ],
-        [
-          "Brooke Thorp",
-          397,
-          854
-        ],
-        [
-          "Somdev Sheel",
-          404,
-          855
-        ],
-        [
-          "Subin S V",
-          411,
-          856
-        ],
-        [
-          "Haumea",
-          548,
+          "Shhaurya_Jaiswal004",
+          506,
           858
         ],
         [
-          "zoro-in-action",
-          560,
+          "Xfeng Zhang",
+          264,
+          861
+        ],
+        [
+          "Kashinath B.R",
+          502,
           862
         ],
         [
-          "wanhouyuan0403",
-          513,
-          863
-        ],
-        [
-          "len8487",
-          413,
-          865
-        ],
-        [
-          "Sungsu Hyun",
-          414,
-          866
-        ],
-        [
-          "uncle Lee23",
-          415,
-          867
-        ],
-        [
-          "futureK1",
-          416,
-          868
-        ],
-        [
-          "Andrij",
-          439,
-          869
-        ],
-        [
-          "RICARDO ESTUDIOMDIX",
-          446,
-          870
-        ],
-        [
-          "Sayandeep Ghosh",
-          454,
-          871
-        ],
-        [
-          "Huighlet Eyram Zowonu",
-          459,
-          872
-        ],
-        [
-          "Axel Bouchaud-Roche",
-          466,
-          873
-        ],
-        [
-          "zhaozi",
-          479,
-          874
-        ],
-        [
-          "Thipparam Deepak",
-          483,
-          875
-        ],
-        [
-          "renwickq",
-          484,
-          876
-        ],
-        [
-          "Cao Tùng Lâm",
-          490,
-          877
-        ],
-        [
-          "manman",
-          492,
-          878
-        ],
-        [
-          "Mert Arcan",
-          493,
-          879
-        ],
-        [
-          "lbj",
-          497,
-          880
-        ],
-        [
-          "Kazuhiro Taniguchi",
-          501,
-          881
-        ],
-        [
-          "Pavan Sai Reddy",
-          509,
-          882
-        ],
-        [
-          "Andrea Giummarra",
-          523,
-          883
-        ],
-        [
-          "Ayush_D75",
-          525,
-          884
-        ],
-        [
-          "kadu_trufen",
-          528,
-          885
-        ],
-        [
-          "dewang2025",
-          529,
-          886
-        ],
-        [
-          "iAmNotNOTA",
-          530,
-          887
-        ],
-        [
-          "khân",
-          533,
+          "Ivan Gevorkov",
+          289,
           888
         ],
         [
-          "Hiss Pillow",
-          536,
+          "Francesco Niccoli",
+          301,
           889
         ],
         [
-          "Arjun Annamalai",
-          543,
+          "nathanael rk",
+          305,
           890
         ],
         [
-          "ye070301",
-          551,
-          891
+          "Ayush Khandwe",
+          342,
+          895
         ],
         [
-          "Bakyt Kadyrkulov",
-          555,
-          892
+          "poor old man",
+          315,
+          899
         ],
         [
-          "Salut Monde",
-          561,
+          "BBC",
+          316,
+          900
+        ],
+        [
+          "Dmitry Kozlov",
+          354,
+          901
+        ],
+        [
+          "HongchenDai",
+          367,
+          902
+        ],
+        [
+          "sirod0",
+          394,
           903
         ],
         [
-          "zestones",
-          562,
+          "kglctf",
+          398,
           904
         ],
         [
-          "那个男人",
-          563,
+          "Niloy Deb Barma",
+          408,
           905
         ],
         [
-          "prajval_p",
-          566,
+          "xiang W",
+          409,
           906
         ],
         [
-          "plume013",
-          568,
+          "adm1nx",
+          412,
           907
         ],
         [
-          "徐孜恒",
-          569,
+          "Vladyslav Sorochynskyi",
+          415,
           908
         ],
         [
-          "wly",
-          570,
+          "Tân Lưu Xuân",
+          417,
           909
         ],
         [
-          "_demo",
-          571,
+          "chatgpt plus",
+          419,
           910
         ],
         [
-          "Ragunath Ravi",
-          575,
+          "AyanZeeshan11",
+          422,
           911
+        ],
+        [
+          "Razvan Stancioiu",
+          423,
+          976
+        ],
+        [
+          "genshin impact",
+          428,
+          979
+        ],
+        [
+          "frogness",
+          430,
+          980
+        ],
+        [
+          "Rich Towne",
+          435,
+          982
+        ],
+        [
+          "adversarial looper",
+          440,
+          983
+        ],
+        [
+          "Aakash Kavuru",
+          449,
+          984
+        ],
+        [
+          "Kirderf",
+          443,
+          985
+        ],
+        [
+          "LB'ye bakan Türkler bilsin",
+          445,
+          986
+        ],
+        [
+          "yotsutose",
+          450,
+          987
+        ],
+        [
+          "rakumo",
+          455,
+          988
+        ],
+        [
+          "pig7selene",
+          467,
+          989
+        ],
+        [
+          "finalDawn",
+          473,
+          990
+        ],
+        [
+          "Hiểu Vy",
+          474,
+          991
+        ],
+        [
+          "Grigorii Voronin",
+          475,
+          992
+        ],
+        [
+          "Thierry Nyembo",
+          476,
+          993
+        ],
+        [
+          "OrzjhOrzjh",
+          480,
+          994
+        ],
+        [
+          "Ci Zhu",
+          481,
+          995
+        ],
+        [
+          "yucheng xu1",
+          484,
+          996
+        ],
+        [
+          "Tae-hyung kim94",
+          489,
+          997
+        ],
+        [
+          "Nhan Ta Dinh Thai",
+          491,
+          998
+        ],
+        [
+          "Mazzutti",
+          510,
+          999
+        ],
+        [
+          "ShunkiKyoya",
+          513,
+          1000
+        ],
+        [
+          "Tell Me👏Tell Me👏鏡よ鏡",
+          514,
+          1001
+        ],
+        [
+          "and more",
+          515,
+          1002
+        ],
+        [
+          "DarcShelly",
+          517,
+          1003
+        ],
+        [
+          "KURD | SEMO",
+          519,
+          1004
+        ],
+        [
+          "Omar Kamal",
+          524,
+          1005
+        ],
+        [
+          "kh",
+          529,
+          1007
+        ],
+        [
+          "Karlo Aldrete",
+          530,
+          1008
+        ],
+        [
+          "Kevin E R MILLE",
+          531,
+          1009
+        ],
+        [
+          "Rapha",
+          532,
+          1010
+        ],
+        [
+          "Harshini Reddy",
+          534,
+          1011
+        ],
+        [
+          "WQing_Z",
+          535,
+          1012
+        ],
+        [
+          "MauryanTitans",
+          541,
+          1013
+        ],
+        [
+          "akoynk",
+          544,
+          1014
+        ],
+        [
+          "LinearBasis",
+          545,
+          1015
+        ],
+        [
+          "the grinch",
+          547,
+          1016
+        ],
+        [
+          "Ftps",
+          549,
+          1017
+        ],
+        [
+          "ryan panda",
+          550,
+          1018
+        ],
+        [
+          "lachlan mayes",
+          552,
+          1019
+        ],
+        [
+          "ghj_hit",
+          555,
+          1020
         ]
       ]
     }
