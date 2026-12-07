@@ -1,217 +1,270 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "slug": "name-that-llm",
   "name": "Name That LLM",
-  "total": 8273,
+  "total": 8412,
   "tracked": [
     {
       "team_id": "17209087",
       "name": "flagg111",
-      "rank": 824,
+      "rank": 881,
       "score": 0.729,
-      "prev_rank": 779,
+      "prev_rank": 824,
       "prev_score": 0.729,
-      "rank_change": -45,
+      "rank_change": -57,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "Myo Min Htet(wnp)🇲🇲",
-          1387,
-          70
+          "Derrick Kwan",
+          1439,
+          30
         ],
         [
-          "John Doe",
-          1755,
-          83
+          "Thanh Đế",
+          2835,
+          63
         ],
         [
-          "Guntumadugu Mukesh",
-          1704,
-          113
+          "Ramesh Arvind",
+          2434,
+          94
         ],
         [
-          "itsuki-data",
-          1692,
-          650
+          "Sim seunghyeon",
+          869,
+          105
         ],
         [
-          "d46ak88",
-          1954,
-          652
+          "Anii",
+          1154,
+          114
         ],
         [
-          "susuky",
-          3719,
-          654
+          "fufufukakaka",
+          1517,
+          136
         ],
         [
-          "Pirhosseinlou",
-          2184,
-          656
+          "Akhyar Ahmad",
+          1540,
+          140
         ],
         [
-          "swagotam malakar",
-          2942,
-          657
+          "Manos Lantzourakis",
+          5572,
+          701
         ],
         [
-          "Xiaoning Yu3",
-          4232,
-          658
-        ],
-        [
-          "cosmorin",
-          851,
-          660
-        ],
-        [
-          "tourist",
-          1427,
-          661
-        ],
-        [
-          "k-void",
-          7473,
-          662
-        ],
-        [
-          "Aditya Rabb",
-          1899,
-          663
-        ],
-        [
-          "syhyh666",
-          1592,
-          665
-        ],
-        [
-          "Lidocane",
-          4716,
-          666
-        ],
-        [
-          "Eishkaran Singh",
-          1565,
-          667
-        ],
-        [
-          "cold_star",
-          2462,
-          668
-        ],
-        [
-          "doctor",
-          823,
-          669
-        ],
-        [
-          "hyposelenia",
-          866,
-          670
-        ],
-        [
-          "ArdiaNova",
-          6000,
-          671
-        ],
-        [
-          "Avineesh Arora",
-          1644,
-          672
-        ],
-        [
-          "otter_0714",
-          964,
-          673
-        ],
-        [
-          "Vidhi Waghela",
-          2164,
-          674
-        ],
-        [
-          "Vedanshu Nishad",
-          6388,
-          675
-        ],
-        [
-          "C50",
-          1384,
-          678
-        ],
-        [
-          "SAMOILOV MIKHAIL",
-          1123,
-          679
-        ],
-        [
-          "wangyujie827",
-          2056,
-          680
-        ],
-        [
-          "Yushen Nie",
-          1038,
-          681
-        ],
-        [
-          "Taimo",
-          1820,
-          682
-        ],
-        [
-          "FanZhang",
-          1306,
-          683
-        ],
-        [
-          "AkiraIshikawa",
-          1453,
-          684
-        ],
-        [
-          "Kenny Lin",
-          1355,
-          685
-        ],
-        [
-          "Hasan Kalın",
-          2668,
-          688
-        ],
-        [
-          "aamir34224",
-          1024,
+          "NJU",
+          5326,
           702
         ],
         [
-          "Bone Sue",
-          1365,
+          "xiao xiongwei",
+          1480,
+          703
+        ],
+        [
+          "Mike Anderson",
+          1873,
+          706
+        ],
+        [
+          "otto_sei",
+          2380,
+          707
+        ],
+        [
+          "Daniel Hebenstreit",
+          1106,
+          708
+        ],
+        [
+          "AtabakML",
+          1108,
+          709
+        ],
+        [
+          "Elvis GEM",
+          1583,
+          710
+        ],
+        [
+          "Let's Goo",
+          988,
+          711
+        ],
+        [
+          "KatsumiYabuki",
+          1040,
+          712
+        ],
+        [
+          "Yang Jinneng",
+          976,
+          713
+        ],
+        [
+          "shoryakumar mishra",
+          1317,
+          714
+        ],
+        [
+          "xingye ma982",
+          6680,
+          716
+        ],
+        [
+          "harshana viranga",
+          8094,
+          718
+        ],
+        [
+          "xsong2020",
+          2405,
+          719
+        ],
+        [
+          "fking crazy",
+          953,
+          720
+        ],
+        [
+          "梦霖扶我顶，结发受长生",
+          1800,
+          721
+        ],
+        [
+          "RICARDO ESTUDIOMDIX",
+          1266,
+          722
+        ],
+        [
+          "sirod0",
+          1827,
+          723
+        ],
+        [
+          "kitty_win",
+          1391,
+          724
+        ],
+        [
+          "Hitchhiker across the Galaxy",
+          4084,
           725
         ],
         [
-          "starfallhour",
-          2968,
-          756
+          "yasu",
+          1109,
+          726
         ],
         [
-          "Rian",
-          1095,
-          757
+          "Rhythm Bhetwal",
+          6976,
+          727
         ],
         [
-          "Dulnith Liyanage",
-          1101,
+          "Souriya Khaosanga",
+          3707,
+          728
+        ],
+        [
+          "Smrn111",
+          5571,
+          729
+        ],
+        [
+          "TKMSMT",
+          1096,
+          730
+        ],
+        [
+          "Arko Bera",
+          1510,
+          731
+        ],
+        [
+          "AI_Dog",
+          6465,
+          732
+        ],
+        [
+          "yoshikxx",
+          1749,
+          733
+        ],
+        [
+          "Max Podd",
+          7922,
+          734
+        ],
+        [
+          "MukulSonker",
+          1090,
+          735
+        ],
+        [
+          "Zhongzheng Bao",
+          987,
+          736
+        ],
+        [
+          "Ramprasad Atluri",
+          1301,
+          737
+        ],
+        [
+          "Henil Shah",
+          2218,
+          738
+        ],
+        [
+          "Emmanuel Mireku Mensah",
+          1588,
+          739
+        ],
+        [
+          "Ксения Шкулева",
+          1061,
+          740
+        ],
+        [
+          "Hıdır BozkurtT",
+          1259,
+          753
+        ],
+        [
+          "ArtKoo",
+          955,
+          754
+        ],
+        [
+          "XIN MAN WEI",
+          1547,
           758
         ],
         [
-          "marvelousu",
-          845,
-          759
+          "Chenghang Li",
+          1033,
+          814
+        ],
+        [
+          "Abdullah",
+          1863,
+          816
+        ],
+        [
+          "Mohamad Almasri",
+          1231,
+          817
         ]
       ],
       "passed_by": []
     }
   ],
-  "top1_changed": null
+  "top1_changed": {
+    "from": "NguyenThanhNhan",
+    "to": "UC Berkeley"
+  }
 }

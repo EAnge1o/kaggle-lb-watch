@@ -1,19 +1,25 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "slug": "nlp-getting-started",
   "name": "Natural Language Processing with Disaster Tweets",
-  "total": 739,
+  "total": 740,
   "tracked": [
     {
       "team_id": "17227733",
       "name": "flagg111",
-      "rank": 123,
+      "rank": 127,
       "score": 0.84155,
       "prev_rank": 123,
       "prev_score": 0.84155,
-      "rank_change": 0,
+      "rank_change": -4,
       "score_delta": 0.0,
-      "passed_me": [],
+      "passed_me": [
+        [
+          "Александр Ренев",
+          730,
+          65
+        ]
+      ],
       "passed_by": []
     }
   ],

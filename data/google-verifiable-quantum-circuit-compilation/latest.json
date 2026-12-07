@@ -1,85 +1,62 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 4276,
+  "total": 4346,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 3008,
+      "rank": 3064,
       "score": 23.9468,
-      "prev_rank": 2968,
+      "prev_rank": 3008,
       "prev_score": 23.9468,
-      "rank_change": -40,
+      "rank_change": -56,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "KaiMiyazawa",
-          3562,
-          195
+          "Angus Chang",
+          4275,
+          69
         ],
         [
-          "finx121",
-          3052,
-          249
+          "ctwilliams",
+          3515,
+          110
         ],
         [
-          "CharlesLuo22",
-          4219,
-          331
+          "Ike Vayansky",
+          3439,
+          266
         ],
         [
-          "Franklyn Rosario MBA-ITM",
-          3407,
-          346
+          "xjm3035864788",
+          3904,
+          345
         ],
         [
-          "Vadim Borisov",
-          3113,
-          351
+          "Filmon Mulugheta",
+          3650,
+          366
         ],
         [
-          "dewang2025",
-          3824,
-          397
+          "Zhenyu Zhang",
+          3357,
+          460
         ],
         [
-          "CavaradØssi",
-          3907,
-          398
+          "Souriya Khaosanga",
+          3009,
+          548
         ],
         [
-          "Sébastien henry",
-          3077,
-          919
-        ],
-        [
-          "Haumea",
-          3857,
-          947
-        ],
-        [
-          "Abid Hussain",
-          4217,
-          948
-        ],
-        [
-          "Julien C",
-          4214,
-          950
-        ],
-        [
-          "Dioarii",
-          3602,
-          951
+          "JHJHJHC",
+          3871,
+          1889
         ]
       ],
       "passed_by": []
     }
   ],
-  "top1_changed": {
-    "from": "Entangled Team",
-    "to": "Z³C¹oherence"
-  }
+  "top1_changed": null
 }

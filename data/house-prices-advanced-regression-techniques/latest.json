@@ -1,67 +1,41 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "slug": "house-prices-advanced-regression-techniques",
   "name": "House Prices - Advanced Regression Techniques",
-  "total": 4629,
+  "total": 4608,
   "tracked": [
     {
       "team_id": "17227422",
       "name": "flagg111",
-      "rank": 891,
+      "rank": 885,
       "score": 0.1212,
-      "prev_rank": 890,
+      "prev_rank": 891,
       "prev_score": 0.1212,
-      "rank_change": -1,
+      "rank_change": 6,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "ChrisD #2",
-          1312,
-          212
+          "pknu-parkyujin",
+          2862,
+          447
         ],
         [
-          "ChenXue689",
-          3612,
-          280
+          "gaaeunleee",
+          3200,
+          521
         ],
         [
-          "Hiromu Takeda",
-          2374,
-          326
+          "Ciicic448",
+          1684,
+          598
         ],
         [
-          "Daniel Arrigo",
-          1186,
-          442
-        ],
-        [
-          "dddddddddd",
-          1278,
-          504
-        ],
-        [
-          "zlZonGanZiseungmin",
-          3064,
-          514
-        ],
-        [
-          "Collin Garton",
-          1105,
-          607
+          "Xuguang liu",
+          1599,
+          862
         ]
       ],
-      "passed_by": [
-        [
-          "StoneAlvin",
-          414,
-          1459
-        ],
-        [
-          "Nguyen Thanh Son",
-          519,
-          1894
-        ]
-      ]
+      "passed_by": []
     }
   ],
   "top1_changed": null
