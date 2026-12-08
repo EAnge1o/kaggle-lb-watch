@@ -1,62 +1,70 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 4346,
+  "total": 4409,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 3064,
+      "rank": 3117,
       "score": 23.9468,
-      "prev_rank": 3008,
+      "prev_rank": 3064,
       "prev_score": 23.9468,
-      "rank_change": -56,
+      "rank_change": -53,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "Angus Chang",
-          4275,
-          69
+          "MOHAMMAD ALRASHED",
+          3189,
+          422
         ],
         [
-          "ctwilliams",
-          3515,
-          110
+          "shoulderpain",
+          3174,
+          471
         ],
         [
-          "Ike Vayansky",
-          3439,
-          266
+          "Miguel Angel Ortiz Marin",
+          4333,
+          476
         ],
         [
-          "xjm3035864788",
-          3904,
-          345
+          "Possiblefurina",
+          3779,
+          858
         ],
         [
-          "Filmon Mulugheta",
-          3650,
-          366
+          "Mesut Yurukcu",
+          4323,
+          1119
         ],
         [
-          "Zhenyu Zhang",
-          3357,
-          460
+          "GG",
+          3964,
+          1175
         ],
         [
-          "Souriya Khaosanga",
-          3009,
-          548
+          "buji123321",
+          3821,
+          1973
         ],
         [
-          "JHJHJHC",
-          3871,
-          1889
+          "Justin Aharoni",
+          3708,
+          1985
+        ],
+        [
+          "king-p3nguin",
+          3477,
+          2405
         ]
       ],
       "passed_by": []
     }
   ],
-  "top1_changed": null
+  "top1_changed": {
+    "from": "Z³C¹oherence",
+    "to": "Entangled Team"
+  }
 }
