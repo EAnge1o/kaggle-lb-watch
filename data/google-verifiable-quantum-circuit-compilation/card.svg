@@ -3,17 +3,17 @@
   <text x="28" y="38" font-family="Segoe UI,sans-serif" font-size="14" fill="#58a6ff">Google Quantum AI - Verifiable Quantum Circuit Compilation
     <tspan fill="#8b949e" font-size="12"> · lbwatch</tspan>
   </text>
-  <text x="692" y="38" text-anchor="end" font-family="Segoe UI,sans-serif" font-size="12" fill="#8b949e">更新 2026-12-08</text>
+  <text x="692" y="38" text-anchor="end" font-family="Segoe UI,sans-serif" font-size="12" fill="#8b949e">更新 2026-12-09</text>
 
-  <text x="28" y="100" font-family="Segoe UI,sans-serif" font-size="46" font-weight="700" fill="#e6edf3">#3117</text>
-  <text x="128" y="100" font-family="Segoe UI,sans-serif" font-size="16" fill="#8b949e">/ 4409 队</text>
+  <text x="28" y="100" font-family="Segoe UI,sans-serif" font-size="46" font-weight="700" fill="#e6edf3">#3171</text>
+  <text x="128" y="100" font-family="Segoe UI,sans-serif" font-size="16" fill="#8b949e">/ 4479 队</text>
   <text x="28" y="136" font-family="Segoe UI,sans-serif" font-size="15" fill="#008ABC">score 23.94680</text>
-  <text x="250" y="120" font-size="20" fill="#f85149">↓53</text>
+  <text x="250" y="120" font-size="20" fill="#f85149">↓54</text>
 
   <line x1="350" y1="40" x2="692" y2="40" stroke="#30363d" stroke-dasharray="3 3"/>
   <line x1="350" y1="160" x2="692" y2="160" stroke="#30363d" stroke-dasharray="3 3"/>
-  <path d="M350.0,46.0 L372.0,54.5 L383.0,57.6 L394.0,63.3 L405.0,68.3 L416.0,72.3 L427.0,76.7 L438.0,81.2 L449.0,87.8 L460.0,91.7 L471.0,94.8 L482.0,98.4 L493.0,103.3 L504.0,106.5 L515.0,110.2 L526.0,112.8 L537.0,115.0 L548.0,118.5 L559.0,121.7 L570.0,124.1 L581.0,126.8 L592.0,129.2 L603.0,132.9 L614.0,135.2 L625.0,139.0 L636.0,142.6 L647.0,144.7 L658.0,147.2 L669.0,150.7 L680.0,154.0 L680.0,154.0 L350.0,154 Z" fill="#008ABC" opacity="0.15"/>
-  <polyline points="350.0,46.0 372.0,54.5 383.0,57.6 394.0,63.3 405.0,68.3 416.0,72.3 427.0,76.7 438.0,81.2 449.0,87.8 460.0,91.7 471.0,94.8 482.0,98.4 493.0,103.3 504.0,106.5 515.0,110.2 526.0,112.8 537.0,115.0 548.0,118.5 559.0,121.7 570.0,124.1 581.0,126.8 592.0,129.2 603.0,132.9 614.0,135.2 625.0,139.0 636.0,142.6 647.0,144.7 658.0,147.2 669.0,150.7 680.0,154.0" fill="none" stroke="#008ABC" stroke-width="2"/>
+  <path d="M350.0,46.0 L371.3,54.3 L381.9,57.3 L392.6,62.8 L403.2,67.6 L413.9,71.5 L424.5,75.8 L435.2,80.2 L445.8,86.5 L456.5,90.3 L467.1,93.3 L477.7,96.8 L488.4,101.5 L499.0,104.7 L509.7,108.3 L520.3,110.8 L531.0,112.9 L541.6,116.3 L552.3,119.4 L562.9,121.7 L573.5,124.4 L584.2,126.7 L594.8,130.3 L605.5,132.5 L616.1,136.2 L626.8,139.7 L637.4,141.8 L648.1,144.2 L658.7,147.6 L669.4,150.7 L680.0,154.0 L680.0,154.0 L350.0,154 Z" fill="#008ABC" opacity="0.15"/>
+  <polyline points="350.0,46.0 371.3,54.3 381.9,57.3 392.6,62.8 403.2,67.6 413.9,71.5 424.5,75.8 435.2,80.2 445.8,86.5 456.5,90.3 467.1,93.3 477.7,96.8 488.4,101.5 499.0,104.7 509.7,108.3 520.3,110.8 531.0,112.9 541.6,116.3 552.3,119.4 562.9,121.7 573.5,124.4 584.2,126.7 594.8,130.3 605.5,132.5 616.1,136.2 626.8,139.7 637.4,141.8 648.1,144.2 658.7,147.6 669.4,150.7 680.0,154.0" fill="none" stroke="#008ABC" stroke-width="2"/>
   <circle cx="680.0" cy="154.0" r="3.5" fill="#008ABC"/>
 
   <text x="350" y="184" font-family="Segoe UI,sans-serif" font-size="11" fill="#8b949e">名次曲线（越高越好，最佳 #1378，出现在 2026-11-08）</text>
