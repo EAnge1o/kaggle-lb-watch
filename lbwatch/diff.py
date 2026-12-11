@@ -8,6 +8,17 @@ from __future__ import annotations
 import pandas as pd
 
 
+def _dedupe_teams(lb: pd.DataFrame) -> pd.DataFrame:
+    """Kaggle LB 偶尔会在相邻名次重复同一 team_id（2026-12 实际出现过）。
+
+    保留第一条（名次更高的一条）并重置索引，避免 set_index("team_id") 后
+    `.loc[tid, "rank"]` 返回 Series、进而 int() 报错。
+    """
+    if lb is None or lb.empty:
+        return lb
+    return lb.drop_duplicates(subset="team_id", keep="first").reset_index(drop=True)
+
+
 def resolve_tracked(lb: pd.DataFrame, names: list[str], known_ids: list[str] | None = None):
     """按队伍名匹配我方队伍（大小写不敏感精确命中优先，子串兜底）；
     known_ids 来自上次记录，优先按 id 复用以防队名微调。返回 (我方行 DataFrame, 命中的 team_id 集合)。"""
@@ -38,6 +49,8 @@ def resolve_tracked(lb: pd.DataFrame, names: list[str], known_ids: list[str] | N
 
 def compute_change(cur: pd.DataFrame, prev: pd.DataFrame | None, names: list[str], known_ids: list[str] | None = None) -> dict:
     """cur/prev 为当日/上日快照(DataFrame)。prev 为 None 表示首次记录。"""
+    cur = _dedupe_teams(cur)
+    prev = _dedupe_teams(prev) if prev is not None else None
     mine_cur, ids = resolve_tracked(cur, names, known_ids)
     mine_prev = pd.DataFrame()
     if prev is not None and len(prev):
