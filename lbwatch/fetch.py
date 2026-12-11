@@ -26,6 +26,10 @@ PAGE_SLEEP = 0.75   # 每页间隔（秒）：防 429 Too Many Requests
 RETRY_BACKOFF = (15, 45, 120)   # 429/5xx 时的指数退避重试
 
 
+class EmptyLeaderboardError(RuntimeError):
+    """比赛还没有公开 LB（例如刚开放、尚未出分），不是抓取故障。"""
+
+
 def _credentials_available() -> bool:
     k = Path.home() / ".kaggle"
     return bool(
@@ -106,7 +110,7 @@ def fetch_leaderboard(slug: str) -> pd.DataFrame:
         raise RuntimeError(f"{slug} 分页超过 {MAX_PAGES} 页仍未取完，异常终止。")
 
     if not rows:
-        raise RuntimeError(f"排行榜为空（{slug}）：确认 slug 正确且比赛仍有公开 LB。")
+        raise EmptyLeaderboardError(f"排行榜为空（{slug}）：确认 slug 正确且比赛仍有公开 LB。")
 
     out = pd.DataFrame(
         {
