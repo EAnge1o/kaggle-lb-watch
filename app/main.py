@@ -54,6 +54,11 @@ if hist is None or not latest:
 # ---------- 我方主队伍的天序列（多队伍配置时取首个） ----------
 tracked_ids = [str(t.get("team_id")) for t in latest.get("tracked", [])]
 tracked_names = [t.get("name", "?") for t in latest.get("tracked", [])]
+
+if not tracked_ids:
+    st.warning(f"{slug} 还没有追踪到你的队伍（可能尚未提交、尚未出分，或你还没有 join 这场比赛）。")
+    st.stop()
+
 mine = (
     hist[hist["team_id"].astype(str) == str(tracked_ids[0])]
     .sort_values("date")
