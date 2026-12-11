@@ -1,62 +1,120 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 4479,
+  "total": 4612,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 3171,
+      "rank": 3279,
       "score": 23.9468,
-      "prev_rank": 3117,
+      "prev_rank": 3171,
       "prev_score": 23.9468,
-      "rank_change": -54,
+      "rank_change": -108,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "Maxim Danilov14",
-          3964,
-          643
+          "README",
+          3750,
+          144
         ],
         [
-          "Mingyang Chen",
-          4005,
-          649
+          "Macdevus",
+          3626,
+          183
         ],
         [
-          "Tim Neale",
-          3575,
-          744
+          "Borrun",
+          3348,
+          185
         ],
         [
-          "Md Fahad",
-          3561,
-          787
+          "Mohib",
+          3884,
+          268
         ],
         [
-          "Malte Teetz",
-          4031,
-          1169
+          "Yuri Kont",
+          4121,
+          378
         ],
         [
-          "Futoshi Tonegawa",
-          3555,
-          2151
+          "Junior Machado",
+          3212,
+          382
         ],
         [
-          "PRIYANSHU PRAJAPATI",
-          3224,
-          2642
+          "Xray",
+          3536,
+          413
         ],
         [
-          "Leonard Catalin Bira",
-          3385,
-          3150
+          "The Silverhead Engineer",
+          4460,
+          430
+        ],
+        [
+          "Mitchell Robson",
+          3913,
+          462
+        ],
+        [
+          "Minghao Xia",
+          3807,
+          472
+        ],
+        [
+          "Naga Bhanuja",
+          3455,
+          536
+        ],
+        [
+          "Daigo Tsumura",
+          3991,
+          545
+        ],
+        [
+          "Ardhian Ekawijana",
+          3763,
+          546
+        ],
+        [
+          "guppy04",
+          3890,
+          653
+        ],
+        [
+          "Vinit",
+          4071,
+          726
+        ],
+        [
+          "umoi69",
+          4049,
+          863
+        ],
+        [
+          "Faya",
+          3588,
+          1433
+        ],
+        [
+          "Andrew Heschl",
+          3279,
+          2251
+        ],
+        [
+          "Ziwei-base-uncased",
+          4288,
+          2253
         ]
       ],
       "passed_by": []
     }
   ],
-  "top1_changed": null
+  "top1_changed": {
+    "from": "Entangled Team",
+    "to": "Z³C¹oherence"
+  }
 }

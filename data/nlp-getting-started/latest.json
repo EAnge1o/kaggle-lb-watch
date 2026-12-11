@@ -1,19 +1,30 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "slug": "nlp-getting-started",
   "name": "Natural Language Processing with Disaster Tweets",
-  "total": 743,
+  "total": 758,
   "tracked": [
     {
       "team_id": "17227733",
       "name": "flagg111",
-      "rank": 129,
+      "rank": 132,
       "score": 0.84155,
-      "prev_rank": 126,
+      "prev_rank": 129,
       "prev_score": 0.84155,
       "rank_change": -3,
       "score_delta": 0.0,
-      "passed_me": [],
+      "passed_me": [
+        [
+          "Magnús Höskuldur Magnússon",
+          487,
+          109
+        ],
+        [
+          "maruiyang0919",
+          246,
+          112
+        ]
+      ],
       "passed_by": []
     }
   ],

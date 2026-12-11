@@ -1,33 +1,38 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "slug": "digit-recognizer",
   "name": "Digit Recognizer",
-  "total": 1564,
+  "total": 1562,
   "tracked": [
     {
       "team_id": "17227672",
       "name": "flagg111",
-      "rank": 152,
+      "rank": 158,
       "score": 0.99628,
-      "prev_rank": 148,
+      "prev_rank": 152,
       "prev_score": 0.99628,
-      "rank_change": -4,
+      "rank_change": -6,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "吉川りきと",
-          225,
-          115
+          "MAYUNASIKAPPA",
+          166,
+          71
         ],
         [
-          "Nakamu",
-          474,
-          122
+          "watasini usohatukanaide",
+          479,
+          92
         ],
         [
-          "miku1212",
-          353,
-          142
+          "konpemendoi",
+          161,
+          119
+        ],
+        [
+          "rrrrrrreeeeee",
+          196,
+          156
         ]
       ],
       "passed_by": []
