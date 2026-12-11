@@ -2,119 +2,26 @@
   "date": "2026-12-11",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 4612,
+  "total": 4614,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 3279,
+      "rank": 3282,
       "score": 23.9468,
-      "prev_rank": 3171,
+      "prev_rank": 3279,
       "prev_score": 23.9468,
-      "rank_change": -108,
+      "rank_change": -3,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "README",
-          3750,
-          144
-        ],
-        [
-          "Macdevus",
-          3626,
-          183
-        ],
-        [
-          "Borrun",
-          3348,
-          185
-        ],
-        [
-          "Mohib",
-          3884,
-          268
-        ],
-        [
-          "Yuri Kont",
-          4121,
-          378
-        ],
-        [
-          "Junior Machado",
-          3212,
-          382
-        ],
-        [
-          "Xray",
-          3536,
-          413
-        ],
-        [
-          "The Silverhead Engineer",
-          4460,
-          430
-        ],
-        [
-          "Mitchell Robson",
-          3913,
-          462
-        ],
-        [
-          "Minghao Xia",
-          3807,
-          472
-        ],
-        [
-          "Naga Bhanuja",
-          3455,
-          536
-        ],
-        [
-          "Daigo Tsumura",
-          3991,
-          545
-        ],
-        [
-          "Ardhian Ekawijana",
-          3763,
-          546
-        ],
-        [
-          "guppy04",
-          3890,
-          653
-        ],
-        [
-          "Vinit",
-          4071,
-          726
-        ],
-        [
-          "umoi69",
-          4049,
-          863
-        ],
-        [
-          "Faya",
-          3588,
-          1433
-        ],
-        [
-          "Andrew Heschl",
-          3279,
-          2251
-        ],
-        [
-          "Ziwei-base-uncased",
-          4288,
-          2253
+          "WEi",
+          3936,
+          2261
         ]
       ],
       "passed_by": []
     }
   ],
-  "top1_changed": {
-    "from": "Entangled Team",
-    "to": "Z³C¹oherence"
-  }
+  "top1_changed": null
 }
