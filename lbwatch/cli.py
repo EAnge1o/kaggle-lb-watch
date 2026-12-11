@@ -1,12 +1,14 @@
 """命令行入口：
 
-    python -m lbwatch run    # 真实抓取（需 Kaggle 凭证）
-    python -m lbwatch demo   # 合成数据演示（无需凭证）
-    python -m lbwatch card   # 仅根据现有数据重新生成卡片
+    python -m lbwatch run                          # 真实抓取（需 Kaggle 凭证）
+    python -m lbwatch demo                         # 合成数据演示（无需凭证）
+    python -m lbwatch card                         # 仅根据现有数据重新生成卡片
+    python -m lbwatch backfill <slug>:<dates>      # 回填已有快照，dates 形如 2026-12-08,2026-12-09
 """
 
 from __future__ import annotations
 
+import os
 import sys
 import time
 from datetime import datetime
@@ -28,12 +30,18 @@ ROOT = Path(__file__).resolve().parents[1]  # 仓库根目录（data/ 在这里�
 
 
 def _load_prev(slug: str, date: str) -> pd.DataFrame | None:
-    """取 date 之前最近一次数据作为 diff 基线：优先全量快照文件，其次 history.csv。"""
+    """取 date 之前最近一次数据作为 diff 基线：优先全量快照文件，其次 history.csv。
+
+    仅当 latest.json 已记录到 date 时，才允许用当天稍早的快照做基线（同日重跑）；
+    否则当天快照可能来自一次失败的运行，必须严格用 date 之前的数据，避免和自己比。
+    """
+    latest = store.load_latest(ROOT, slug)
+    processed_today = (latest or {}).get("date") == date
     d = store.comp_dir(ROOT, slug)
     snap = d / "snapshot"
     if snap.exists():
         cand = sorted((p.stem for p in snap.glob("*.csv")), reverse=True)
-        cand = [c for c in cand if c <= date]
+        cand = [c for c in cand if (c <= date if processed_today else c < date)]
         if cand:
             return pd.read_csv(
                 snap / f"{cand[0]}.csv", dtype={"rank": "Int64", "team_id": str, "team": str, "score": float}
@@ -139,6 +147,12 @@ def _merge_discovered(settings: config.Settings) -> list[config.Competition]:
     return comps
 
 
+def _already_processed_today(slug: str) -> bool:
+    """当天是否已经成功处理过（以 latest.json 的 date 为准，而不是 snapshot 文件）。"""
+    latest = store.load_latest(ROOT, slug)
+    return bool(latest and latest.get("date") == store.utc_today())
+
+
 def cmd_run(settings: config.Settings) -> int:
     if not settings.competitions and settings.discover == "off":
         print("⚠️ config.yaml 尚未配置 competitions（示例见 config.example.yaml）。本次跳过抓取，保持绿灯。")
@@ -149,19 +163,32 @@ def cmd_run(settings: config.Settings) -> int:
         print("没有可追盯的比赛（discover 开着但你还没 join 任何比赛？）。本次跳过，保持绿灯。")
         return 0
 
+    # 定时任务：按比赛逐个检查今天是否已成功更新；手动触发不设置该环境变量，总是全量抓。
+    skip_processed = os.environ.get("LBWATCH_SKIP_EXISTING") == "1"
     failures: list[tuple[str, Exception]] = []
+    skipped = 0
     for i, comp in enumerate(comps):
         if i:
             time.sleep(2.5)  # 场次间隔，降低 API 突发压力
+        if skip_processed and _already_processed_today(comp.slug):
+            print(f"[SKIP] {comp.name}: 今天已成功更新")
+            skipped += 1
+            continue
         try:
             lb = fetch.fetch_leaderboard(comp.slug)
             _process_stream(comp.slug, comp.name, {store.utc_today(): lb}, settings)
             print(f"[OK] {comp.name}")
+        except fetch.EmptyLeaderboardError as e:
+            # 还没有公开 LB：不算失败，也不影响其他比赛
+            skipped += 1
+            print(f"[SKIP] {comp.name}: {e}", file=sys.stderr)
         except Exception as e:  # noqa: BLE001 —— 单场失败不影响其他场次
             failures.append((comp.slug, e))
             print(f"[FAIL] {comp.name}: {e}", file=sys.stderr)
-    if failures and len(failures) == len(comps):
-        print("所有比赛均抓取失败。", file=sys.stderr)
+
+    attempted = len(comps) - skipped
+    if failures and attempted > 0 and len(failures) == attempted:
+        print("所有可抓取的比赛均失败。", file=sys.stderr)
         return 1
 
     _text, n = readme.render(ROOT, ROOT / "README.md")
@@ -213,6 +240,60 @@ def cmd_card(settings: config.Settings) -> int:
     return 0
 
 
+def cmd_backfill(settings: config.Settings, args: list[str]) -> int:
+    """用仓库里已有的 snapshot 回填 history/latest/卡片。
+
+    用法: python -m lbwatch backfill <slug>:<YYYY-MM-DD[,YYYY-MM-DD...]>
+    例:   python -m lbwatch backfill name-that-llm:2026-12-08,2026-12-09
+    """
+    if not args:
+        print("用法: python -m lbwatch backfill <slug>:<YYYY-MM-DD[,YYYY-MM-DD...]>", file=sys.stderr)
+        return 2
+    spec = args[0].strip()
+    if ":" in spec:
+        slug, dates_str = spec.split(":", 1)
+    elif len(args) >= 2:
+        slug, dates_str = spec, args[1]
+    else:
+        print("缺少年份日期。用法: python -m lbwatch backfill <slug>:<dates>", file=sys.stderr)
+        return 2
+
+    slug = slug.strip()
+    dates = [d.strip() for d in dates_str.split(",") if d.strip()]
+    if not slug or not dates:
+        print("slug 或日期为空。", file=sys.stderr)
+        return 2
+
+    snap_dir = store.comp_dir(ROOT, slug) / "snapshot"
+    lb_by_date: dict[str, pd.DataFrame] = {}
+    for date in dates:
+        p = snap_dir / f"{date}.csv"
+        if not p.exists():
+            print(f"[SKIP] 快照不存在: {p}", file=sys.stderr)
+            continue
+        lb_by_date[date] = pd.read_csv(
+            p, dtype={"rank": "Int64", "team_id": str, "team": str, "score": float}
+        )
+    if not lb_by_date:
+        print("没有可回填的快照。", file=sys.stderr)
+        return 1
+
+    name = slug
+    for comp in settings.competitions:
+        if comp.slug == slug:
+            name = comp.name
+            break
+    else:
+        latest = store.load_latest(ROOT, slug)
+        if latest and latest.get("name"):
+            name = latest["name"]
+
+    _process_stream(slug, name, lb_by_date, settings)
+    _text, n = readme.render(ROOT, ROOT / "README.md")
+    print(f"[OK] 回填完成: {slug} {', '.join(sorted(lb_by_date))}；README 更新（{n} 场比赛）")
+    return 0
+
+
 def main(argv=None) -> int:
     argv = list(sys.argv[1:] if argv is None else argv)
     cmd = argv[0] if argv else "run"
@@ -234,6 +315,8 @@ def main(argv=None) -> int:
         return cmd_demo(settings)
     if cmd == "card":
         return cmd_card(settings)
+    if cmd == "backfill":
+        return cmd_backfill(settings, argv[1:])
     print(__doc__)
     return 2
 
