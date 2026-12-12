@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "slug": "house-prices-advanced-regression-techniques",
   "name": "House Prices - Advanced Regression Techniques",
-  "total": 4604,
+  "total": 4597,
   "tracked": [
     {
       "team_id": "17227422",
       "name": "flagg111",
-      "rank": 871,
+      "rank": 870,
       "score": 0.1212,
-      "prev_rank": 870,
+      "prev_rank": 871,
       "prev_score": 0.1212,
-      "rank_change": -1,
+      "rank_change": 1,
       "score_delta": 0.0,
       "passed_me": [],
       "passed_by": []

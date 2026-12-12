@@ -1,27 +1,65 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 4614,
+  "total": 4633,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 3282,
+      "rank": 3298,
       "score": 23.9468,
-      "prev_rank": 3279,
+      "prev_rank": 3282,
       "prev_score": 23.9468,
-      "rank_change": -3,
+      "rank_change": -16,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "WEi",
-          3936,
-          2261
+          "Scott H",
+          3894,
+          153
+        ],
+        [
+          "0xZackary",
+          3737,
+          170
+        ],
+        [
+          "Sabreen Elkamash",
+          4419,
+          233
+        ],
+        [
+          "Arnav Salkade",
+          4083,
+          265
+        ],
+        [
+          "opflare",
+          3836,
+          267
+        ],
+        [
+          "AshleyLoo",
+          4599,
+          320
+        ],
+        [
+          "Christopher-SL-Labs-Agent",
+          3814,
+          325
+        ],
+        [
+          "Aethel Systems",
+          3865,
+          3150
         ]
       ],
       "passed_by": []
     }
   ],
-  "top1_changed": null
+  "top1_changed": {
+    "from": "Z³C¹oherence",
+    "to": "Entangled Team"
+  }
 }
