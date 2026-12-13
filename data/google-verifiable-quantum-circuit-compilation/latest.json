@@ -1,65 +1,127 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 4633,
+  "total": 4729,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 3298,
+      "rank": 3392,
       "score": 23.9468,
-      "prev_rank": 3282,
+      "prev_rank": 3298,
       "prev_score": 23.9468,
-      "rank_change": -16,
+      "rank_change": -94,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "Scott H",
+          "galatea",
+          3362,
+          44
+        ],
+        [
+          "Max{Im} Smirnov",
+          3622,
+          163
+        ],
+        [
+          "Vladislav Lavrentev",
+          3676,
+          263
+        ],
+        [
+          "Saravana Rajan B",
+          3918,
+          283
+        ],
+        [
+          "xml",
+          4274,
+          382
+        ],
+        [
+          "Akshaj Shandilya",
+          4287,
+          435
+        ],
+        [
+          "Syed Naazim Hussain",
+          3498,
+          460
+        ],
+        [
+          "Chaitanya",
+          4619,
+          624
+        ],
+        [
+          "cc_mio6",
+          3755,
+          628
+        ],
+        [
+          "redmingwei",
+          3840,
+          781
+        ],
+        [
+          "mathferm",
+          4621,
+          848
+        ],
+        [
+          "SerenaQi",
+          4616,
+          960
+        ],
+        [
+          "NT_6790",
+          4458,
+          1576
+        ],
+        [
+          "Pirhosseinlou",
+          3471,
+          1577
+        ],
+        [
+          "Suyash Verma",
+          3705,
+          1953
+        ],
+        [
+          "ZeroShotInTheDark",
+          4122,
+          2215
+        ],
+        [
+          "Salkutsan Aleksey",
+          4208,
+          2297
+        ],
+        [
+          "Kenny Zheng1231",
           3894,
-          153
+          2336
         ],
         [
-          "0xZackary",
-          3737,
-          170
+          "direktar",
+          3815,
+          2376
         ],
         [
-          "Sabreen Elkamash",
-          4419,
-          233
+          "fujii",
+          3764,
+          2864
         ],
         [
-          "Arnav Salkade",
-          4083,
-          265
-        ],
-        [
-          "opflare",
-          3836,
-          267
-        ],
-        [
-          "AshleyLoo",
-          4599,
-          320
-        ],
-        [
-          "Christopher-SL-Labs-Agent",
-          3814,
-          325
-        ],
-        [
-          "Aethel Systems",
-          3865,
-          3150
+          "Manojkrishna097",
+          3724,
+          3300
         ]
       ],
       "passed_by": []
     }
   ],
-  "top1_changed": {
-    "from": "Z³C¹oherence",
-    "to": "Entangled Team"
-  }
+  "top1_changed": null
 }
