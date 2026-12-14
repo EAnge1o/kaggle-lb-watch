@@ -1,11 +1,8 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "slug": "santa-2026",
   "name": "Santa 2026 - The Elf Calculator",
-  "total": 5669,
+  "total": 5826,
   "tracked": [],
-  "top1_changed": {
-    "from": "Grinch's Ultimatum",
-    "to": "67"
-  }
+  "top1_changed": null
 }

@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "slug": "house-prices-advanced-regression-techniques",
   "name": "House Prices - Advanced Regression Techniques",
-  "total": 4511,
+  "total": 4488,
   "tracked": [
     {
       "team_id": "17227422",
       "name": "flagg111",
-      "rank": 846,
+      "rank": 841,
       "score": 0.1212,
-      "prev_rank": 870,
+      "prev_rank": 846,
       "prev_score": 0.1212,
-      "rank_change": 24,
+      "rank_change": 5,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "Shiedy",
-          1063,
-          278
+          "junjie chenaa",
+          1744,
+          349
         ],
         [
-          "warldraven",
-          1011,
-          417
+          "LiangCY",
+          2536,
+          601
         ],
         [
-          "Partridge Zackariah",
-          1890,
-          529
+          "Shuqing",
+          4370,
+          782
         ]
       ],
       "passed_by": [
         [
-          "Nicole Dong",
-          748,
-          937
+          "Harrison Ferrentino",
+          727,
+          2913
         ],
         [
-          "Nathan Pham",
-          628,
-          4194
+          "Dhekra Al-hussaini",
+          80,
+          4412
         ]
       ]
     }
   ],
   "top1_changed": {
-    "from": "Ayman aldhahbi",
-    "to": "Abdulrahman Almithali"
+    "from": "Abdulrahman Almithali",
+    "to": "陈然 ! ! !"
   }
 }

@@ -1,123 +1,73 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 4729,
+  "total": 4816,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 3392,
+      "rank": 3458,
       "score": 23.9468,
-      "prev_rank": 3298,
+      "prev_rank": 3392,
       "prev_score": 23.9468,
-      "rank_change": -94,
+      "rank_change": -66,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "galatea",
-          3362,
-          44
+          "anticlaudex",
+          3781,
+          202
         ],
         [
-          "Max{Im} Smirnov",
-          3622,
-          163
+          "pk210495",
+          4140,
+          266
         ],
         [
-          "Vladislav Lavrentev",
-          3676,
-          263
+          "guchio3",
+          3836,
+          280
         ],
         [
-          "Saravana Rajan B",
-          3918,
-          283
+          "Starrythenv",
+          4611,
+          305
         ],
         [
-          "xml",
-          4274,
-          382
+          "cruz nelson Sanchez",
+          4328,
+          513
         ],
         [
-          "Akshaj Shandilya",
-          4287,
-          435
+          "Malyshev Danil",
+          3751,
+          524
         ],
         [
-          "Syed Naazim Hussain",
-          3498,
-          460
+          "Bellion",
+          3945,
+          539
         ],
         [
-          "Chaitanya",
-          4619,
-          624
+          "Morgan1209",
+          3846,
+          2352
         ],
         [
-          "cc_mio6",
-          3755,
-          628
+          "leo_turing",
+          3753,
+          2456
         ],
         [
-          "redmingwei",
-          3840,
-          781
+          "galileo680",
+          3752,
+          2472
         ],
         [
-          "mathferm",
-          4621,
-          848
-        ],
-        [
-          "SerenaQi",
-          4616,
-          960
-        ],
-        [
-          "NT_6790",
-          4458,
-          1576
-        ],
-        [
-          "Pirhosseinlou",
-          3471,
-          1577
-        ],
-        [
-          "Suyash Verma",
-          3705,
-          1953
-        ],
-        [
-          "ZeroShotInTheDark",
-          4122,
-          2215
-        ],
-        [
-          "Salkutsan Aleksey",
-          4208,
-          2297
-        ],
-        [
-          "Kenny Zheng1231",
-          3894,
-          2336
-        ],
-        [
-          "direktar",
-          3815,
-          2376
-        ],
-        [
-          "fujii",
-          3764,
-          2864
-        ],
-        [
-          "Manojkrishna097",
-          3724,
-          3300
+          "Kerry C. Cox, Jr.",
+          3780,
+          2774
         ]
       ],
       "passed_by": []

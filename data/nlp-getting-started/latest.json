@@ -1,27 +1,24 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "slug": "nlp-getting-started",
   "name": "Natural Language Processing with Disaster Tweets",
-  "total": 769,
+  "total": 781,
   "tracked": [
     {
       "team_id": "17227733",
       "name": "flagg111",
       "rank": 134,
       "score": 0.84155,
-      "prev_rank": 133,
+      "prev_rank": 134,
       "prev_score": 0.84155,
-      "rank_change": -1,
+      "rank_change": 0,
       "score_delta": 0.0,
-      "passed_me": [
-        [
-          "zhaoruibo",
-          216,
-          103
-        ]
-      ],
+      "passed_me": [],
       "passed_by": []
     }
   ],
-  "top1_changed": null
+  "top1_changed": {
+    "from": "Aarav Reddy",
+    "to": "陈然 ! ! !"
+  }
 }
