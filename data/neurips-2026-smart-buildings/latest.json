@@ -1,11 +1,8 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "slug": "neurips-2026-smart-buildings",
   "name": "Smart Buildings Competition",
-  "total": 1054,
+  "total": 1082,
   "tracked": [],
-  "top1_changed": {
-    "from": "susuky",
-    "to": "Agents"
-  }
+  "top1_changed": null
 }

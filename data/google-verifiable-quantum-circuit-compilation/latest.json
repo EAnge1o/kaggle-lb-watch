@@ -1,73 +1,78 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 4816,
+  "total": 4867,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 3458,
+      "rank": 3504,
       "score": 23.9468,
-      "prev_rank": 3392,
+      "prev_rank": 3458,
       "prev_score": 23.9468,
-      "rank_change": -66,
+      "rank_change": -46,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "anticlaudex",
-          3781,
-          202
+          "yuji y",
+          4803,
+          263
         ],
         [
-          "pk210495",
-          4140,
-          266
+          "Gr4z14n0",
+          4341,
+          486
         ],
         [
-          "guchio3",
-          3836,
-          280
+          "cyberia",
+          4068,
+          554
         ],
         [
-          "Starrythenv",
-          4611,
-          305
+          "Piyush kumar",
+          4505,
+          560
         ],
         [
-          "cruz nelson Sanchez",
-          4328,
-          513
+          "Habibul Islam",
+          4527,
+          575
         ],
         [
-          "Malyshev Danil",
-          3751,
-          524
+          "Gokul A",
+          4078,
+          685
         ],
         [
-          "Bellion",
-          3945,
-          539
+          "Souala ElHoussine",
+          4175,
+          721
         ],
         [
-          "Morgan1209",
-          3846,
-          2352
+          "wu ju28",
+          4057,
+          722
         ],
         [
-          "leo_turing",
-          3753,
-          2456
+          "Vj Mabansag",
+          4370,
+          1219
         ],
         [
-          "galileo680",
-          3752,
-          2472
+          "Ryoya Tsuruoka",
+          3838,
+          1723
         ],
         [
-          "Kerry C. Cox, Jr.",
-          3780,
-          2774
+          "Muhammad Umar Bilal",
+          4490,
+          1971
+        ],
+        [
+          "wenfengzhou123",
+          4108,
+          2996
         ]
       ],
       "passed_by": []
