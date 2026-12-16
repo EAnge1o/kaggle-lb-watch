@@ -109,3 +109,44 @@ def load_latest(root: Path, slug: str) -> dict | None:
         return None
     with open(p, encoding="utf-8") as f:
         return json.load(f)
+
+
+# ---------- competitions.json（比赛元数据：结束日期 / 是否有奖牌） ----------
+
+def save_competitions(root: Path, entries: list[dict]) -> Path:
+    """保存已加入比赛的元数据（结束日期、奖牌标记等）。
+
+    entries 来自 fetch.list_entered_competitions()；只保留 JSON 可序列化字段。
+    """
+    p = Path(root) / "data" / "competitions.json"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    comps: dict[str, dict] = {}
+    for e in entries:
+        slug = str(e.get("slug") or "").strip()
+        if not slug:
+            continue
+        comps[slug] = {
+            "slug": slug,
+            "title": e.get("title") or slug,
+            "deadline": e.get("deadline_date"),
+            "awards_points": bool(e.get("awards_points")),
+            "category": e.get("category"),
+        }
+    payload = {"updated": utc_today(), "competitions": comps}
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+    return p
+
+
+def load_competitions(root: Path) -> dict[str, dict]:
+    """返回 {slug: 元数据}；文件缺失或损坏时返回空字典。"""
+    p = Path(root) / "data" / "competitions.json"
+    if not p.exists():
+        return {}
+    try:
+        with open(p, encoding="utf-8") as f:
+            payload = json.load(f)
+    except Exception:
+        return {}
+    comps = payload.get("competitions") if isinstance(payload, dict) else None
+    return comps if isinstance(comps, dict) else {}
