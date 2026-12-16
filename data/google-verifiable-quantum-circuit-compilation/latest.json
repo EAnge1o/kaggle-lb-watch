@@ -1,78 +1,98 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 4867,
+  "total": 4949,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 3504,
+      "rank": 3582,
       "score": 23.9468,
-      "prev_rank": 3458,
+      "prev_rank": 3504,
       "prev_score": 23.9468,
-      "rank_change": -46,
+      "rank_change": -78,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "yuji y",
-          4803,
-          263
+          "AbhishekNandy",
+          4706,
+          317
         ],
         [
-          "Gr4z14n0",
-          4341,
-          486
+          "Chestercopperpot",
+          4676,
+          318
         ],
         [
-          "cyberia",
-          4068,
-          554
+          "hidenov",
+          4021,
+          331
         ],
         [
-          "Piyush kumar",
-          4505,
-          560
+          "Colhomy",
+          3683,
+          410
         ],
         [
-          "Habibul Islam",
-          4527,
-          575
+          "Phạm An",
+          4246,
+          437
         ],
         [
-          "Gokul A",
-          4078,
-          685
+          "ValOS",
+          4617,
+          520
         ],
         [
-          "Souala ElHoussine",
-          4175,
-          721
+          "Yosuke Yosuke",
+          4157,
+          540
         ],
         [
-          "wu ju28",
-          4057,
-          722
+          "ViberTeam",
+          3932,
+          557
         ],
         [
-          "Vj Mabansag",
-          4370,
-          1219
+          "H vv sathwik",
+          4260,
+          574
         ],
         [
-          "Ryoya Tsuruoka",
-          3838,
-          1723
+          "Timothy Nice",
+          3887,
+          741
         ],
         [
-          "Muhammad Umar Bilal",
-          4490,
-          1971
+          "RYO KAJIWARA",
+          4620,
+          760
         ],
         [
-          "wenfengzhou123",
-          4108,
-          2996
+          "ROZERHOST",
+          4848,
+          784
+        ],
+        [
+          "Thokchom Lolet Singh",
+          4574,
+          839
+        ],
+        [
+          "Toshiki Honda",
+          4853,
+          1778
+        ],
+        [
+          "OrangeJagaimo",
+          4855,
+          2535
+        ],
+        [
+          "Asher #2",
+          4070,
+          3311
         ]
       ],
       "passed_by": []
