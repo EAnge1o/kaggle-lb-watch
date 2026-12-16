@@ -64,6 +64,7 @@ def _process_stream(
     deadline: str | None = None,
     category: str | None = None,
     awards_points: bool | None = None,
+    user_rank: int | None = None,
 ) -> None:
     """对一场比赛按日期序列走完：快照 → history → diff 报告 → latest.json → 卡片。"""
     latest_prev = store.load_latest(ROOT, slug)
@@ -73,6 +74,8 @@ def _process_stream(
     category = category or (latest_prev or {}).get("category")
     if awards_points is None:
         awards_points = (latest_prev or {}).get("has_medals")
+    if user_rank is None:
+        user_rank = (latest_prev or {}).get("user_rank")
 
     reports: list[str] = []
     prev: pd.DataFrame | None = None
@@ -81,7 +84,7 @@ def _process_stream(
         if prev is None:
             prev = _load_prev(slug, date)  # 先取基线（可能是昨天，也可能是今天上一次运行），再覆盖写今日快照
         store.save_snapshot(ROOT, slug, date, lb)
-        chg = diff.compute_change(lb, prev, settings.teams, known_ids)
+        chg = diff.compute_change(lb, prev, settings.teams, known_ids, user_rank=user_rank)
         if chg["tracked"]:
             known_ids = [t["team_id"] for t in chg["tracked"]]
         store.upsert_history(ROOT, slug, date, lb, settings.history_top, known_ids or [])
@@ -105,6 +108,7 @@ def _process_stream(
                 "deadline": deadline,
                 "category": category,
                 "has_medals": awards_points,
+                "user_rank": user_rank,
             },
         )
         prev = lb
@@ -142,6 +146,7 @@ def _merge_discovered(
             comp.deadline = m.get("deadline_date")
             comp.category = m.get("category")
             comp.awards_points = m.get("awards_points")
+            comp.user_rank = m.get("user_rank")
         if settings.medals_only and m is not None and m.get("awards_points") is not True:
             print(f"[SKIP] {comp.name}: 非奖牌赛（awards_points=False）")
             continue
@@ -188,6 +193,7 @@ def _merge_discovered(
                 deadline=it.get("deadline_date"),
                 category=it.get("category"),
                 awards_points=it.get("awards_points"),
+                user_rank=it.get("user_rank"),
             )
         )
         added += 1
@@ -242,6 +248,7 @@ def cmd_run(settings: config.Settings) -> int:
                 comp.deadline,
                 comp.category,
                 comp.awards_points,
+                comp.user_rank,
             )
             print(f"[OK] {comp.name}")
         except fetch.EmptyLeaderboardError as e:
@@ -370,6 +377,7 @@ def cmd_backfill(settings: config.Settings, args: list[str]) -> int:
         meta.get("deadline"),
         meta.get("category"),
         meta.get("awards_points"),
+        meta.get("user_rank"),
     )
     _text, n = readme.render(ROOT, ROOT / "README.md")
     print(f"[OK] 回填完成: {slug} {', '.join(sorted(lb_by_date))}；README 更新（{n} 场比赛）")
