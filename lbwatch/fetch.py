@@ -126,7 +126,10 @@ def fetch_leaderboard(slug: str) -> pd.DataFrame:
 def list_entered_competitions() -> list[dict]:
     """我已加入的比赛（服务端过滤 group=entered，一次请求）。
 
-    返回 [{slug, title, deadline}]；deadline 为 None 或已解析的 datetime（可能无时区，仅用于日级过滤）。
+    返回 [{slug, title, deadline, deadline_date, awards_points, category}]：
+      - deadline      比赛结束时间（datetime，可能无时区；仅用于过滤，不是报名/组队截止）
+      - deadline_date 比赛结束日期（YYYY-MM-DD，用于展示）
+      - awards_points True 表示该比赛有奖牌/积分
     """
     from kagglesdk.competitions.types.competition_api_service import (
         ApiListCompetitionsRequest,
@@ -149,13 +152,38 @@ def list_entered_competitions() -> list[dict]:
         slug = ref.rstrip("/").split("/")[-1] if ref else ""
         if not slug:
             continue
-        dl = it.deadline
-        if isinstance(dl, str):
-            for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%dT%H:%M:%S"):
+
+        raw_deadline = it.deadline
+        deadline_dt = raw_deadline if isinstance(raw_deadline, datetime) else None
+        if isinstance(raw_deadline, str):
+            s = raw_deadline.strip()
+            for fmt in (
+                "%Y-%m-%d %H:%M:%S.%f",
+                "%Y-%m-%dT%H:%M:%S.%f",
+                "%Y-%m-%d %H:%M:%S",
+                "%Y-%m-%dT%H:%M:%S",
+                "%Y-%m-%d",
+            ):
                 try:
-                    dl = datetime.strptime(dl, fmt)
+                    deadline_dt = datetime.strptime(s, fmt)
                     break
                 except ValueError:
                     continue
-        out.append({"slug": slug, "title": (it.title or slug), "deadline": dl})
+        deadline_date = deadline_dt.strftime("%Y-%m-%d") if deadline_dt else None
+        if deadline_date is None and isinstance(raw_deadline, str) and len(raw_deadline) >= 10:
+            # 兜底：格式未知时取前 10 位（通常是 YYYY-MM-DD）
+            head = raw_deadline.strip()[:10]
+            if len(head) == 10 and head[4] == "-" and head[7] == "-":
+                deadline_date = head
+
+        out.append(
+            {
+                "slug": slug,
+                "title": (it.title or slug),
+                "deadline": deadline_dt,
+                "deadline_date": deadline_date,
+                "awards_points": bool(it.awards_points),
+                "category": (it.category or "").strip() or None,
+            }
+        )
     return out
