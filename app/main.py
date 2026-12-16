@@ -6,6 +6,7 @@ Streamlit Cloud 部署: 选本仓库, main file = app/main.py（数据直接读�
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 import pandas as pd
@@ -20,21 +21,37 @@ st.title("🏆 lbwatch · Kaggle 排行榜监视器")
 st.caption("数据来自每日 Public LB 快照（data/ 目录），Actions 每天自动更新")
 
 
+def load_meta() -> dict[str, dict]:
+    p = DATA / "competitions.json"
+    if not p.exists():
+        return {}
+    try:
+        payload = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    comps = payload.get("competitions") if isinstance(payload, dict) else None
+    return comps if isinstance(comps, dict) else {}
+
+
 def comp_slugs() -> list[str]:
     if not DATA.exists():
         return []
-    return sorted(
-        d.name for d in DATA.iterdir()
-        if d.is_dir() and (d / "history.csv").exists()
-    )
+    meta = load_meta()
+    slugs = []
+    for d in sorted(DATA.iterdir()):
+        if not (d.is_dir() and (d / "history.csv").exists()):
+            continue
+        m = meta.get(d.name)
+        if m is not None and m.get("awards_points") is not True:
+            continue  # 只展示有奖牌的比赛
+        slugs.append(d.name)
+    return slugs
 
 
 def load_df(slug: str) -> tuple[pd.DataFrame | None, dict | None]:
     hist_p = DATA / slug / "history.csv"
     latest_p = DATA / slug / "latest.json"
     hist = pd.read_csv(hist_p, dtype={"date": str, "team_id": str}) if hist_p.exists() else None
-    import json
-
     latest = json.loads(latest_p.read_text(encoding="utf-8")) if latest_p.exists() else None
     return hist, latest
 
@@ -50,6 +67,11 @@ hist, latest = load_df(slug)
 if hist is None or not latest:
     st.error(f"数据不完整：{slug}（缺 history.csv 或 latest.json）")
     st.stop()
+
+meta = load_meta().get(slug, {})
+deadline = meta.get("deadline") or latest.get("deadline") or "—"
+category = meta.get("category") or latest.get("category")
+st.caption(f"比赛结束日期：{deadline}" + (f" · {category}" if category else ""))
 
 # ---------- 我方主队伍的天序列（多队伍配置时取首个） ----------
 tracked_ids = [str(t.get("team_id")) for t in latest.get("tracked", [])]
