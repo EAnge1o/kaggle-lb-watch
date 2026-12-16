@@ -55,6 +55,8 @@ def render_card(comp_name: str, latest: dict, history_rows: list[dict], out_path
     score = tracked.get("score", 0.0)
     rc = tracked.get("rank_change", 0)
     date = latest.get("date", "")
+    deadline = latest.get("deadline") or ""
+    footer = f"更新 {date}" + (f" · 截止 {deadline}" if deadline else "")
 
     if not tracked.get("first_seen") and rc:
         arrow = "↑" if rc > 0 else "↓"
@@ -80,7 +82,7 @@ def render_card(comp_name: str, latest: dict, history_rows: list[dict], out_path
   <text x="28" y="38" font-family="Segoe UI,sans-serif" font-size="14" fill="#58a6ff">{_escape(comp_name)}
     <tspan fill="{GRAY}" font-size="12"> · lbwatch</tspan>
   </text>
-  <text x="692" y="38" text-anchor="end" font-family="Segoe UI,sans-serif" font-size="12" fill="{GRAY}">更新 {_escape(date)}</text>
+  <text x="692" y="38" text-anchor="end" font-family="Segoe UI,sans-serif" font-size="12" fill="{GRAY}">{_escape(footer)}</text>
 
   <text x="28" y="100" font-family="Segoe UI,sans-serif" font-size="46" font-weight="700" fill="#e6edf3">#{rank}</text>
   <text x="128" y="100" font-family="Segoe UI,sans-serif" font-size="16" fill="{GRAY}">/ {total} 队</text>
