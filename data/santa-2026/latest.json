@@ -2,7 +2,10 @@
   "date": "2026-12-16",
   "slug": "santa-2026",
   "name": "Santa 2026 - The Elf Calculator",
-  "total": 6138,
+  "total": 6226,
   "tracked": [],
-  "top1_changed": null
+  "top1_changed": null,
+  "deadline": "2027-01-28",
+  "category": "Featured",
+  "has_medals": true
 }

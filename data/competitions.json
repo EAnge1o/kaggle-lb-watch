@@ -1,0 +1,131 @@
+{
+  "updated": "2026-12-16",
+  "competitions": {
+    "arc-prize-2026-paper-track": {
+      "slug": "arc-prize-2026-paper-track",
+      "title": "ARC Prize 2026 - Paper Track",
+      "deadline": "2026-11-09",
+      "awards_points": false,
+      "category": "Featured"
+    },
+    "google-verifiable-quantum-circuit-compilation": {
+      "slug": "google-verifiable-quantum-circuit-compilation",
+      "title": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
+      "deadline": "2027-01-20",
+      "awards_points": true,
+      "category": "Featured"
+    },
+    "nfl-big-data-bowl-2027": {
+      "slug": "nfl-big-data-bowl-2027",
+      "title": "NFL Big Data Bowl 2027",
+      "deadline": "2027-01-06",
+      "awards_points": false,
+      "category": "Featured"
+    },
+    "gemma-4-developer-agent": {
+      "slug": "gemma-4-developer-agent",
+      "title": "Google - The Gemma 4 Developer Agent Competition",
+      "deadline": "2026-12-02",
+      "awards_points": true,
+      "category": "Featured"
+    },
+    "name-that-llm": {
+      "slug": "name-that-llm",
+      "title": "Name That LLM",
+      "deadline": "2027-01-14",
+      "awards_points": true,
+      "category": "Featured"
+    },
+    "santa-2026": {
+      "slug": "santa-2026",
+      "title": "Santa 2026 - The Elf Calculator",
+      "deadline": "2027-01-28",
+      "awards_points": true,
+      "category": "Featured"
+    },
+    "neurips-2026-smart-buildings": {
+      "slug": "neurips-2026-smart-buildings",
+      "title": "Smart Buildings Competition",
+      "deadline": "2027-01-15",
+      "awards_points": false,
+      "category": "Community"
+    },
+    "gemma-4-developer-agent-paper": {
+      "slug": "gemma-4-developer-agent-paper",
+      "title": "Google - The Gemma 4 Developer Agent Paper Track",
+      "deadline": "2026-11-12",
+      "awards_points": false,
+      "category": "Featured"
+    },
+    "chi-bench": {
+      "slug": "chi-bench",
+      "title": "CHI-Bench",
+      "deadline": "2026-11-02",
+      "awards_points": false,
+      "category": "Community"
+    },
+    "playground-series-s6e11": {
+      "slug": "playground-series-s6e11",
+      "title": "Predicting Credit Card Fraud",
+      "deadline": "2026-11-30",
+      "awards_points": false,
+      "category": "Playground"
+    },
+    "playground-series-s6e10": {
+      "slug": "playground-series-s6e10",
+      "title": "Predicting Airline Satisfaction",
+      "deadline": "2026-10-31",
+      "awards_points": false,
+      "category": "Playground"
+    },
+    "house-prices-advanced-regression-techniques": {
+      "slug": "house-prices-advanced-regression-techniques",
+      "title": "House Prices - Advanced Regression Techniques",
+      "deadline": "2030-01-01",
+      "awards_points": false,
+      "category": "Getting Started"
+    },
+    "spaceship-titanic": {
+      "slug": "spaceship-titanic",
+      "title": "Spaceship Titanic",
+      "deadline": "2030-01-01",
+      "awards_points": false,
+      "category": "Getting Started"
+    },
+    "digit-recognizer": {
+      "slug": "digit-recognizer",
+      "title": "Digit Recognizer",
+      "deadline": "2030-01-01",
+      "awards_points": false,
+      "category": "Getting Started"
+    },
+    "nlp-getting-started": {
+      "slug": "nlp-getting-started",
+      "title": "Natural Language Processing with Disaster Tweets",
+      "deadline": "2030-01-01",
+      "awards_points": false,
+      "category": "Getting Started"
+    },
+    "arc-prize-2026-arc-agi-3": {
+      "slug": "arc-prize-2026-arc-agi-3",
+      "title": "ARC Prize 2026 - ARC-AGI-3",
+      "deadline": "2026-11-02",
+      "awards_points": true,
+      "category": "Featured"
+    },
+    "arc-prize-2026-arc-agi-2": {
+      "slug": "arc-prize-2026-arc-agi-2",
+      "title": "ARC Prize 2026 - ARC-AGI-2",
+      "deadline": "2026-11-02",
+      "awards_points": true,
+      "category": "Featured"
+    },
+    "enveda-CASMI26-molecule-id-mass-spectra": {
+      "slug": "enveda-CASMI26-molecule-id-mass-spectra",
+      "title": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+      "deadline": "2026-12-14",
+      "awards_points": true,
+      "category": "Featured"
+    }
+  }
+}

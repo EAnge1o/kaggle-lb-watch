@@ -3,31 +3,21 @@
 <!-- lbwatch:start -->
 ### 📋 盯着的比赛
 
-| 比赛 | 我的名次 | 较上次 | 分数 | 更新 |
-|---|---|---|---|---|
-| [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started/leaderboard) | #136 / 810 | ↓1 | 0.84155 | 12-16 |
-| [Digit Recognizer](https://www.kaggle.com/competitions/digit-recognizer/leaderboard) | #161 / 1571 | ↑3 | 0.99628 | 12-16 |
-| [Predicting Credit Card Fraud](https://www.kaggle.com/competitions/playground-series-s6e11/leaderboard) | #211 / 3634 | ↓95 | 0.95779 | 11-30 |
-| [Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard) | #508 / 7201 | ↓1 | 0.20000 | 12-02 |
-| [Enveda CASMI26](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard) | #513 / 7425 | — | 0.37700 | 12-16 |
-| [House Prices - Advanced Regression Techniques](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/leaderboard) | #850 / 4469 | ↓1 | 0.12120 | 12-16 |
-| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm/leaderboard) | #2081 / 9802 | ↓335 | 0.73000 | 12-16 |
-| [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) | #3582 / 4949 | ↓78 | 23.94680 | 12-16 |
-| [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026/leaderboard) | — | — | — | 12-16 |
-| [Smart Buildings Competition](https://www.kaggle.com/competitions/neurips-2026-smart-buildings/leaderboard) | — | — | — | 12-16 |
-| [Spaceship Titanic](https://www.kaggle.com/competitions/spaceship-titanic/leaderboard) | — | — | — | 12-16 |
+| 比赛 | 结束日期 | 我的名次 | 较上次 | 分数 | 更新 |
+|---|---|---|---|---|---|
+| [Enveda CASMI26](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard) | 2026-12-14 | #493 / 7276 | ↑20 | 0.37700 | 12-16 |
+| [Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard) | 2026-12-02 | #508 / 7201 | ↓1 | 0.20000 | 12-02 |
+| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm/leaderboard) | 2027-01-14 | #2187 / 9897 | ↓106 | 0.73000 | 12-16 |
+| [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) | 2027-01-20 | #3619 / 4994 | ↓37 | 23.94680 | 12-16 |
+| [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026/leaderboard) | 2027-01-28 | — | — | — | 12-16 |
 
 <details>
-<summary>🖼 全部排名卡片（9 张）</summary>
+<summary>🖼 全部排名卡片（5 张）</summary>
 
-![Digit Recognizer](data/digit-recognizer/card.svg)
 ![Enveda CASMI26](data/enveda-CASMI26-molecule-id-mass-spectra/card.svg)
 ![Google - The Gemma 4 Developer Agent Competition](data/gemma-4-developer-agent/card.svg)
 ![Google Quantum AI - Verifiable Quantum Circuit Compilation](data/google-verifiable-quantum-circuit-compilation/card.svg)
-![House Prices - Advanced Regression Techniques](data/house-prices-advanced-regression-techniques/card.svg)
 ![Name That LLM](data/name-that-llm/card.svg)
-![Natural Language Processing with Disaster Tweets](data/nlp-getting-started/card.svg)
-![Predicting Credit Card Fraud](data/playground-series-s6e11/card.svg)
 ![Santa 2026 - The Elf Calculator](data/santa-2026/card.svg)
 
 </details>
