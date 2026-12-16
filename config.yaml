@@ -9,6 +9,7 @@ competitions:
     name: Enveda CASMI26
 
 fetch:
+  medals_only: true   # 只统计有奖牌/积分的比赛；无奖牌的比赛不抓、不出现在 README/仪表盘
   exclude:
     - nfl-big-data-bowl-2027   # 还没有公开 LB，抓了也是空榜；等开榜后从 exclude 移除
   history_top: 2000   # history.csv 常驻队伍数上限（你的队伍不受此限制，永远保留）
