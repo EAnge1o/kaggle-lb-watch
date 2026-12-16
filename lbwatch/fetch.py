@@ -126,10 +126,11 @@ def fetch_leaderboard(slug: str) -> pd.DataFrame:
 def list_entered_competitions() -> list[dict]:
     """我已加入的比赛（服务端过滤 group=entered，一次请求）。
 
-    返回 [{slug, title, deadline, deadline_date, awards_points, category}]：
+    返回 [{slug, title, deadline, deadline_date, awards_points, category, user_rank}]：
       - deadline      比赛结束时间（datetime，可能无时区；仅用于过滤，不是报名/组队截止）
       - deadline_date 比赛结束日期（YYYY-MM-DD，用于展示）
       - awards_points True 表示该比赛有奖牌/积分
+      - user_rank     我的队伍当前名次（0 表示还没有有效提交/未上榜），用于组队赛按名次识别队伍
     """
     from kagglesdk.competitions.types.competition_api_service import (
         ApiListCompetitionsRequest,
@@ -184,6 +185,7 @@ def list_entered_competitions() -> list[dict]:
                 "deadline_date": deadline_date,
                 "awards_points": bool(it.awards_points),
                 "category": (it.category or "").strip() or None,
+                "user_rank": int(it.user_rank or 0),
             }
         )
     return out
