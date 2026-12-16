@@ -13,6 +13,9 @@ import yaml
 class Competition:
     slug: str
     name: str = ""
+    deadline: str | None = None      # 比赛结束日期（Kaggle competition.deadline，不是报名/组队截止）
+    category: str | None = None      # Featured / Playground / Getting Started / Community ...
+    awards_points: bool | None = None  # True = 该比赛有奖牌/积分
 
     def __post_init__(self):
         if not self.name:
@@ -24,6 +27,7 @@ class Settings:
     teams: list[str] = field(default_factory=list)
     competitions: list[Competition] = field(default_factory=list)
     discover: str = "active"       # 自动发现已加入的比赛: off / active(仅未截止) / all(含已结束)
+    medals_only: bool = True       # 只统计有奖牌/积分的比赛
     exclude: list[str] = field(default_factory=list)  # 自动发现时跳过的 slug
     history_top: int = 2000        # 常驻 history.csv 的队伍数上限（我方队伍不受限）
     keep_snapshots: int = 0        # 0=永久保留逐日快照；>0=只保留最近 N 天
@@ -59,10 +63,17 @@ def load(path: str | Path | None = None) -> Settings:
     if discover not in ("off", "active", "all"):
         raise ValueError(f"discover 只能是 off / active / all，收到：{discover}")
 
+    medals_only_raw = fetch.get("medals_only", True)
+    if isinstance(medals_only_raw, str):
+        medals_only = medals_only_raw.strip().lower() not in ("0", "false", "no", "off")
+    else:
+        medals_only = bool(medals_only_raw)
+
     return Settings(
         teams=teams,
         competitions=comps,
         discover=discover,
+        medals_only=medals_only,
         exclude=[str(s) for s in (fetch.get("exclude") or []) if str(s).strip()],
         history_top=int(fetch.get("history_top", 2000)),
         keep_snapshots=int(fetch.get("keep_snapshots", 0)),
