@@ -44,6 +44,8 @@
      - "你的队伍名"          # Public LB 上的 TeamName
    competitions:
      - slug: santa-2025-puzzle   # kaggle.com/competitions/ 后面那串
+   fetch:
+     medals_only: true          # 只统计有奖牌/积分的比赛
    ```
 
 3. 加 Kaggle 凭证 secrets：仓库 **Settings → Secrets and variables → Actions**
@@ -109,9 +111,12 @@ diff 分析包含：我的名次/分数变化、首次上榜提示、与我名�
 | `competitions[].slug` | 必填 | 比赛 slug |
 | `competitions[].name` | =slug | 展示名 |
 | `fetch.discover` | `active` | **自动发现模式**：每次运行自动拉取「我已加入的比赛」列表并入追盯范围（`off` 全手动 / `active` 只盯未截止 / `all` 含已结束）。你 join 了新比赛后**无需改任何配置**，下一轮自动开盯 |
+| `fetch.medals_only` | `true` | 只统计有奖牌/积分的比赛（Kaggle `awards_points=True`）；无奖牌的比赛不抓、不出现在 README/仪表盘 |
 | `fetch.exclude` | [] | 自动发现黑名单（不想盯的 slug） |
 | `fetch.history_top` | 2000 | history.csv 每日保留的队伍上限（你的队伍永远保留） |
 | `fetch.keep_snapshots` | 0 | 逐日快照保留天数，0=永久 |
+
+> README 表格里的「结束日期」是比赛截止日期（Kaggle `competition.deadline`），不是报名/组队截止日期；数据来自 `data/competitions.json`。
 
 ## 已知限制
 
