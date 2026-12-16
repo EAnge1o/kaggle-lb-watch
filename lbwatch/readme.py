@@ -9,6 +9,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from lbwatch import store
+
 START = "<!-- lbwatch:start -->"
 END = "<!-- lbwatch:end -->"
 
@@ -29,6 +31,8 @@ def _collect(root: Path):
     if not data.exists():
         return tracked, untracked, cards
 
+    meta = store.load_competitions(root)
+
     for d in sorted(data.iterdir()):
         if not d.is_dir():
             continue
@@ -40,9 +44,18 @@ def _collect(root: Path):
         except Exception:
             continue
         slug = d.name
-        name = latest.get("name") or slug
+        m = meta.get(slug) or {}
+        has_medals = m.get("awards_points")
+        if has_medals is None:
+            has_medals = latest.get("has_medals")
+        if has_medals is False:
+            # 无奖牌的比赛不统计、不出现在 README
+            continue
+
+        name = latest.get("name") or m.get("title") or slug
         url = f"https://www.kaggle.com/competitions/{slug}/leaderboard"
         date_short = (latest.get("date") or "")[5:]
+        deadline = m.get("deadline") or latest.get("deadline") or "—"
         tracked_list = latest.get("tracked") or []
         if tracked_list:
             t = tracked_list[0]
@@ -50,6 +63,7 @@ def _collect(root: Path):
                 {
                     "name": name,
                     "url": url,
+                    "deadline": deadline,
                     "rank": f"#{t.get('rank', '?')} / {latest.get('total', '?')}",
                     "delta": _delta_text(t.get("rank_change")),
                     "score": f"{t.get('score', 0):.5f}",
@@ -62,6 +76,7 @@ def _collect(root: Path):
                 {
                     "name": name,
                     "url": url,
+                    "deadline": deadline,
                     "rank": "—",
                     "delta": "—",
                     "score": "—",
@@ -82,11 +97,11 @@ def render(root: Path, readme_path: Path) -> str:
 
     lines = ["### 📋 盯着的比赛", ""]
     if tracked or untracked:
-        lines.append("| 比赛 | 我的名次 | 较上次 | 分数 | 更新 |")
-        lines.append("|---|---|---|---|---|")
+        lines.append("| 比赛 | 结束日期 | 我的名次 | 较上次 | 分数 | 更新 |")
+        lines.append("|---|---|---|---|---|---|")
         for r in tracked + untracked:
             lines.append(
-                f"| [{r['name']}]({r['url']}) | {r['rank']} | {r['delta']} | {r['score']} | {r['date']} |"
+                f"| [{r['name']}]({r['url']}) | {r['deadline']} | {r['rank']} | {r['delta']} | {r['score']} | {r['date']} |"
             )
     else:
         lines.append("（还没有任何比赛数据：跑一次 `python -m lbwatch run` 后这里会长出来）")
