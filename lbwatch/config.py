@@ -16,6 +16,7 @@ class Competition:
     deadline: str | None = None      # 比赛结束日期（Kaggle competition.deadline，不是报名/组队截止）
     category: str | None = None      # Featured / Playground / Getting Started / Community ...
     awards_points: bool | None = None  # True = 该比赛有奖牌/积分
+    user_rank: int | None = None     # 我的队伍当前名次（0/None = 未上榜），用于组队赛自动识别
 
     def __post_init__(self):
         if not self.name:
