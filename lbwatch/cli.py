@@ -61,10 +61,18 @@ def _process_stream(
     name: str,
     lb_by_date: dict[str, pd.DataFrame],
     settings: config.Settings,
+    deadline: str | None = None,
+    category: str | None = None,
+    awards_points: bool | None = None,
 ) -> None:
     """对一场比赛按日期序列走完：快照 → history → diff 报告 → latest.json → 卡片。"""
     latest_prev = store.load_latest(ROOT, slug)
     known_ids = [str(t.get("team_id")) for t in (latest_prev or {}).get("tracked", []) if t.get("team_id")]
+    # 元数据缺失时沿用上一次 latest.json，避免回填/手动运行把结束日期清空
+    deadline = deadline or (latest_prev or {}).get("deadline")
+    category = category or (latest_prev or {}).get("category")
+    if awards_points is None:
+        awards_points = (latest_prev or {}).get("has_medals")
 
     reports: list[str] = []
     prev: pd.DataFrame | None = None
@@ -94,6 +102,9 @@ def _process_stream(
                 "total": chg["total"],
                 "tracked": chg["tracked"],
                 "top1_changed": chg["top1_changed"],
+                "deadline": deadline,
+                "category": category,
+                "has_medals": awards_points,
             },
         )
         prev = lb
@@ -115,35 +126,75 @@ def _process_stream(
     print("\n".join(reports))
 
 
-def _merge_discovered(settings: config.Settings) -> list[config.Competition]:
-    """手动 competitions + 自动发现「我已加入的比赛」（去重、剔除黑名单）。"""
+def _merge_discovered(
+    settings: config.Settings,
+    entered: list[dict] | None = None,
+) -> list[config.Competition]:
+    """手动 competitions + 自动发现「我已加入的比赛」（去重、剔除黑名单、只留奖牌赛）。"""
     comps = list(settings.competitions)
+    meta = {e["slug"]: e for e in (entered or []) if e.get("slug")}
+
+    # 给手动配置的比赛补上结束日期/奖牌标记；有元数据且明确无奖牌时剔除
+    manual: list[config.Competition] = []
+    for comp in comps:
+        m = meta.get(comp.slug)
+        if m:
+            comp.deadline = m.get("deadline_date")
+            comp.category = m.get("category")
+            comp.awards_points = m.get("awards_points")
+        if settings.medals_only and m is not None and m.get("awards_points") is not True:
+            print(f"[SKIP] {comp.name}: 非奖牌赛（awards_points=False）")
+            continue
+        manual.append(comp)
+    comps = manual
+
     if settings.discover == "off":
+        return comps
+    if entered is None:
+        # 元数据/自动发现失败：不拦整套运行，退回手动列表
         return comps
 
     known = {c.slug for c in comps}
     excluded = set(settings.exclude)
-    try:
-        entered = fetch.list_entered_competitions()
-    except Exception as e:  # 自动发现失败不拦整套运行，退回手动列表
-        print(f"⚠️ 自动发现失败（{e}），退回手动 competitions 列表", file=sys.stderr)
-        return comps
-
     now = datetime.now()
     added = 0
+    skipped_nonmedal = 0
+    skipped_ended = 0
     for it in entered:
         slug = it["slug"]
         if slug in known or slug in excluded:
             continue
-        dl = it["deadline"]
-        if settings.discover == "active" and dl is not None:
+        if settings.medals_only and it.get("awards_points") is not True:
+            skipped_nonmedal += 1
+            continue
+        dl = it.get("deadline")
+        if isinstance(dl, str):
+            for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%d"):
+                try:
+                    dl = datetime.strptime(dl, fmt)
+                    break
+                except ValueError:
+                    dl = None
+        if settings.discover == "active" and isinstance(dl, datetime):
             if dl.tzinfo is not None:
                 dl = dl.replace(tzinfo=None)
             if dl < now:  # 已截止
+                skipped_ended += 1
                 continue
-        comps.append(config.Competition(slug=slug, name=it["title"]))
+        comps.append(
+            config.Competition(
+                slug=slug,
+                name=it["title"],
+                deadline=it.get("deadline_date"),
+                category=it.get("category"),
+                awards_points=it.get("awards_points"),
+            )
+        )
         added += 1
-    print(f"自动发现：已加入 {len(entered)} 场，本轮新增追盯 {added} 场（其余重复或被剔除）")
+    print(
+        f"自动发现：已加入 {len(entered)} 场，本轮新增追盯 {added} 场"
+        f"（剔除无奖牌 {skipped_nonmedal} 场、已截止 {skipped_ended} 场、重复/黑名单若干）"
+    )
     return comps
 
 
@@ -158,9 +209,16 @@ def cmd_run(settings: config.Settings) -> int:
         print("⚠️ config.yaml 尚未配置 competitions（示例见 config.example.yaml）。本次跳过抓取，保持绿灯。")
         return 0
 
-    comps = _merge_discovered(settings)
+    entered: list[dict] | None = None
+    try:
+        entered = fetch.list_entered_competitions()
+        store.save_competitions(ROOT, entered)
+    except Exception as e:
+        print(f"⚠️ 读取比赛元数据失败（{e}），结束日期和奖牌过滤可能不完整", file=sys.stderr)
+
+    comps = _merge_discovered(settings, entered)
     if not comps:
-        print("没有可追盯的比赛（discover 开着但你还没 join 任何比赛？）。本次跳过，保持绿灯。")
+        print("没有可追盯的比赛（可能都无奖牌/已截止，或你还没 join 任何比赛）。本次跳过，保持绿灯。")
         return 0
 
     # 定时任务：按比赛逐个检查今天是否已成功更新；手动触发不设置该环境变量，总是全量抓。
@@ -176,7 +234,15 @@ def cmd_run(settings: config.Settings) -> int:
             continue
         try:
             lb = fetch.fetch_leaderboard(comp.slug)
-            _process_stream(comp.slug, comp.name, {store.utc_today(): lb}, settings)
+            _process_stream(
+                comp.slug,
+                comp.name,
+                {store.utc_today(): lb},
+                settings,
+                comp.deadline,
+                comp.category,
+                comp.awards_points,
+            )
             print(f"[OK] {comp.name}")
         except fetch.EmptyLeaderboardError as e:
             # 还没有公开 LB：不算失败，也不影响其他比赛
@@ -212,6 +278,7 @@ def cmd_demo(settings: config.Settings) -> int:
 
 def cmd_card(settings: config.Settings) -> int:
     comps = list(settings.competitions)
+    meta = store.load_competitions(ROOT)
     # 无网络降级：直接扫描 data/ 下所有已有数据的比赛（含 config 没写的）
     data_dir = ROOT / "data"
     if data_dir.exists():
@@ -220,6 +287,10 @@ def cmd_card(settings: config.Settings) -> int:
             if d.is_dir() and (d / "latest.json").exists() and d.name not in known:
                 comps.append(config.Competition(slug=d.name, name=(store.load_latest(ROOT, d.name) or {}).get("name") or d.name))
     for comp in comps:
+        m = meta.get(comp.slug)
+        if settings.medals_only and m is not None and m.get("awards_points") is not True:
+            print(f"[SKIP] {comp.slug}: 非奖牌赛")
+            continue
         latest = store.load_latest(ROOT, comp.slug)
         if not latest:
             print(f"[SKIP] {comp.slug}: 无 latest.json（先跑 run/demo）")
@@ -278,17 +349,28 @@ def cmd_backfill(settings: config.Settings, args: list[str]) -> int:
         print("没有可回填的快照。", file=sys.stderr)
         return 1
 
-    name = slug
+    meta = store.load_competitions(ROOT).get(slug, {})
+    name = meta.get("title") or slug
     for comp in settings.competitions:
         if comp.slug == slug:
-            name = comp.name
+            name = comp.name or name
             break
     else:
         latest = store.load_latest(ROOT, slug)
         if latest and latest.get("name"):
             name = latest["name"]
+        elif meta.get("title"):
+            name = meta["title"]
 
-    _process_stream(slug, name, lb_by_date, settings)
+    _process_stream(
+        slug,
+        name,
+        lb_by_date,
+        settings,
+        meta.get("deadline"),
+        meta.get("category"),
+        meta.get("awards_points"),
+    )
     _text, n = readme.render(ROOT, ROOT / "README.md")
     print(f"[OK] 回填完成: {slug} {', '.join(sorted(lb_by_date))}；README 更新（{n} 场比赛）")
     return 0
