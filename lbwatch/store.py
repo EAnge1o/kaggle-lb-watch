@@ -131,6 +131,7 @@ def save_competitions(root: Path, entries: list[dict]) -> Path:
             "deadline": e.get("deadline_date"),
             "awards_points": bool(e.get("awards_points")),
             "category": e.get("category"),
+            "user_rank": int(e.get("user_rank") or 0),
         }
     payload = {"updated": utc_today(), "competitions": comps}
     with open(p, "w", encoding="utf-8") as f:
