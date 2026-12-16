@@ -19,11 +19,22 @@ def _dedupe_teams(lb: pd.DataFrame) -> pd.DataFrame:
     return lb.drop_duplicates(subset="team_id", keep="first").reset_index(drop=True)
 
 
-def resolve_tracked(lb: pd.DataFrame, names: list[str], known_ids: list[str] | None = None):
+def resolve_tracked(
+    lb: pd.DataFrame,
+    names: list[str],
+    known_ids: list[str] | None = None,
+    user_rank: int | None = None,
+):
     """按队伍名匹配我方队伍（大小写不敏感精确命中优先，子串兜底）；
-    known_ids 来自上次记录，优先按 id 复用以防队名微调。返回 (我方行 DataFrame, 命中的 team_id 集合)。"""
+    known_ids 来自上次记录，优先按 id 复用以防队名微调。
+
+    组队赛的 LB 行是队名而不是用户名，名字可能完全匹配不上；
+    此时如果提供了 user_rank（Kaggle 返回的我的队伍名次），按名次精确找那一行。
+    返回 (我方行 DataFrame, 命中的 team_id 集合)。
+    """
     lb = lb.copy()
-    lb = lb.assign(team_lower=lb["team"].str.casefold())
+    # 少数比赛（如 Santa 2026）存在空队名；fillna 避免 str.contains 返回 NaN 后布尔索引报错
+    lb = lb.assign(team_lower=lb["team"].fillna("").astype(str).str.casefold())
 
     matched_ids: set[str] = set()
 
@@ -43,18 +54,33 @@ def resolve_tracked(lb: pd.DataFrame, names: list[str], known_ids: list[str] | N
             matched_ids.add(sub[0])
         # 多个子串命中时不盲选，避免误报
 
+    # 名字没匹配到时，用 user_rank 兜底（组队赛的队名通常不等于用户名）
+    if not matched_ids and user_rank:
+        try:
+            rank_rows = lb[lb["rank"].astype(int) == int(user_rank)]
+        except Exception:
+            rank_rows = lb.iloc[0:0]
+        if len(rank_rows) == 1:
+            matched_ids.add(str(rank_rows.iloc[0]["team_id"]))
+
     mine = lb[lb["team_id"].astype(str).isin(matched_ids)].sort_values("rank")
     return mine, sorted(matched_ids)
 
 
-def compute_change(cur: pd.DataFrame, prev: pd.DataFrame | None, names: list[str], known_ids: list[str] | None = None) -> dict:
+def compute_change(
+    cur: pd.DataFrame,
+    prev: pd.DataFrame | None,
+    names: list[str],
+    known_ids: list[str] | None = None,
+    user_rank: int | None = None,
+) -> dict:
     """cur/prev 为当日/上日快照(DataFrame)。prev 为 None 表示首次记录。"""
     cur = _dedupe_teams(cur)
     prev = _dedupe_teams(prev) if prev is not None else None
-    mine_cur, ids = resolve_tracked(cur, names, known_ids)
+    mine_cur, ids = resolve_tracked(cur, names, known_ids, user_rank=user_rank)
     mine_prev = pd.DataFrame()
     if prev is not None and len(prev):
-        mine_prev, _ = resolve_tracked(prev, names, ids)
+        mine_prev, _ = resolve_tracked(prev, names, ids, user_rank=user_rank)
 
     total = len(cur)
     top1_cur = cur.iloc[0] if total else None
