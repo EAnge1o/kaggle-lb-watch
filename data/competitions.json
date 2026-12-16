@@ -6,126 +6,144 @@
       "title": "ARC Prize 2026 - Paper Track",
       "deadline": "2026-11-09",
       "awards_points": false,
-      "category": "Featured"
+      "category": "Featured",
+      "user_rank": 0
     },
     "google-verifiable-quantum-circuit-compilation": {
       "slug": "google-verifiable-quantum-circuit-compilation",
       "title": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
       "deadline": "2027-01-20",
       "awards_points": true,
-      "category": "Featured"
+      "category": "Featured",
+      "user_rank": 3621
     },
     "nfl-big-data-bowl-2027": {
       "slug": "nfl-big-data-bowl-2027",
       "title": "NFL Big Data Bowl 2027",
       "deadline": "2027-01-06",
       "awards_points": false,
-      "category": "Featured"
+      "category": "Featured",
+      "user_rank": 0
     },
     "gemma-4-developer-agent": {
       "slug": "gemma-4-developer-agent",
       "title": "Google - The Gemma 4 Developer Agent Competition",
       "deadline": "2026-12-02",
       "awards_points": true,
-      "category": "Featured"
+      "category": "Featured",
+      "user_rank": 3592
     },
     "name-that-llm": {
       "slug": "name-that-llm",
       "title": "Name That LLM",
       "deadline": "2027-01-14",
       "awards_points": true,
-      "category": "Featured"
+      "category": "Featured",
+      "user_rank": 2192
     },
     "santa-2026": {
       "slug": "santa-2026",
       "title": "Santa 2026 - The Elf Calculator",
       "deadline": "2027-01-28",
       "awards_points": true,
-      "category": "Featured"
+      "category": "Featured",
+      "user_rank": 47
     },
     "neurips-2026-smart-buildings": {
       "slug": "neurips-2026-smart-buildings",
       "title": "Smart Buildings Competition",
       "deadline": "2027-01-15",
       "awards_points": false,
-      "category": "Community"
+      "category": "Community",
+      "user_rank": 0
     },
     "gemma-4-developer-agent-paper": {
       "slug": "gemma-4-developer-agent-paper",
       "title": "Google - The Gemma 4 Developer Agent Paper Track",
       "deadline": "2026-11-12",
       "awards_points": false,
-      "category": "Featured"
+      "category": "Featured",
+      "user_rank": 0
     },
     "chi-bench": {
       "slug": "chi-bench",
       "title": "CHI-Bench",
       "deadline": "2026-11-02",
       "awards_points": false,
-      "category": "Community"
+      "category": "Community",
+      "user_rank": 0
     },
     "playground-series-s6e11": {
       "slug": "playground-series-s6e11",
       "title": "Predicting Credit Card Fraud",
       "deadline": "2026-11-30",
       "awards_points": false,
-      "category": "Playground"
+      "category": "Playground",
+      "user_rank": 1794
     },
     "playground-series-s6e10": {
       "slug": "playground-series-s6e10",
       "title": "Predicting Airline Satisfaction",
       "deadline": "2026-10-31",
       "awards_points": false,
-      "category": "Playground"
+      "category": "Playground",
+      "user_rank": 301
     },
     "house-prices-advanced-regression-techniques": {
       "slug": "house-prices-advanced-regression-techniques",
       "title": "House Prices - Advanced Regression Techniques",
       "deadline": "2030-01-01",
       "awards_points": false,
-      "category": "Getting Started"
+      "category": "Getting Started",
+      "user_rank": 854
     },
     "spaceship-titanic": {
       "slug": "spaceship-titanic",
       "title": "Spaceship Titanic",
       "deadline": "2030-01-01",
       "awards_points": false,
-      "category": "Getting Started"
+      "category": "Getting Started",
+      "user_rank": 0
     },
     "digit-recognizer": {
       "slug": "digit-recognizer",
       "title": "Digit Recognizer",
       "deadline": "2030-01-01",
       "awards_points": false,
-      "category": "Getting Started"
+      "category": "Getting Started",
+      "user_rank": 161
     },
     "nlp-getting-started": {
       "slug": "nlp-getting-started",
       "title": "Natural Language Processing with Disaster Tweets",
       "deadline": "2030-01-01",
       "awards_points": false,
-      "category": "Getting Started"
+      "category": "Getting Started",
+      "user_rank": 137
     },
     "arc-prize-2026-arc-agi-3": {
       "slug": "arc-prize-2026-arc-agi-3",
       "title": "ARC Prize 2026 - ARC-AGI-3",
       "deadline": "2026-11-02",
       "awards_points": true,
-      "category": "Featured"
+      "category": "Featured",
+      "user_rank": 65
     },
     "arc-prize-2026-arc-agi-2": {
       "slug": "arc-prize-2026-arc-agi-2",
       "title": "ARC Prize 2026 - ARC-AGI-2",
       "deadline": "2026-11-02",
       "awards_points": true,
-      "category": "Featured"
+      "category": "Featured",
+      "user_rank": 1385
     },
     "enveda-CASMI26-molecule-id-mass-spectra": {
       "slug": "enveda-CASMI26-molecule-id-mass-spectra",
       "title": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
       "deadline": "2026-12-14",
       "awards_points": true,
-      "category": "Featured"
+      "category": "Featured",
+      "user_rank": 493
     }
   }
 }

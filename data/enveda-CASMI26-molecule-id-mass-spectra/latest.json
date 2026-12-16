@@ -9,9 +9,9 @@
       "name": "flagg111",
       "rank": 493,
       "score": 0.377,
-      "prev_rank": 513,
+      "prev_rank": 493,
       "prev_score": 0.377,
-      "rank_change": 20,
+      "rank_change": 0,
       "score_delta": 0.0,
       "passed_me": [],
       "passed_by": []
@@ -20,5 +20,6 @@
   "top1_changed": null,
   "deadline": "2026-12-14",
   "category": "Featured",
-  "has_medals": true
+  "has_medals": true,
+  "user_rank": 493
 }

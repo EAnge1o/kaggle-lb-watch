@@ -2,432 +2,42 @@
   "date": "2026-12-16",
   "slug": "name-that-llm",
   "name": "Name That LLM",
-  "total": 9897,
+  "total": 9902,
   "tracked": [
     {
       "team_id": "17209087",
       "name": "flagg111",
-      "rank": 2187,
+      "rank": 2193,
       "score": 0.73,
-      "prev_rank": 2081,
+      "prev_rank": 2187,
       "prev_score": 0.73,
-      "rank_change": -106,
+      "rank_change": -6,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "lichardliu",
-          2984,
-          149
+          "Max Chan",
+          3132,
+          199
         ],
         [
-          "S. B.",
-          3350,
-          175
+          "Rita-1021",
+          2986,
+          559
         ],
         [
-          "龙哥3321",
-          4784,
-          181
+          "Ketalana",
+          2626,
+          561
         ],
         [
-          "Zelzy",
-          4997,
-          190
+          "zhangjun162",
+          7874,
+          938
         ],
         [
-          "Dionisis Kehagias",
-          7781,
-          251
-        ],
-        [
-          "Andy_Wang05",
-          2221,
-          264
-        ],
-        [
-          "Bingos",
-          6367,
-          279
-        ],
-        [
-          "Something AI Related",
-          2140,
-          282
-        ],
-        [
-          "Kazeneko",
-          3061,
-          286
-        ],
-        [
-          "Aryan",
-          2956,
-          297
-        ],
-        [
-          "LCO Make No Mistakes",
-          6724,
-          352
-        ],
-        [
-          "UmbrellaThree",
-          2519,
-          371
-        ],
-        [
-          "KenoLeon",
-          4137,
-          382
-        ],
-        [
-          "zhoujjjjjj",
-          3035,
-          383
-        ],
-        [
-          "Sanyam Jain",
-          6076,
-          384
-        ],
-        [
-          "zhk_567",
-          9425,
-          387
-        ],
-        [
-          "gpusavingsfund",
-          4861,
-          404
-        ],
-        [
-          "Morgan1209",
-          4571,
-          406
-        ],
-        [
-          "Ranjeet",
-          2162,
-          410
-        ],
-        [
-          "Maman Salto",
-          2737,
-          422
-        ],
-        [
-          "Sam StSt",
-          3900,
-          429
-        ],
-        [
-          "Tai Tien Ta",
-          5686,
-          442
-        ],
-        [
-          "SHICHIES",
-          2815,
-          443
-        ],
-        [
-          "Vineet Tiwari",
-          4477,
-          444
-        ],
-        [
-          "forsurya02",
-          7103,
-          446
-        ],
-        [
-          "Marc Maldonado Lorca",
-          2277,
-          453
-        ],
-        [
-          "Minwoo Kang",
-          2752,
-          455
-        ],
-        [
-          "Abdul Wahab Khan",
-          2456,
-          464
-        ],
-        [
-          "single-model",
-          3940,
-          475
-        ],
-        [
-          "Mudit Chaturvedi",
-          3112,
-          482
-        ],
-        [
-          "Trần Trọng Nhân",
-          2230,
-          488
-        ],
-        [
-          "dunegym",
-          7680,
-          491
-        ],
-        [
-          "Batake",
-          4186,
-          492
-        ],
-        [
-          "Harukana",
-          2628,
-          495
-        ],
-        [
-          "CSU is good",
-          2295,
-          498
-        ],
-        [
-          "tumbledsea",
-          4044,
-          506
-        ],
-        [
-          "taruki.",
-          2599,
-          507
-        ],
-        [
-          "Abdallah__ayman22",
-          3128,
-          510
-        ],
-        [
-          "Hıdır BozkurtT",
-          2116,
-          512
-        ],
-        [
-          "Adil Shamim",
-          3804,
-          522
-        ],
-        [
-          "Artem Gorokhov",
-          6110,
-          533
-        ],
-        [
-          "WMC TEAM",
-          2338,
-          543
-        ],
-        [
-          "Chirayu Tripathi",
-          6010,
-          810
-        ],
-        [
-          "Abdullah",
-          2155,
-          811
-        ],
-        [
-          "Zaphyre",
-          2535,
-          821
-        ],
-        [
-          "Van Dai Do",
-          9495,
-          823
-        ],
-        [
-          "kosei1701",
-          2333,
-          829
-        ],
-        [
-          "Explainable Guessers",
-          5453,
-          843
-        ],
-        [
-          "Thiago Mantuani",
-          2465,
-          844
-        ],
-        [
-          "Zobi",
-          9295,
-          862
-        ],
-        [
-          "Knight",
-          5796,
-          871
-        ],
-        [
-          "chen dalang",
-          2102,
-          875
-        ],
-        [
-          "Jessica Wang",
-          7819,
-          883
-        ],
-        [
-          "Davide Stenner",
-          2537,
-          886
-        ],
-        [
-          "Yanhua Dai",
-          9120,
-          896
-        ],
-        [
-          "Colhomy",
-          4793,
-          903
-        ],
-        [
-          "VarunMS2006",
-          2121,
-          910
-        ],
-        [
-          "C23renji",
-          2638,
-          917
-        ],
-        [
-          "xiaobai",
-          2814,
-          940
-        ],
-        [
-          "芝士水瓶",
-          9088,
-          986
-        ],
-        [
-          "XUANLUU",
-          7475,
-          1001
-        ],
-        [
-          "Someswararao Tellakula",
-          2542,
-          1005
-        ],
-        [
-          "Nitesh Dhariwal",
-          3234,
-          1026
-        ],
-        [
-          "Lucia Sui",
-          8124,
-          1048
-        ],
-        [
-          "ringbearer",
-          2634,
-          1080
-        ],
-        [
-          "Nekomaneki",
-          5875,
-          1115
-        ],
-        [
-          "auirr auiee",
-          2563,
-          1212
-        ],
-        [
-          "Naveen Reddie",
-          2999,
-          1215
-        ],
-        [
-          "SDSZ Kaggle",
-          5541,
-          1216
-        ],
-        [
-          "Cursive",
-          2773,
-          1298
-        ],
-        [
-          "Ayush Shekhar",
-          2560,
-          1471
-        ],
-        [
-          "Zimin Zhong",
-          4336,
-          1472
-        ],
-        [
-          "HZB",
-          5931,
-          1473
-        ],
-        [
-          "Luya Qi",
-          2687,
-          1474
-        ],
-        [
-          "takaki719",
-          3753,
-          1485
-        ],
-        [
-          "georgetu",
-          5732,
-          1510
-        ],
-        [
-          "deeeeeeeplearning",
-          2380,
-          1519
-        ],
-        [
-          "atom",
-          2398,
-          1616
-        ],
-        [
-          "Hei.Fruit",
-          9080,
-          1727
-        ],
-        [
-          "Nura",
-          3617,
-          1809
-        ],
-        [
-          "Omanshu Thapliyal",
-          5815,
-          1840
-        ],
-        [
-          "Tan name llm",
-          3240,
-          1847
-        ],
-        [
-          "Mikołaj Kurtyka",
-          2490,
-          1852
+          "yujiujiang",
+          3218,
+          1304
         ]
       ],
       "passed_by": []
@@ -436,5 +46,6 @@
   "top1_changed": null,
   "deadline": "2027-01-14",
   "category": "Featured",
-  "has_medals": true
+  "has_medals": true,
+  "user_rank": 2192
 }

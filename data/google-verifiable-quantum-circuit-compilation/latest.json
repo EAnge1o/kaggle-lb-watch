@@ -2,44 +2,24 @@
   "date": "2026-12-16",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 4994,
+  "total": 4999,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 3619,
+      "rank": 3621,
       "score": 23.9468,
-      "prev_rank": 3582,
+      "prev_rank": 3619,
       "prev_score": 23.9468,
-      "rank_change": -37,
+      "rank_change": -2,
       "score_delta": 0.0,
-      "passed_me": [
-        [
-          "test",
-          3771,
-          201
-        ],
-        [
-          "kimchikingdom",
-          4032,
-          588
-        ],
-        [
-          "Ana Cunha",
-          4267,
-          823
-        ],
-        [
-          "harmo-miu",
-          4663,
-          2664
-        ]
-      ],
+      "passed_me": [],
       "passed_by": []
     }
   ],
   "top1_changed": null,
   "deadline": "2027-01-20",
   "category": "Featured",
-  "has_medals": true
+  "has_medals": true,
+  "user_rank": 3621
 }
