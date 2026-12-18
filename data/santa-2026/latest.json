@@ -1,28 +1,57 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "slug": "santa-2026",
   "name": "Santa 2026 - The Elf Calculator",
-  "total": 6279,
+  "total": 6417,
   "tracked": [
     {
       "team_id": "17559254",
       "name": "MoYeRanQianZhi",
-      "rank": 47,
-      "score": 123425.0,
+      "rank": 51,
+      "score": 123384.0,
       "prev_rank": 47,
-      "prev_score": 123458.0,
-      "rank_change": 0,
-      "score_delta": -33.0,
-      "passed_me": [],
-      "passed_by": []
+      "prev_score": 123425.0,
+      "rank_change": -4,
+      "score_delta": -41.0,
+      "passed_me": [
+        [
+          "M Sato",
+          60,
+          24
+        ],
+        [
+          "fshindo",
+          83,
+          25
+        ],
+        [
+          "DANKU",
+          53,
+          45
+        ],
+        [
+          "RangerSnow",
+          1434,
+          48
+        ],
+        [
+          "Rakib Ansary Saikot",
+          52,
+          49
+        ]
+      ],
+      "passed_by": [
+        [
+          "Tufaben",
+          46,
+          53
+        ]
+      ]
     }
   ],
-  "top1_changed": {
-    "from": "67",
-    "to": "wata"
-  },
+  "top1_changed": null,
   "deadline": "2027-01-28",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 47
+  "user_rank": 51
 }

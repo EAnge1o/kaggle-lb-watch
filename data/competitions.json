@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "competitions": {
     "arc-prize-2026-paper-track": {
       "slug": "arc-prize-2026-paper-track",
@@ -15,7 +15,7 @@
       "deadline": "2027-01-20",
       "awards_points": true,
       "category": "Featured",
-      "user_rank": 3690
+      "user_rank": 3715
     },
     "nfl-big-data-bowl-2027": {
       "slug": "nfl-big-data-bowl-2027",
@@ -39,7 +39,7 @@
       "deadline": "2027-01-14",
       "awards_points": true,
       "category": "Featured",
-      "user_rank": 2413
+      "user_rank": 2522
     },
     "santa-2026": {
       "slug": "santa-2026",
@@ -95,7 +95,7 @@
       "deadline": "2030-01-01",
       "awards_points": false,
       "category": "Getting Started",
-      "user_rank": 821
+      "user_rank": 822
     },
     "spaceship-titanic": {
       "slug": "spaceship-titanic",
@@ -111,7 +111,7 @@
       "deadline": "2030-01-01",
       "awards_points": false,
       "category": "Getting Started",
-      "user_rank": 163
+      "user_rank": 162
     },
     "nlp-getting-started": {
       "slug": "nlp-getting-started",
