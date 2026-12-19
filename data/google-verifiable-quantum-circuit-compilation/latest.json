@@ -1,83 +1,113 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 5109,
+  "total": 5188,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 3715,
+      "rank": 3799,
       "score": 23.9468,
-      "prev_rank": 3637,
+      "prev_rank": 3715,
       "prev_score": 23.9468,
-      "rank_change": -78,
+      "rank_change": -84,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "TQG | The Quantum Garage",
-          4093,
-          407
+          "Chenhao Wu",
+          3966,
+          368
         ],
         [
-          "Baktiyar Khalmyrza",
-          5005,
-          462
+          "happyjacket",
+          4295,
+          392
         ],
         [
-          "Alberto Maldonado",
-          4343,
-          620
+          "JanarthananGM",
+          5092,
+          426
         ],
         [
-          "Sososue",
-          4997,
-          703
+          "kanggela",
+          4756,
+          489
         ],
         [
-          "Niranjan Nakkala",
-          3652,
-          897
+          "Fumi",
+          4716,
+          609
         ],
         [
-          "Kento Oonishi",
-          4542,
-          1021
+          "Samrish B",
+          3872,
+          661
         ],
         [
-          "KAYAKoray",
-          4519,
-          1937
+          "Ketalana",
+          3971,
+          677
         ],
         [
-          "AgdGovenor",
-          4604,
-          1988
+          "P.R.Lohith",
+          5097,
+          747
         ],
         [
-          "Hybrid DSR",
-          4310,
-          2014
+          "MXlop",
+          3767,
+          842
         ],
         [
-          "Nadir Ali",
-          4124,
-          2672
+          "the boy in hoody",
+          5088,
+          971
         ],
         [
-          "Brisbane001",
-          5010,
-          2700
+          "Dennis Fial",
+          5047,
+          1168
         ],
         [
-          "BHOJA RAM CHOUDHARY",
-          4465,
-          2741
+          "[HSE Lyceum ML] zaepupno",
+          4684,
+          1227
         ],
         [
-          "Ck",
-          3982,
-          3691
+          "Anh-Tuan Nguyen",
+          4179,
+          1344
+        ],
+        [
+          "kiui",
+          4667,
+          2858
+        ],
+        [
+          "mohsenavr",
+          4713,
+          2859
+        ],
+        [
+          "Khoa Le",
+          4102,
+          2876
+        ],
+        [
+          "Karolina Kafel",
+          4125,
+          3322
+        ],
+        [
+          "zhuangz zhao",
+          4724,
+          3551
+        ],
+        [
+          "gironagency.com",
+          4078,
+          3683
         ]
       ],
       "passed_by": []
@@ -87,5 +117,5 @@
   "deadline": "2027-01-20",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 3715
+  "user_rank": 3799
 }

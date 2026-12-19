@@ -5,11 +5,11 @@
 
 | 比赛 | 结束日期 | 我的名次 | 较上次 | 分数 | 更新 |
 |---|---|---|---|---|---|
-| [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026/leaderboard) | 2027-01-28 | #51 / 6417 | ↓4 | 123384.00000 | 12-18 |
-| [Enveda CASMI26](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard) | 2026-12-14 | #493 / 7276 | — | 0.37700 | 12-18 |
+| [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026/leaderboard) | 2027-01-28 | #52 / 6570 | ↓1 | 123269.00000 | 12-19 |
+| [Enveda CASMI26](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard) | 2026-12-14 | #493 / 7276 | — | 0.37700 | 12-19 |
 | [Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard) | 2026-12-02 | #508 / 7201 | ↓1 | 0.20000 | 12-02 |
-| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm/leaderboard) | 2027-01-14 | #2522 / 10140 | ↓208 | 0.73000 | 12-18 |
-| [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) | 2027-01-20 | #3715 / 5109 | ↓78 | 23.94680 | 12-18 |
+| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm/leaderboard) | 2027-01-14 | #2703 / 10303 | ↓181 | 0.73000 | 12-19 |
+| [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) | 2027-01-20 | #3799 / 5188 | ↓84 | 23.94680 | 12-19 |
 
 <details>
 <summary>🖼 全部排名卡片（5 张）</summary>
