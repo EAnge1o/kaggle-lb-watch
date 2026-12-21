@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "competitions": {
     "arc-prize-2026-paper-track": {
       "slug": "arc-prize-2026-paper-track",
@@ -15,7 +15,7 @@
       "deadline": "2027-01-20",
       "awards_points": true,
       "category": "Featured",
-      "user_rank": 3892
+      "user_rank": 3917
     },
     "nfl-big-data-bowl-2027": {
       "slug": "nfl-big-data-bowl-2027",
@@ -39,7 +39,7 @@
       "deadline": "2027-01-14",
       "awards_points": true,
       "category": "Featured",
-      "user_rank": 2987
+      "user_rank": 3053
     },
     "santa-2026": {
       "slug": "santa-2026",
@@ -47,7 +47,7 @@
       "deadline": "2027-01-28",
       "awards_points": true,
       "category": "Featured",
-      "user_rank": 62
+      "user_rank": 65
     },
     "neurips-2026-smart-buildings": {
       "slug": "neurips-2026-smart-buildings",
@@ -95,7 +95,7 @@
       "deadline": "2030-01-01",
       "awards_points": false,
       "category": "Getting Started",
-      "user_rank": 820
+      "user_rank": 823
     },
     "spaceship-titanic": {
       "slug": "spaceship-titanic",
@@ -111,7 +111,7 @@
       "deadline": "2030-01-01",
       "awards_points": false,
       "category": "Getting Started",
-      "user_rank": 163
+      "user_rank": 164
     },
     "nlp-getting-started": {
       "slug": "nlp-getting-started",

@@ -1,71 +1,52 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "slug": "santa-2026",
   "name": "Santa 2026 - The Elf Calculator",
-  "total": 6723,
+  "total": 6858,
   "tracked": [
     {
       "team_id": "17559254",
       "name": "碳基小模型-0.5B-A0.1B",
-      "rank": 61,
-      "score": 123179.0,
-      "prev_rank": 52,
-      "prev_score": 123269.0,
-      "rank_change": -9,
-      "score_delta": -90.0,
+      "rank": 65,
+      "score": 123060.0,
+      "prev_rank": 61,
+      "prev_score": 123179.0,
+      "rank_change": -4,
+      "score_delta": -119.0,
       "passed_me": [
         [
-          "yuito komine",
-          4894,
-          13
+          "Son Pham",
+          85,
+          53
         ],
         [
-          "kAIto47802",
-          3241,
-          16
+          "qishen cai",
+          302,
+          60
         ],
         [
-          "Beagles",
-          128,
-          21
+          "youyi li",
+          78,
+          61
         ],
         [
-          "Gnomes Alone",
-          73,
-          28
-        ],
-        [
-          "lixba29",
-          81,
-          33
-        ],
-        [
-          "Ali",
-          58,
-          54
-        ],
-        [
-          "nmdcddwzml",
-          57,
-          57
-        ],
-        [
-          "yreb",
-          53,
-          58
-        ],
-        [
-          "WMMA",
-          60,
-          59
+          "A&A",
+          65,
+          62
         ]
       ],
-      "passed_by": []
+      "passed_by": [
+        [
+          "SSQD",
+          60,
+          68
+        ]
+      ]
     }
   ],
   "top1_changed": null,
   "deadline": "2027-01-28",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 61
+  "user_rank": 65
 }

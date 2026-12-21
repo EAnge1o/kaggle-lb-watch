@@ -1,68 +1,78 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 5260,
+  "total": 5331,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 3860,
+      "rank": 3917,
       "score": 23.9468,
-      "prev_rank": 3799,
+      "prev_rank": 3860,
       "prev_score": 23.9468,
-      "rank_change": -61,
+      "rank_change": -57,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "EUGENEYEUNG",
-          4084,
-          290
+          "Qiwei",
+          3963,
+          383
         ],
         [
-          "Saik27",
-          4532,
-          490
+          "gold",
+          4776,
+          390
         ],
         [
-          "Bilgin Koçak",
-          4119,
-          515
+          "smj",
+          4392,
+          561
         ],
         [
-          "Muhammad Rizwan",
-          5175,
-          550
+          "bsenst",
+          5068,
+          613
         ],
         [
-          "Z世代の最終日30卒",
-          4152,
-          572
+          "王子杰111",
+          5078,
+          784
         ],
         [
-          "starfallhour",
-          4908,
-          591
+          "Chafuuu",
+          4031,
+          814
         ],
         [
-          "Willy Njenga",
-          4960,
-          716
-        ],
-        [
-          "Wonderwall",
-          4206,
-          1030
-        ],
-        [
-          "Grok",
-          4014,
-          2867
-        ],
-        [
-          "kumarmahavishnu",
+          "Brian Morgenroth",
           4645,
-          3218
+          1122
+        ],
+        [
+          "stunningvn",
+          5127,
+          2170
+        ],
+        [
+          "Pranjal Srivastava",
+          4736,
+          2209
+        ],
+        [
+          "Zikuan Qi",
+          4649,
+          2942
+        ],
+        [
+          "EliKal",
+          4185,
+          3422
+        ],
+        [
+          "Hassam Gani",
+          4301,
+          3899
         ]
       ],
       "passed_by": []
@@ -72,5 +82,5 @@
   "deadline": "2027-01-20",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 3860
+  "user_rank": 3917
 }
