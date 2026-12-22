@@ -1,52 +1,49 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "slug": "santa-2026",
   "name": "Santa 2026 - The Elf Calculator",
-  "total": 6858,
+  "total": 6984,
   "tracked": [
     {
       "team_id": "17559254",
       "name": "碳基小模型-0.5B-A0.1B",
-      "rank": 65,
-      "score": 123060.0,
-      "prev_rank": 61,
-      "prev_score": 123179.0,
-      "rank_change": -4,
-      "score_delta": -119.0,
+      "rank": 70,
+      "score": 123058.0,
+      "prev_rank": 65,
+      "prev_score": 123060.0,
+      "rank_change": -5,
+      "score_delta": -2.0,
       "passed_me": [
         [
-          "Son Pham",
-          85,
-          53
+          "by",
+          69,
+          41
         ],
         [
-          "qishen cai",
-          302,
-          60
+          "StnDyq",
+          66,
+          65
         ],
         [
-          "youyi li",
-          78,
-          61
+          "shyjin",
+          67,
+          67
         ],
         [
-          "A&A",
-          65,
-          62
+          "全体都有-向右看齐",
+          116,
+          69
         ]
       ],
-      "passed_by": [
-        [
-          "SSQD",
-          60,
-          68
-        ]
-      ]
+      "passed_by": []
     }
   ],
-  "top1_changed": null,
+  "top1_changed": {
+    "from": "wata",
+    "to": "Isaiah @ Tufa Labs"
+  },
   "deadline": "2027-01-28",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 65
+  "user_rank": 70
 }
