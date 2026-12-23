@@ -1,78 +1,78 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 5385,
+  "total": 5454,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 3970,
+      "rank": 4026,
       "score": 23.9468,
-      "prev_rank": 3917,
+      "prev_rank": 3970,
       "prev_score": 23.9468,
-      "rank_change": -53,
+      "rank_change": -56,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "xia yunlong",
-          4975,
-          343
+          "Reman Dey",
+          4915,
+          220
         ],
         [
-          "Junho Park",
-          4840,
-          458
+          "prince22466",
+          4321,
+          433
         ],
         [
-          "kakurosu963",
-          4804,
-          600
+          "Shashvat Singham",
+          5153,
+          482
         ],
         [
-          "Abdulmuiz Abdullateef",
-          3931,
-          668
+          "jinitangsu",
+          4014,
+          506
         ],
         [
-          "Rudra",
-          4374,
-          785
+          "pand",
+          4307,
+          667
         ],
         [
-          "yv s",
-          4851,
-          894
+          "chunjiang",
+          5345,
+          682
         ],
         [
-          "just_calculate",
-          4856,
-          928
+          "Single Qubit for life",
+          4603,
+          692
         ],
         [
-          "suyasane",
-          4052,
-          1424
+          "Nora Teng",
+          4754,
+          748
         ],
         [
-          "Diego Rodriguez",
-          4786,
-          2256
+          "Sujal Bist",
+          4922,
+          751
         ],
         [
-          "ensembert",
-          4344,
-          2915
+          "Takahiro Saito",
+          4387,
+          922
         ],
         [
-          "sikha vamsi",
-          5004,
-          3018
+          "Gary Baker",
+          4709,
+          3124
         ],
         [
-          "BONDALAKUNTA HIMANTH",
-          4022,
-          3912
+          "Mizoi Yutaka",
+          4602,
+          3136
         ]
       ],
       "passed_by": []
@@ -82,5 +82,5 @@
   "deadline": "2027-01-20",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 3970
+  "user_rank": 4026
 }
