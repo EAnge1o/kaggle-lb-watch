@@ -15,7 +15,7 @@
       "deadline": "2027-01-20",
       "awards_points": true,
       "category": "Featured",
-      "user_rank": 4026
+      "user_rank": 4060
     },
     "nfl-big-data-bowl-2027": {
       "slug": "nfl-big-data-bowl-2027",
@@ -39,7 +39,7 @@
       "deadline": "2027-01-14",
       "awards_points": true,
       "category": "Featured",
-      "user_rank": 3425
+      "user_rank": 3522
     },
     "santa-2026": {
       "slug": "santa-2026",
@@ -47,7 +47,7 @@
       "deadline": "2027-01-28",
       "awards_points": true,
       "category": "Featured",
-      "user_rank": 66
+      "user_rank": 67
     },
     "neurips-2026-smart-buildings": {
       "slug": "neurips-2026-smart-buildings",
@@ -95,7 +95,7 @@
       "deadline": "2030-01-01",
       "awards_points": false,
       "category": "Getting Started",
-      "user_rank": 831
+      "user_rank": 830
     },
     "spaceship-titanic": {
       "slug": "spaceship-titanic",
@@ -119,7 +119,7 @@
       "deadline": "2030-01-01",
       "awards_points": false,
       "category": "Getting Started",
-      "user_rank": 130
+      "user_rank": 131
     },
     "arc-prize-2026-arc-agi-3": {
       "slug": "arc-prize-2026-arc-agi-3",
