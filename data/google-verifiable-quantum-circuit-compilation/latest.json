@@ -1,78 +1,73 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 5454,
+  "total": 5513,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 4026,
+      "rank": 4081,
       "score": 23.9468,
-      "prev_rank": 3970,
+      "prev_rank": 4026,
       "prev_score": 23.9468,
-      "rank_change": -56,
+      "rank_change": -55,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "Reman Dey",
-          4915,
-          220
+          "Cong Lu",
+          4743,
+          7
         ],
         [
-          "prince22466",
-          4321,
-          433
+          "Bushi99",
+          4580,
+          120
         ],
         [
-          "Shashvat Singham",
-          5153,
-          482
+          "Murat Cem YAĞCIOĞLU",
+          4697,
+          311
         ],
         [
-          "jinitangsu",
-          4014,
-          506
+          "jkw",
+          5442,
+          451
         ],
         [
-          "pand",
-          4307,
-          667
+          "Ahish Vinayak",
+          4289,
+          543
         ],
         [
-          "chunjiang",
-          5345,
-          682
+          "Ridgeorion",
+          4601,
+          665
         ],
         [
-          "Single Qubit for life",
-          4603,
-          692
+          "bluerr",
+          5027,
+          813
         ],
         [
-          "Nora Teng",
-          4754,
-          748
+          "EigenBrains",
+          5076,
+          1295
         ],
         [
-          "Sujal Bist",
-          4922,
-          751
+          "Andrei Ursachi",
+          4388,
+          1457
         ],
         [
-          "Takahiro Saito",
-          4387,
-          922
+          "name1110",
+          4872,
+          1529
         ],
         [
-          "Gary Baker",
-          4709,
-          3124
-        ],
-        [
-          "Mizoi Yutaka",
-          4602,
-          3136
+          "lorrespz",
+          4628,
+          3841
         ]
       ],
       "passed_by": []
@@ -82,5 +77,5 @@
   "deadline": "2027-01-20",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 4026
+  "user_rank": 4081
 }
