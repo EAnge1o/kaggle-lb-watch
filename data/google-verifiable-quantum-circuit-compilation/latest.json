@@ -1,73 +1,68 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 5513,
+  "total": 5575,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 4081,
+      "rank": 4141,
       "score": 23.9468,
-      "prev_rank": 4026,
+      "prev_rank": 4081,
       "prev_score": 23.9468,
-      "rank_change": -55,
+      "rank_change": -60,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "Cong Lu",
-          4743,
-          7
+          "TaoXiang007",
+          4209,
+          83
         ],
         [
-          "Bushi99",
-          4580,
-          120
+          "Sunstone North Lab",
+          4229,
+          231
         ],
         [
-          "Murat Cem YAĞCIOĞLU",
-          4697,
-          311
+          "Theo Coleman1",
+          4536,
+          289
         ],
         [
-          "jkw",
-          5442,
-          451
+          "Shih Hua Chou",
+          4237,
+          464
         ],
         [
-          "Ahish Vinayak",
-          4289,
-          543
+          "Dessislav Petrov",
+          4833,
+          689
         ],
         [
-          "Ridgeorion",
-          4601,
-          665
+          "Harsh raj",
+          5237,
+          1335
         ],
         [
-          "bluerr",
-          5027,
-          813
+          "Samanda Berisha",
+          4825,
+          3115
         ],
         [
-          "EigenBrains",
-          5076,
-          1295
+          "Chirag Desai",
+          4678,
+          3242
         ],
         [
-          "Andrei Ursachi",
-          4388,
-          1457
+          "Craig Hodges",
+          5022,
+          3390
         ],
         [
-          "name1110",
-          4872,
-          1529
-        ],
-        [
-          "lorrespz",
-          4628,
-          3841
+          "seojinskr",
+          4453,
+          3729
         ]
       ],
       "passed_by": []
@@ -77,5 +72,5 @@
   "deadline": "2027-01-20",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 4081
+  "user_rank": 4141
 }

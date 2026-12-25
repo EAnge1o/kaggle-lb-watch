@@ -1,82 +1,66 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slug": "santa-2026",
   "name": "Santa 2026 - The Elf Calculator",
-  "total": 7297,
+  "total": 7428,
   "tracked": [
     {
       "team_id": "17559254",
       "name": "碳基小模型-0.5B-A0.1B",
-      "rank": 70,
-      "score": 122782.0,
-      "prev_rank": 66,
-      "prev_score": 122916.0,
-      "rank_change": -4,
-      "score_delta": -134.0,
+      "rank": 78,
+      "score": 122758.0,
+      "prev_rank": 70,
+      "prev_score": 122782.0,
+      "rank_change": -8,
+      "score_delta": -24.0,
       "passed_me": [
         [
-          "Cong Lu",
-          6468,
-          9
+          "To me , my X-Man",
+          375,
+          51
         ],
         [
-          "奶娃",
-          353,
-          44
+          "Bueno",
+          82,
+          67
         ],
         [
-          "Mite",
-          74,
-          50
-        ],
-        [
-          "DoomsDay",
-          1015,
-          52
-        ],
-        [
-          "Ernnnn4u",
-          76,
-          56
-        ],
-        [
-          "Kimera",
-          119,
-          61
-        ],
-        [
-          "Cihan Atak",
-          86,
-          68
-        ]
-      ],
-      "passed_by": [
-        [
-          "Ali B",
-          61,
+          "shyjin",
+          83,
           71
         ],
         [
-          "Jayachandiran Udayakumar",
-          63,
+          "AE",
+          87,
+          72
+        ],
+        [
+          "Hyeoncheol Son",
+          93,
           73
         ],
         [
-          "ルービックキューブ界隈",
-          64,
+          "Jose A. R. Fonollosa",
+          91,
           74
         ],
         [
-          "无风可掇",
-          65,
-          76
+          "Subramanya N",
+          127,
+          75
+        ],
+        [
+          "Jayachandiran Udayakumar",
+          73,
+          77
         ]
-      ]
+      ],
+      "passed_by": []
     }
   ],
   "top1_changed": null,
   "deadline": "2027-01-28",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 70
+  "user_rank": 78
 }
