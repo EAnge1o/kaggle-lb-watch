@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 5575,
+  "total": 5671,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 4141,
+      "rank": 4220,
       "score": 23.9468,
-      "prev_rank": 4081,
+      "prev_rank": 4141,
       "prev_score": 23.9468,
-      "rank_change": -60,
+      "rank_change": -79,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "TaoXiang007",
-          4209,
-          83
+          "Miao Chuang",
+          5056,
+          318
         ],
         [
-          "Sunstone North Lab",
-          4229,
-          231
+          "zizhazhu",
+          5557,
+          598
         ],
         [
-          "Theo Coleman1",
-          4536,
-          289
+          "MakerFly",
+          4227,
+          614
         ],
         [
-          "Shih Hua Chou",
-          4237,
-          464
+          "ChronosData",
+          5202,
+          647
         ],
         [
-          "Dessislav Petrov",
-          4833,
-          689
+          "Rafael Su",
+          4243,
+          697
         ],
         [
-          "Harsh raj",
-          5237,
-          1335
+          "HaruyaFujii",
+          4840,
+          876
         ],
         [
-          "Samanda Berisha",
-          4825,
-          3115
+          "marvelousu",
+          4687,
+          1064
         ],
         [
-          "Chirag Desai",
-          4678,
-          3242
+          "Eli0731",
+          4574,
+          2608
         ],
         [
-          "Craig Hodges",
-          5022,
-          3390
+          "Aven Rellan",
+          4820,
+          3044
         ],
         [
-          "seojinskr",
-          4453,
-          3729
+          "Suryansh",
+          4936,
+          3252
         ]
       ],
       "passed_by": []
@@ -72,5 +72,5 @@
   "deadline": "2027-01-20",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 4141
+  "user_rank": 4220
 }
