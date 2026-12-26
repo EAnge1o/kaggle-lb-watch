@@ -15,7 +15,7 @@
       "deadline": "2027-01-20",
       "awards_points": true,
       "category": "Featured",
-      "user_rank": 4220
+      "user_rank": 4270
     },
     "nfl-big-data-bowl-2027": {
       "slug": "nfl-big-data-bowl-2027",
@@ -39,7 +39,7 @@
       "deadline": "2027-01-14",
       "awards_points": true,
       "category": "Featured",
-      "user_rank": 3956
+      "user_rank": 4034
     },
     "santa-2026": {
       "slug": "santa-2026",
@@ -47,7 +47,23 @@
       "deadline": "2027-01-28",
       "awards_points": true,
       "category": "Featured",
-      "user_rank": 84
+      "user_rank": 92
+    },
+    "novartis-breastcancer": {
+      "slug": "novartis-breastcancer",
+      "title": "Novartis - Breast Cancer Progression Prediction",
+      "deadline": "2027-03-18",
+      "awards_points": true,
+      "category": "Featured",
+      "user_rank": 0
+    },
+    "generalist-gaming-agent": {
+      "slug": "generalist-gaming-agent",
+      "title": "Generalist Gaming Agent",
+      "deadline": "2027-03-01",
+      "awards_points": true,
+      "category": "Research",
+      "user_rank": 0
     },
     "neurips-2026-smart-buildings": {
       "slug": "neurips-2026-smart-buildings",
@@ -95,7 +111,7 @@
       "deadline": "2030-01-01",
       "awards_points": false,
       "category": "Getting Started",
-      "user_rank": 840
+      "user_rank": 834
     },
     "spaceship-titanic": {
       "slug": "spaceship-titanic",

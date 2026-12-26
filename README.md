@@ -10,6 +10,8 @@
 | [Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard) | 2026-12-02 | #508 / 7201 | ↓1 | 0.20000 | 12-02 |
 | [Name That LLM](https://www.kaggle.com/competitions/name-that-llm/leaderboard) | 2027-01-14 | #3957 / 11546 | ↓177 | 0.73000 | 12-26 |
 | [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) | 2027-01-20 | #4220 / 5671 | ↓79 | 23.94680 | 12-26 |
+| [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent/leaderboard) | 2027-03-01 | — | — | — | 12-26 |
+| [Novartis - Breast Cancer Progression Prediction](https://www.kaggle.com/competitions/novartis-breastcancer/leaderboard) | 2027-03-18 | — | — | — | 12-26 |
 
 <details>
 <summary>🖼 全部排名卡片（5 张）</summary>
