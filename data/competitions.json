@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "competitions": {
     "arc-prize-2026-paper-track": {
       "slug": "arc-prize-2026-paper-track",
@@ -15,7 +15,7 @@
       "deadline": "2027-01-20",
       "awards_points": true,
       "category": "Featured",
-      "user_rank": 4270
+      "user_rank": 4304
     },
     "nfl-big-data-bowl-2027": {
       "slug": "nfl-big-data-bowl-2027",
@@ -39,7 +39,7 @@
       "deadline": "2027-01-14",
       "awards_points": true,
       "category": "Featured",
-      "user_rank": 4034
+      "user_rank": 4095
     },
     "santa-2026": {
       "slug": "santa-2026",
@@ -47,7 +47,7 @@
       "deadline": "2027-01-28",
       "awards_points": true,
       "category": "Featured",
-      "user_rank": 92
+      "user_rank": 98
     },
     "novartis-breastcancer": {
       "slug": "novartis-breastcancer",
@@ -127,7 +127,7 @@
       "deadline": "2030-01-01",
       "awards_points": false,
       "category": "Getting Started",
-      "user_rank": 161
+      "user_rank": 160
     },
     "nlp-getting-started": {
       "slug": "nlp-getting-started",
@@ -135,7 +135,7 @@
       "deadline": "2030-01-01",
       "awards_points": false,
       "category": "Getting Started",
-      "user_rank": 125
+      "user_rank": 124
     },
     "arc-prize-2026-arc-agi-3": {
       "slug": "arc-prize-2026-arc-agi-3",

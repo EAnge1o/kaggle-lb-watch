@@ -1,54 +1,99 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "slug": "santa-2026",
   "name": "Santa 2026 - The Elf Calculator",
-  "total": 7557,
+  "total": 7723,
   "tracked": [
     {
       "team_id": "17559254",
       "name": "碳基小模型-0.5B-A0.1B",
-      "rank": 84,
-      "score": 122733.0,
-      "prev_rank": 78,
-      "prev_score": 122758.0,
-      "rank_change": -6,
-      "score_delta": -25.0,
+      "rank": 98,
+      "score": 122690.0,
+      "prev_rank": 84,
+      "prev_score": 122733.0,
+      "rank_change": -14,
+      "score_delta": -43.0,
       "passed_me": [
         [
-          "Tao He",
-          148,
-          9
+          "racket",
+          133,
+          28
         ],
         [
-          "Yash456k",
-          86,
-          62
+          "ルービックキューブ界隈",
+          85,
+          53
         ],
         [
-          "Sleep Penguin",
-          142,
-          77
+          "youyi li",
+          89,
+          64
         ],
         [
-          "Alameda",
-          84,
+          "Ali B",
+          90,
+          67
+        ],
+        [
+          "Paul Kamau",
+          99,
+          68
+        ],
+        [
+          "Anh Quân",
+          969,
+          71
+        ],
+        [
+          "HeavyChevy",
+          122,
+          75
+        ],
+        [
+          "Chenhao Wu",
+          96,
           79
         ],
         [
-          "Saturnalia",
-          90,
-          81
+          "Ftps",
+          93,
+          85
+        ],
+        [
+          "DUSTIN KELLI",
+          87,
+          88
+        ],
+        [
+          "Shuhan Yang",
+          86,
+          90
+        ],
+        [
+          "yxcsu",
+          88,
+          92
+        ],
+        [
+          "xau anux",
+          108,
+          95
+        ],
+        [
+          "ghj_hit",
+          92,
+          97
         ]
       ],
       "passed_by": []
     }
   ],
   "top1_changed": {
-    "from": "Isaiah @ Tufa Labs",
-    "to": "Cong Lu"
+    "from": "Cong Lu",
+    "to": "Isaiah @ Tufa Labs"
   },
   "deadline": "2027-01-28",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 84
+  "user_rank": 98
 }

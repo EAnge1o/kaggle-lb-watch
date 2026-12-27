@@ -1,68 +1,108 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "slug": "google-verifiable-quantum-circuit-compilation",
   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-  "total": 5671,
+  "total": 5764,
   "tracked": [
     {
       "team_id": "17251324",
       "name": "flagg111",
-      "rank": 4220,
+      "rank": 4304,
       "score": 23.9468,
-      "prev_rank": 4141,
+      "prev_rank": 4220,
       "prev_score": 23.9468,
-      "rank_change": -79,
+      "rank_change": -84,
       "score_delta": 0.0,
       "passed_me": [
         [
-          "Miao Chuang",
-          5056,
-          318
+          "Петр Токмаков",
+          4648,
+          286
         ],
         [
-          "zizhazhu",
-          5557,
-          598
+          "koyaroco",
+          5234,
+          319
         ],
         [
-          "MakerFly",
-          4227,
-          614
+          "Bassel Elbahnasy",
+          5174,
+          371
         ],
         [
-          "ChronosData",
-          5202,
-          647
+          "Justin Arndt",
+          4332,
+          546
         ],
         [
-          "Rafael Su",
-          4243,
-          697
+          "Dungdv",
+          4277,
+          587
         ],
         [
-          "HaruyaFujii",
-          4840,
+          "Tung Luu",
+          5002,
+          764
+        ],
+        [
+          "Yi Ji",
+          5266,
+          850
+        ],
+        [
+          "Sonu Yadav",
+          5230,
           876
         ],
         [
-          "marvelousu",
-          4687,
-          1064
+          "burk91",
+          5039,
+          1259
         ],
         [
-          "Eli0731",
-          4574,
-          2608
+          "junkai liao",
+          4784,
+          1343
         ],
         [
-          "Aven Rellan",
-          4820,
-          3044
+          "Michael Ibrahim",
+          4978,
+          2770
         ],
         [
-          "Suryansh",
-          4936,
-          3252
+          "EigenDrift",
+          4893,
+          3251
+        ],
+        [
+          "Yiğitcan Kızıl",
+          4680,
+          3274
+        ],
+        [
+          "gonsang",
+          5658,
+          3372
+        ],
+        [
+          "Alchemy",
+          4716,
+          3391
+        ],
+        [
+          "Editor Jugnu AI",
+          5113,
+          3419
+        ],
+        [
+          "Found Jay",
+          4321,
+          3827
+        ],
+        [
+          "waywardcomet",
+          4363,
+          4128
         ]
       ],
       "passed_by": []
@@ -72,5 +112,5 @@
   "deadline": "2027-01-20",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 4220
+  "user_rank": 4304
 }
