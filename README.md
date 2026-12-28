@@ -120,6 +120,10 @@ diff 分析包含：我的名次/分数变化、首次上榜提示、与我名�
 
 > README 表格里的「结束日期」是比赛截止日期（Kaggle `competition.deadline`），不是报名/组队截止日期；数据来自 `data/competitions.json`。
 
+## 数据更正 / Data corrections
+
+本仓库只归档 Kaggle Public LB 的公开数据。如果你是榜单上的选手，希望更正或删除历史副本中的队名，请见 [PRIVACY.md](PRIVACY.md)。默认按 `team_id` 精确改名，保留名次/分数历史；未来快照会自动应用更正。
+
 ## 已知限制
 
 - 只支持 **Public LB**（Private 终榜要到比赛结束才存在，属 roadmap）
