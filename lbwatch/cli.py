@@ -4,10 +4,13 @@
     python -m lbwatch demo                         # 合成数据演示（无需凭证）
     python -m lbwatch card                         # 仅根据现有数据重新生成卡片
     python -m lbwatch backfill <slug>:<dates>      # 回填已有快照，dates 形如 2026-12-08,2026-12-09
+    python -m lbwatch correct-team --team-id 123 --name "New Name" [--dry-run]
+                                                   # 按 team_id 精确更正历史队名（不删行）
 """
 
 from __future__ import annotations
 
+import argparse
 import os
 import sys
 import time
@@ -16,7 +19,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from lbwatch import config, demo, diff, fetch, readme, store, svgcard
+from lbwatch import config, demo, diff, fetch, overrides, readme, store, svgcard
 
 # Windows 控制台默认 GBK，会编码不了 emoji 报告；统一到 UTF-8（Actions 上无害）
 for _s in (sys.stdout, sys.stderr):
@@ -69,6 +72,7 @@ def _process_stream(
     """对一场比赛按日期序列走完：快照 → history → diff 报告 → latest.json → 卡片。"""
     latest_prev = store.load_latest(ROOT, slug)
     known_ids = [str(t.get("team_id")) for t in (latest_prev or {}).get("tracked", []) if t.get("team_id")]
+    name_overrides = overrides.load_overrides(ROOT)
     # 元数据缺失时沿用上一次 latest.json，避免回填/手动运行把结束日期清空
     deadline = deadline or (latest_prev or {}).get("deadline")
     category = category or (latest_prev or {}).get("category")
@@ -80,9 +84,11 @@ def _process_stream(
     reports: list[str] = []
     prev: pd.DataFrame | None = None
     for date in sorted(lb_by_date):
-        lb = lb_by_date[date]
+        lb = overrides.apply_overrides(lb_by_date[date], name_overrides)
         if prev is None:
             prev = _load_prev(slug, date)  # 先取基线（可能是昨天，也可能是今天上一次运行），再覆盖写今日快照
+            if prev is not None:
+                prev = overrides.apply_overrides(prev, name_overrides)
         store.save_snapshot(ROOT, slug, date, lb)
         chg = diff.compute_change(lb, prev, settings.teams, known_ids, user_rank=user_rank)
         if chg["tracked"]:
@@ -384,6 +390,50 @@ def cmd_backfill(settings: config.Settings, args: list[str]) -> int:
     return 0
 
 
+def cmd_correct_team(settings: config.Settings, args: list[str]) -> int:
+    """按 team_id 精确更正历史队名（不删行）。
+
+    用法:
+      python -m lbwatch correct-team --team-id 123456 --name "New Name"
+      python -m lbwatch correct-team --team-id 123456,789012 --redact
+      python -m lbwatch correct-team --team-id 123456 --name "New Name" --dry-run
+    """
+    parser = argparse.ArgumentParser(prog="lbwatch correct-team")
+    parser.add_argument("--team-id", action="append", required=True, help="team_id，可重复或逗号分隔")
+    parser.add_argument("--name", default="", help="新的显示名（rename 时必填）")
+    parser.add_argument("--redact", action="store_true", help="改为 Redacted，而不是指定名字")
+    parser.add_argument("--dry-run", action="store_true", help="只统计，不写文件")
+    ns = parser.parse_args(args)
+
+    ids: list[str] = []
+    for raw in ns.team_id:
+        ids.extend(x.strip() for x in str(raw).split(",") if x.strip())
+    ids = sorted(set(ids))
+    if not ids:
+        print("team_id 不能为空。", file=sys.stderr)
+        return 2
+
+    action = "redact" if ns.redact else "rename"
+    if action == "rename" and not ns.name.strip():
+        print("rename 需要 --name；如果要匿名化请用 --redact。", file=sys.stderr)
+        return 2
+
+    try:
+        stats = overrides.correct_team(ROOT, ids, ns.name, action=action, dry_run=ns.dry_run)
+    except ValueError as e:
+        print(f"参数错误：{e}", file=sys.stderr)
+        return 2
+
+    prefix = "[DRY-RUN] " if stats.get("dry_run") else ""
+    print(
+        f"{prefix}已处理 {stats['overrides']} 个 team_id -> {stats['name']} ({stats['action']})；"
+        f"改动 {stats['files']} 个文件 / {stats['rows']} 行。"
+    )
+    if not stats.get("dry_run"):
+        print("提示：当前分支文件已更正；旧 Git 提交/第三方 clone 可能仍保留旧名，详见 PRIVACY.md。")
+    return 0
+
+
 def main(argv=None) -> int:
     argv = list(sys.argv[1:] if argv is None else argv)
     cmd = argv[0] if argv else "run"
@@ -407,6 +457,8 @@ def main(argv=None) -> int:
         return cmd_card(settings)
     if cmd == "backfill":
         return cmd_backfill(settings, argv[1:])
+    if cmd == "correct-team":
+        return cmd_correct_team(settings, argv[1:])
     print(__doc__)
     return 2
 
