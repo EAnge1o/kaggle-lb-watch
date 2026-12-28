@@ -1,0 +1,71 @@
+name: data-correction
+
+on:
+  workflow_dispatch:
+    inputs:
+      team_ids:
+        description: '逗号分隔的 team_id，例如 17403532,17191692'
+        required: true
+      new_name:
+        description: '新的显示名（redact 时留空）'
+        required: false
+        default: ''
+      redact:
+        description: '改为 Redacted，而不是指定名字'
+        type: boolean
+        default: false
+      dry_run:
+        description: '只统计，不写文件'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-correction
+  cancel-in-progress: false
+
+jobs:
+  correct:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安装依赖
+        run: pip install -r requirements.txt
+
+      - name: 应用队名更正
+        env:
+          TEAM_IDS: ${{ inputs.team_ids }}
+          NEW_NAME: ${{ inputs.new_name }}
+          REDACT: ${{ inputs.redact }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          ARGS=(--team-id "$TEAM_IDS")
+          if [ "$REDACT" = "true" ]; then
+            ARGS+=(--redact)
+          else
+            ARGS+=(--name "$NEW_NAME")
+          fi
+          if [ "$DRY_RUN" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          python -m lbwatch correct-team "${ARGS[@]}"
+
+      - name: 提交更正
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "lbwatch-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "没有变化"
+          else
+            git commit -m "data: correct team name(s) ${{ inputs.team_ids }}"
+            git push
+          fi
