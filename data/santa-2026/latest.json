@@ -1,75 +1,117 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "slug": "santa-2026",
   "name": "Santa 2026 - The Elf Calculator",
-  "total": 7871,
+  "total": 8002,
   "tracked": [
     {
       "team_id": "17559254",
       "name": "碳基小模型-0.5B-A0.1B",
-      "rank": 105,
-      "score": 122632.0,
-      "prev_rank": 98,
-      "prev_score": 122690.0,
-      "rank_change": -7,
-      "score_delta": -58.0,
+      "rank": 117,
+      "score": 122611.0,
+      "prev_rank": 105,
+      "prev_score": 122632.0,
+      "rank_change": -12,
+      "score_delta": -21.0,
       "passed_me": [
         [
-          "amrrs",
-          136,
-          53
+          "Ushimaru",
+          430,
+          31
         ],
         [
-          "弃此残躯换清风",
-          2517,
-          56
+          "We're grateful",
+          116,
+          60
         ],
         [
-          "zhitao zeng",
-          4496,
-          62
+          "u1tech",
+          2464,
+          78
         ],
         [
-          "Dmitrii Krasnov",
-          172,
-          93
+          "thbywn",
+          133,
+          80
         ],
         [
-          "Rayk Kretzschmar",
-          99,
-          94
+          "WaTeR7",
+          157,
+          83
         ],
         [
-          "Ilya Makarov",
+          "datnt114",
           107,
+          89
+        ],
+        [
+          "Siyuan_Tong_Q@Q",
+          115,
+          92
+        ],
+        [
+          "JamesJJJJJ",
+          2304,
+          96
+        ],
+        [
+          "Muku",
+          117,
           98
         ],
         [
-          "I Counted Until GPT Did",
-          103,
-          100
+          "Irval1337",
+          109,
+          101
         ],
         [
-          "guider pollow",
-          116,
-          101
+          "syouya tobita",
+          127,
+          107
+        ],
+        [
+          "kth0121",
+          128,
+          108
+        ],
+        [
+          "Ivan Gevorkov",
+          111,
+          109
+        ],
+        [
+          "PoetryOfNight",
+          122,
+          111
+        ],
+        [
+          "Timmor",
+          131,
+          113
+        ],
+        [
+          "64xA100 128xB300",
+          129,
+          114
         ]
       ],
       "passed_by": [
         [
-          "shyjin",
-          93,
-          106
+          "Team Falcons",
+          103,
+          118
+        ],
+        [
+          "Aurora",
+          104,
+          119
         ]
       ]
     }
   ],
-  "top1_changed": {
-    "from": "Isaiah @ Tufa Labs",
-    "to": "Cong Lu"
-  },
+  "top1_changed": null,
   "deadline": "2027-01-28",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 105
+  "user_rank": 117
 }

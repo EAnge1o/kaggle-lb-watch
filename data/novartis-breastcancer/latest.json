@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "slug": "novartis-breastcancer",
   "name": "Novartis - Breast Cancer Progression Prediction",
-  "total": 4429,
+  "total": 4681,
   "tracked": [],
   "top1_changed": {
-    "from": "AgingLab.com",
-    "to": "NTNU_AI_Lab_Yu"
+    "from": "NTNU_AI_Lab_Yu",
+    "to": "AgingLab.com"
   },
   "deadline": "2027-03-18",
   "category": "Featured",
