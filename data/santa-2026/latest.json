@@ -1,117 +1,81 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "slug": "santa-2026",
   "name": "Santa 2026 - The Elf Calculator",
-  "total": 8002,
+  "total": 8142,
   "tracked": [
     {
       "team_id": "17559254",
       "name": "碳基小模型-0.5B-A0.1B",
-      "rank": 117,
-      "score": 122611.0,
-      "prev_rank": 105,
-      "prev_score": 122632.0,
+      "rank": 129,
+      "score": 122590.0,
+      "prev_rank": 117,
+      "prev_score": 122611.0,
       "rank_change": -12,
       "score_delta": -21.0,
       "passed_me": [
         [
-          "Ushimaru",
-          430,
-          31
+          "mikelou1",
+          224,
+          77
         ],
         [
-          "We're grateful",
-          116,
-          60
-        ],
-        [
-          "u1tech",
-          2464,
-          78
-        ],
-        [
-          "thbywn",
-          133,
+          "Hsin-Yu Chang",
+          136,
           80
         ],
         [
-          "WaTeR7",
-          157,
-          83
+          "Larp Larp Larp Sahur",
+          173,
+          97
         ],
         [
-          "datnt114",
-          107,
-          89
+          "Charles Ran",
+          161,
+          99
         ],
         [
-          "Siyuan_Tong_Q@Q",
-          115,
-          92
-        ],
-        [
-          "JamesJJJJJ",
-          2304,
-          96
-        ],
-        [
-          "Muku",
-          117,
-          98
-        ],
-        [
-          "Irval1337",
-          109,
-          101
-        ],
-        [
-          "syouya tobita",
-          127,
-          107
-        ],
-        [
-          "kth0121",
+          "Gladius Santarius",
           128,
-          108
+          106
         ],
         [
-          "Ivan Gevorkov",
-          111,
-          109
-        ],
-        [
-          "PoetryOfNight",
-          122,
+          "TOKIMEKI Runners",
+          125,
           111
         ],
         [
-          "Timmor",
-          131,
-          113
+          "e.r",
+          135,
+          112
         ],
         [
-          "64xA100 128xB300",
-          129,
-          114
+          "ang16 zh",
+          137,
+          115
+        ],
+        [
+          "shinya",
+          138,
+          121
+        ],
+        [
+          "SynapseOperator",
+          130,
+          122
+        ],
+        [
+          "酱味大鸡",
+          218,
+          123
         ]
       ],
-      "passed_by": [
-        [
-          "Team Falcons",
-          103,
-          118
-        ],
-        [
-          "Aurora",
-          104,
-          119
-        ]
-      ]
+      "passed_by": []
     }
   ],
   "top1_changed": null,
   "deadline": "2027-01-28",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 117
+  "user_rank": 129
 }
