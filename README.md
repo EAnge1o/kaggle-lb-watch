@@ -5,13 +5,13 @@
 
 | 比赛 | 结束日期 | 我的名次 | 较上次 | 分数 | 更新 |
 |---|---|---|---|---|---|
-| [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026/leaderboard) | 2027-01-28 | #129 / 8142 | ↓12 | 122590.00000 | 12-30 |
-| [Enveda CASMI26](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard) | 2026-12-14 | #493 / 7276 | — | 0.37700 | 12-30 |
+| [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026/leaderboard) | 2027-01-28 | #146 / 8267 | ↓17 | 122574.00000 | 12-31 |
+| [Enveda CASMI26](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard) | 2026-12-14 | #493 / 7276 | — | 0.37700 | 12-31 |
 | [Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard) | 2026-12-02 | #508 / 7201 | ↓1 | 0.20000 | 12-02 |
-| [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) | 2027-01-20 | #757 / 6049 | ↓211 | 34.02257 | 12-30 |
-| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm/leaderboard) | 2027-01-14 | #4611 / 12177 | ↓171 | 0.73000 | 12-30 |
-| [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent/leaderboard) | 2027-03-01 | — | — | — | 12-30 |
-| [Novartis - Breast Cancer Progression Prediction](https://www.kaggle.com/competitions/novartis-breastcancer/leaderboard) | 2027-03-18 | — | — | — | 12-30 |
+| [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) | 2027-01-20 | #757 / 6126 | — | 34.03305 | 12-31 |
+| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm/leaderboard) | 2027-01-14 | #4766 / 12339 | ↓155 | 0.73000 | 12-31 |
+| [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent/leaderboard) | 2027-03-01 | — | — | — | 12-31 |
+| [Novartis - Breast Cancer Progression Prediction](https://www.kaggle.com/competitions/novartis-breastcancer/leaderboard) | 2027-03-18 | — | — | — | 12-31 |
 
 <details>
 <summary>🖼 全部排名卡片（5 张）</summary>
