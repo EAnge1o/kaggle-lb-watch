@@ -1,112 +1,121 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "slug": "santa-2026",
   "name": "Santa 2026 - The Elf Calculator",
-  "total": 8267,
+  "total": 8362,
   "tracked": [
     {
       "team_id": "17559254",
       "name": "碳基小模型-0.5B-A0.1B",
-      "rank": 146,
-      "score": 122574.0,
-      "prev_rank": 129,
-      "prev_score": 122590.0,
-      "rank_change": -17,
-      "score_delta": -16.0,
+      "rank": 161,
+      "score": 122564.0,
+      "prev_rank": 146,
+      "prev_score": 122574.0,
+      "rank_change": -15,
+      "score_delta": -10.0,
       "passed_me": [
         [
-          "lcccccccc08",
-          409,
-          70
+          "4eta",
+          5428,
+          25
         ],
         [
-          "Phi",
-          209,
-          72
+          "aruwad",
+          174,
+          64
         ],
         [
-          "chocolat",
-          153,
+          "Zelin Huang",
+          250,
+          71
+        ],
+        [
+          "yyxsonia",
+          216,
           85
         ],
         [
-          "shyjin",
-          140,
-          87
+          "Alexander the Great",
+          208,
+          109
         ],
         [
-          "AA with AI",
-          137,
-          104
+          "Teraflops",
+          190,
+          112
         ],
         [
-          "Maksimilian Pavlov",
-          146,
-          124
-        ],
-        [
-          "Yi Wang #2",
-          175,
+          "fSanta",
+          161,
           125
         ],
         [
-          "Alexander Gremyakov",
+          "guider pollow",
           147,
-          135
+          128
         ],
         [
-          "AAA Powerhouse",
-          144,
-          137
+          "vorobeevich",
+          301,
+          134
         ],
         [
-          "Kanden Kaggle Club",
-          130,
-          138
+          "Arknights",
+          154,
+          136
         ],
         [
-          "GeekPie_",
-          135,
-          142
+          "Rudacris",
+          153,
+          141
         ],
         [
-          "nin",
-          139,
+          "Quant Jazz",
+          164,
           143
         ],
         [
-          "kobq",
-          244,
-          144
-        ]
-      ],
-      "passed_by": [
-        [
-          "guider pollow",
-          125,
-          147
+          "gurukun41",
+          3015,
+          146
         ],
         [
-          "PoetryOfNight",
-          126,
+          "crzmaster",
+          173,
           148
         ],
         [
-          "Lucas M67",
-          127,
-          149
+          "KouFu",
+          2896,
+          151
         ],
         [
-          "ghostmaxxx",
-          128,
+          "maomao",
+          391,
           152
+        ],
+        [
+          "D.Minami802",
+          151,
+          156
+        ],
+        [
+          "Λnton Arkhé",
+          160,
+          159
+        ],
+        [
+          "HyperbolicCurve",
+          150,
+          160
         ]
-      ]
+      ],
+      "passed_by": []
     }
   ],
   "top1_changed": null,
   "deadline": "2027-01-28",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 146
+  "user_rank": 161
 }
