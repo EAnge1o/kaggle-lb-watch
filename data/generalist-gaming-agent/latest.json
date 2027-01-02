@@ -1,12 +1,12 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slug": "generalist-gaming-agent",
   "name": "Generalist Gaming Agent",
-  "total": 4171,
+  "total": 4241,
   "tracked": [],
   "top1_changed": {
-    "from": "Daniel Franzen",
-    "to": "Preferred Gaming Agent"
+    "from": "Preferred Gaming Agent",
+    "to": "Daniel Franzen"
   },
   "deadline": "2027-03-01",
   "category": "Research",

@@ -1,121 +1,187 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slug": "santa-2026",
   "name": "Santa 2026 - The Elf Calculator",
-  "total": 8362,
+  "total": 8452,
   "tracked": [
     {
       "team_id": "17559254",
       "name": "碳基小模型-0.5B-A0.1B",
-      "rank": 161,
-      "score": 122564.0,
-      "prev_rank": 146,
-      "prev_score": 122574.0,
-      "rank_change": -15,
-      "score_delta": -10.0,
+      "rank": 159,
+      "score": 122351.0,
+      "prev_rank": 161,
+      "prev_score": 122564.0,
+      "rank_change": 2,
+      "score_delta": -213.0,
       "passed_me": [
         [
-          "4eta",
-          5428,
-          25
+          "xaxipiruli",
+          486,
+          51
         ],
         [
-          "aruwad",
-          174,
-          64
+          "ShunkiKyoya",
+          4527,
+          53
         ],
         [
-          "Zelin Huang",
-          250,
-          71
+          "Roschild.Rui",
+          231,
+          80
         ],
         [
-          "yyxsonia",
-          216,
-          85
+          "YM",
+          239,
+          107
         ],
         [
-          "Alexander the Great",
-          208,
-          109
+          "Domdolus Tolus",
+          200,
+          111
         ],
         [
-          "Teraflops",
+          "Ericakcc",
+          686,
+          116
+        ],
+        [
+          "leftii",
           190,
-          112
+          117
         ],
         [
-          "fSanta",
-          161,
-          125
+          "Osaka",
+          179,
+          126
         ],
         [
-          "guider pollow",
-          147,
+          "Deeptanush Kapaka",
+          275,
           128
         ],
         [
-          "vorobeevich",
-          301,
-          134
+          "Takashi",
+          251,
+          130
         ],
         [
-          "Arknights",
-          154,
+          "team",
+          166,
           136
         ],
         [
-          "Rudacris",
-          153,
-          141
+          "HongHanhjd",
+          455,
+          147
         ],
         [
-          "Quant Jazz",
-          164,
-          143
+          "KaijunLin404",
+          167,
+          155
         ],
         [
-          "gurukun41",
-          3015,
-          146
+          "Luck is all you need",
+          196,
+          157
         ],
         [
-          "crzmaster",
-          173,
-          148
+          "have a try",
+          169,
+          158
+        ]
+      ],
+      "passed_by": [
+        [
+          "Arknights",
+          136,
+          160
         ],
         [
-          "KouFu",
-          2896,
-          151
-        ],
-        [
-          "maomao",
-          391,
-          152
+          "Anh Quân",
+          133,
+          161
         ],
         [
           "D.Minami802",
-          151,
-          156
+          156,
+          162
         ],
         [
-          "Λnton Arkhé",
-          160,
-          159
+          "syouya tobita",
+          137,
+          164
         ],
         [
-          "HyperbolicCurve",
+          "Yi Wang #2",
+          138,
+          165
+        ],
+        [
+          "ang16 zh",
+          139,
+          166
+        ],
+        [
+          "GeekPie_",
+          154,
+          167
+        ],
+        [
+          "JamesJJJJJ",
+          140,
+          170
+        ],
+        [
+          "AAA Powerhouse",
+          153,
+          171
+        ],
+        [
+          "DoomsDay",
+          144,
+          174
+        ],
+        [
+          "hiroshi335",
+          145,
+          175
+        ],
+        [
+          "gurukun41",
+          146,
+          178
+        ],
+        [
+          "A&A",
           150,
-          160
+          180
+        ],
+        [
+          "KouFu",
+          151,
+          181
+        ],
+        [
+          "maomao",
+          152,
+          183
+        ],
+        [
+          "Jayachandiran Udayakumar",
+          155,
+          187
+        ],
+        [
+          "酱味大鸡",
+          158,
+          190
         ]
-      ],
-      "passed_by": []
+      ]
     }
   ],
   "top1_changed": null,
   "deadline": "2027-01-28",
   "category": "Featured",
   "has_medals": true,
-  "user_rank": 161
+  "user_rank": 158
 }

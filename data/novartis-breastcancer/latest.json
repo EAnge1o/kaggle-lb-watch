@@ -1,8 +1,8 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slug": "novartis-breastcancer",
   "name": "Novartis - Breast Cancer Progression Prediction",
-  "total": 5295,
+  "total": 5436,
   "tracked": [],
   "top1_changed": null,
   "deadline": "2027-03-18",
